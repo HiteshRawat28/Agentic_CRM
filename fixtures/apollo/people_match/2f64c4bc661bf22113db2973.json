@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "2f64c4bc661bf22113db2973",
+    "first_name": "Farah",
+    "last_name": "Mockar",
+    "name": "Farah Mockar",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "farah.mockar1@malwaspinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "2b618f91d0e385fc0bc3d4e0",
+    "employment_history": [
+      {
+        "organization_id": "2b618f91d0e385fc0bc3d4e0",
+        "organization_name": "Malwa Spinners Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

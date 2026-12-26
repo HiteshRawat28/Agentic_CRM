@@ -1,0 +1,56 @@
+{
+  "total_entries": 3,
+  "people": [
+    {
+      "id": "8b984c930d5de249baa2a027",
+      "first_name": "Rohan",
+      "last_name_obfuscated": "Pl***r",
+      "title": "Procurement Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Malwa Spinners Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "2f64c4bc661bf22113db2973",
+      "first_name": "Farah",
+      "last_name_obfuscated": "Mo***r",
+      "title": "Maintenance Head",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Malwa Spinners Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "3954ce14514375503b5ef0c9",
+      "first_name": "Vikram",
+      "last_name_obfuscated": "De***j",
+      "title": "Managing Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Malwa Spinners Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

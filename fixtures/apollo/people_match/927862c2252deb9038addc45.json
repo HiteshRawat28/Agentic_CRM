@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "927862c2252deb9038addc45",
+    "first_name": "Farah",
+    "last_name": "Placeholder",
+    "name": "Farah Placeholder",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "farah.placeholder0@narmadaprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "ed233eca4c76b4095c3e3f37",
+    "employment_history": [
+      {
+        "organization_id": "ed233eca4c76b4095c3e3f37",
+        "organization_name": "Narmada Processors Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "f8bd75e686ae3f2db8dc4939",
+    "name": "Vindhya Raipur Pressings Pvt Ltd",
+    "primary_domain": "vindhyaraipurpressings-au.example",
+    "website_url": "http://www.vindhyaraipurpressings-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "stamping fabrication"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "country": "India",
+    "raw_address": "Raipur, Chhattisgarh, India",
+    "short_description": "Fictional automobile company."
+  }
+}

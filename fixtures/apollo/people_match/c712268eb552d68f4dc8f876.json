@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "c712268eb552d68f4dc8f876",
+    "first_name": "Asha",
+    "last_name": "Sampleton",
+    "name": "Asha Sampleton",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "asha.sampleton0@taptiispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "2e70615fca11b20e6398529e",
+    "employment_history": [
+      {
+        "organization_id": "2e70615fca11b20e6398529e",
+        "organization_name": "Tapti Ispat Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

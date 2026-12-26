@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "2a18c77cc379912929c2a90a",
+    "first_name": "Arjun",
+    "last_name": "Demoraj",
+    "name": "Arjun Demoraj",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "arjun.demoraj0@sahyadricoimbatoreautocomponents-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "b8457bd55a3f3ca289e9db52",
+    "employment_history": [
+      {
+        "organization_id": "b8457bd55a3f3ca289e9db52",
+        "organization_name": "Sahyadri Coimbatore Auto Components Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

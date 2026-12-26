@@ -1,0 +1,22 @@
+{
+  "requestId": "d99f3784a40cd761b4558451",
+  "results": [
+    {
+      "id": "https://www.narmadaprocessors-te.example/plant",
+      "title": "Narmada Processors Pvt Ltd - Plant",
+      "url": "https://www.narmadaprocessors-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Narmada Processors Pvt Ltd operates a manufacturing plant at Hanoi, Vietnam. The plant carries out dyeing and finishing. Its production classification is processing dyeing. Equipment on the shop floor includes circulation pumps. Equipment on the shop floor includes stenter fans. Equipment on the shop floor includes boiler feed pumps. Production runs continuously in three shifts. The site employs about 480 people.",
+      "highlights": [
+        "Narmada Processors Pvt Ltd operates a manufacturing plant at Hanoi, Vietnam."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f9dc8a86faf7647b338f50a9",
+    "first_name": "Farah",
+    "last_name": "Mockar",
+    "name": "Farah Mockar",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "farah.mockar0@chambalweavingmills-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "d45f51684e8253366438b84d",
+    "employment_history": [
+      {
+        "organization_id": "d45f51684e8253366438b84d",
+        "organization_name": "Chambal Weaving Mills Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "e7bb4432d9e07b5ded9fc096",
+    "first_name": "Ritu",
+    "last_name": "Fixturkar",
+    "name": "Ritu Fixturkar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "ritu.fixturkar0@doabforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "4d8d217230d784e869d4f80e",
+    "employment_history": [
+      {
+        "organization_id": "4d8d217230d784e869d4f80e",
+        "organization_name": "Doab Forgings Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

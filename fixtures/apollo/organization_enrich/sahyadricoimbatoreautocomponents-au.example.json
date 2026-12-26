@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "b8457bd55a3f3ca289e9db52",
+    "name": "Sahyadri Coimbatore Auto Components Pvt Ltd",
+    "primary_domain": "sahyadricoimbatoreautocomponents-au.example",
+    "website_url": "http://www.sahyadricoimbatoreautocomponents-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "auto components"
+    ],
+    "estimated_num_employees": 480,
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "raw_address": "Coimbatore, Tamil Nadu, India",
+    "short_description": "Fictional automobile company."
+  }
+}

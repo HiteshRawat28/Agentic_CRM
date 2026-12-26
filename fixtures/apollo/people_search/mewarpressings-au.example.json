@@ -1,0 +1,39 @@
+{
+  "total_entries": 2,
+  "people": [
+    {
+      "id": "7d3e6ae69386fdbeeba5f30e",
+      "first_name": "Neha",
+      "last_name_obfuscated": "Mo***r",
+      "title": "Reliability Engineer Lead",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Mewar Pressings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "d0078c709e5aa82a249d085d",
+      "first_name": "Arjun",
+      "last_name_obfuscated": "Te***a",
+      "title": "Maintenance Head",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Mewar Pressings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

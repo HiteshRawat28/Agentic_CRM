@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "973d3107f8103c7cc00162d4",
+    "name": "Marudhar Ludhiana Weaving Mills Pvt Ltd",
+    "primary_domain": "marudharludhianaweavingmills-te.example",
+    "website_url": "http://www.marudharludhianaweavingmills-te.example",
+    "industry": "textile",
+    "keywords": [
+      "weaving"
+    ],
+    "estimated_num_employees": 480,
+    "city": "Ludhiana",
+    "state": "Punjab",
+    "country": "India",
+    "raw_address": "Ludhiana, Punjab, India",
+    "short_description": "Fictional textile company."
+  }
+}

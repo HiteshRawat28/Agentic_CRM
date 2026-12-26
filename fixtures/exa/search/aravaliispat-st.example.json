@@ -1,0 +1,22 @@
+{
+  "requestId": "be82c1a8a87585a0733767ec",
+  "results": [
+    {
+      "id": "https://www.aravaliispat-st.example/plant",
+      "title": "Aravali Ispat Pvt Ltd - Plant",
+      "url": "https://www.aravaliispat-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Aravali Ispat Pvt Ltd operates a manufacturing plant at Bhilwara, Rajasthan. The plant carries out ironmaking, steelmaking and hot rolling. Its production classification is integrated steel. Equipment on the shop floor includes blast furnace blowers. Equipment on the shop floor includes rolling mill drives. Equipment on the shop floor includes cooling water pumps. Equipment on the shop floor includes gearboxes. Production runs continuously in three shifts. The site employs about 45 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Aravali Ispat Pvt Ltd operates a manufacturing plant at Bhilwara, Rajasthan."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

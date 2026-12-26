@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "e56bea428896d3202c1edc74",
+    "name": "Nilgiri Forgings Pvt Ltd",
+    "primary_domain": "nilgiriforgings-au.example",
+    "website_url": "http://www.nilgiriforgings-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "forging casting"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Surat",
+    "state": "Gujarat",
+    "country": "India",
+    "raw_address": "Surat, Gujarat, India",
+    "short_description": "Fictional automobile company."
+  }
+}

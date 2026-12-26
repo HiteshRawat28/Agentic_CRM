@@ -1,0 +1,73 @@
+{
+  "total_entries": 4,
+  "people": [
+    {
+      "id": "12eeb9a784a15ac5b063dabc",
+      "first_name": "Meera",
+      "last_name_obfuscated": "Sa***n",
+      "title": "Managing Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Marudhar Auto Components Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "a0e311bbf7a0b6f80b845f0c",
+      "first_name": "Meera",
+      "last_name_obfuscated": "Mo***r",
+      "title": "Operations Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Marudhar Auto Components Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "834021c1965a9db3fe808437",
+      "first_name": "Farah",
+      "last_name_obfuscated": "Sa***n",
+      "title": "Reliability Engineer Lead",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Marudhar Auto Components Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "d9afe80c19b1bf8b4887d511",
+      "first_name": "Divya",
+      "last_name_obfuscated": "Pl***r",
+      "title": "Maintenance Head",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Marudhar Auto Components Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

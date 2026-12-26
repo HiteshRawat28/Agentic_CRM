@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "1a01547da9bf5098f56380a4",
+    "first_name": "Imran",
+    "last_name": "Testwala",
+    "name": "Imran Testwala",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "imran.testwala1@marudharcoimbatoreautocomponents-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "4fc6471469e49de423b49180",
+    "employment_history": [
+      {
+        "organization_id": "4fc6471469e49de423b49180",
+        "organization_name": "Marudhar Coimbatore Auto Components Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

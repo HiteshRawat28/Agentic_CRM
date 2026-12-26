@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "2c07124da2bbbb54b106b3cd",
+    "first_name": "Vikram",
+    "last_name": "Placeholder",
+    "name": "Vikram Placeholder",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "vikram.placeholder0@deccanjamshedpurforgings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "8e0f395f2c5b942ad0aa3fee",
+    "employment_history": [
+      {
+        "organization_id": "8e0f395f2c5b942ad0aa3fee",
+        "organization_name": "Deccan Jamshedpur Forgings Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

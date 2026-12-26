@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f16ecc5e2390e3ee88af9b00",
+    "first_name": "Meera",
+    "last_name": "Sampleton",
+    "name": "Meera Sampleton",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.sampleton3@sutlejprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "a45ede12f0e2695680ef59f6",
+    "employment_history": [
+      {
+        "organization_id": "a45ede12f0e2695680ef59f6",
+        "organization_name": "Sutlej Processors Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

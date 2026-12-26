@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "dfc6506205b594f93a6e2410",
+    "first_name": "Kiran",
+    "last_name": "Mockar",
+    "name": "Kiran Mockar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "kiran.mockar2@mewarweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "820a2e7fbdbce25303c811e2",
+    "employment_history": [
+      {
+        "organization_id": "820a2e7fbdbce25303c811e2",
+        "organization_name": "Mewar Weaving Mills Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

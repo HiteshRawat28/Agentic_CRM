@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f2f6f2a21cad7868d4a8082e",
+    "first_name": "Rohan",
+    "last_name": "Sampleton",
+    "name": "Rohan Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "rohan.sampleton0@coromandelprecisionworks-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b2d6d1551dbc6829095da7d8",
+    "employment_history": [
+      {
+        "organization_id": "b2d6d1551dbc6829095da7d8",
+        "organization_name": "Coromandel Precision Works Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

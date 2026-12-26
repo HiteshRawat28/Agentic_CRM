@@ -1,0 +1,22 @@
+{
+  "requestId": "99ff82b96e99aed0730a286c",
+  "results": [
+    {
+      "id": "https://www.coromandelcastings-st.example/plant",
+      "title": "Coromandel Castings Pvt Ltd - Plant",
+      "url": "https://www.coromandelcastings-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Coromandel Castings Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh. The plant carries out melting, moulding and casting. Its production classification is foundry casting. Equipment on the shop floor includes induction furnaces. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes dust extraction fans. The site employs about 45 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Coromandel Castings Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

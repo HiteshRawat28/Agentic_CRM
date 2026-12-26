@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "7cf25f023d6eef39e7d8bceb",
+    "first_name": "Asha",
+    "last_name": "Fixturkar",
+    "name": "Asha Fixturkar",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "asha.fixturkar2@nilgirijaipurcastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "6508af130a2e04583b499a9c",
+    "employment_history": [
+      {
+        "organization_id": "6508af130a2e04583b499a9c",
+        "organization_name": "Nilgiri Jaipur Castings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "total_entries": 3,
+  "people": [
+    {
+      "id": "1735a217db0e8ce84d94f596",
+      "first_name": "Rohan",
+      "last_name_obfuscated": "Sa***n",
+      "title": "Plant Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Satpura Jamshedpur Processors Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "2ff1925dcd2ec7d41e2015a4",
+      "first_name": "Sanjay",
+      "last_name_obfuscated": "Sa***n",
+      "title": "Operations Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Satpura Jamshedpur Processors Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "47b2bf88adf83dae159595f9",
+      "first_name": "Sanjay",
+      "last_name_obfuscated": "Sa***n",
+      "title": "Procurement Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Satpura Jamshedpur Processors Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

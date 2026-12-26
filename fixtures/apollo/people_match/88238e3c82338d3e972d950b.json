@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "88238e3c82338d3e972d950b",
+    "first_name": "Kiran",
+    "last_name": "Sampleton",
+    "name": "Kiran Sampleton",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "kiran.sampleton0@godavaricastings-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "75490ab6ec7142d25e84bc0d",
+    "employment_history": [
+      {
+        "organization_id": "75490ab6ec7142d25e84bc0d",
+        "organization_name": "Godavari Castings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

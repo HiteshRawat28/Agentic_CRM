@@ -1,0 +1,22 @@
+{
+  "requestId": "9f86dd336889cacbfe71aaeb",
+  "results": [
+    {
+      "id": "https://www.marudharcoimbatoreautocomponents-au.example/plant",
+      "title": "Marudhar Coimbatore Auto Components Pvt Ltd - Plant",
+      "url": "https://www.marudharcoimbatoreautocomponents-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Marudhar Coimbatore Auto Components Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu. The plant carries out machining and assembly of components. Its production classification is auto components. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes hydraulic power units. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes conveyors. The site employs about 120 people. Line status is monitored through a PLC and SCADA system. The company is hiring engineers to reduce unplanned breakdowns.",
+      "highlights": [
+        "Marudhar Coimbatore Auto Components Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

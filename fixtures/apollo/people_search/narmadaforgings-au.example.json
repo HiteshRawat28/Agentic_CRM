@@ -1,0 +1,73 @@
+{
+  "total_entries": 4,
+  "people": [
+    {
+      "id": "3359c163d971e3c73ec0f7e2",
+      "first_name": "Meera",
+      "last_name_obfuscated": "Te***a",
+      "title": "Managing Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Narmada Forgings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "ae78ed758f9f386e5545124f",
+      "first_name": "Imran",
+      "last_name_obfuscated": "Pl***r",
+      "title": "Reliability Engineer Lead",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Narmada Forgings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "1eb6aa086ff75f823904f3e9",
+      "first_name": "Ritu",
+      "last_name_obfuscated": "Mo***r",
+      "title": "Maintenance Head",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Narmada Forgings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "6d94b11984635c58b677b2c1",
+      "first_name": "Neha",
+      "last_name_obfuscated": "Pl***r",
+      "title": "Plant Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Narmada Forgings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

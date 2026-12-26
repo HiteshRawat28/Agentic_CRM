@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "dec0fc8ebf5484815e508f7e",
+    "first_name": "Asha",
+    "last_name": "Fixturkar",
+    "name": "Asha Fixturkar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "asha.fixturkar1@vindhyacoimbatorecastings-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "e651e9930c95c756571c78d7",
+    "employment_history": [
+      {
+        "organization_id": "e651e9930c95c756571c78d7",
+        "organization_name": "Vindhya Coimbatore Castings Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

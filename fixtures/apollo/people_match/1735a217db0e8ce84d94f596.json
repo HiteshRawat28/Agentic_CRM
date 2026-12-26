@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "1735a217db0e8ce84d94f596",
+    "first_name": "Rohan",
+    "last_name": "Sampleton",
+    "name": "Rohan Sampleton",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "rohan.sampleton0@satpurajamshedpurprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "4de6db178924cd4b92d5dfda",
+    "employment_history": [
+      {
+        "organization_id": "4de6db178924cd4b92d5dfda",
+        "organization_name": "Satpura Jamshedpur Processors Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

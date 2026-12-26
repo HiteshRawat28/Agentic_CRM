@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "926319dd6804497b18890612",
+    "first_name": "Neha",
+    "last_name": "Sampleton",
+    "name": "Neha Sampleton",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "neha.sampleton1@aravalijamshedpurprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "9d5cc4f043c21194e1638ffc",
+    "employment_history": [
+      {
+        "organization_id": "9d5cc4f043c21194e1638ffc",
+        "organization_name": "Aravali Jamshedpur Processors Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

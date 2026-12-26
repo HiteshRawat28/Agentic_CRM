@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "95fdaba3b0e0186fb82c4f25",
+    "first_name": "Sanjay",
+    "last_name": "Testwala",
+    "name": "Sanjay Testwala",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "sanjay.testwala0@godavariprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "6131954912af2f99224338e1",
+    "employment_history": [
+      {
+        "organization_id": "6131954912af2f99224338e1",
+        "organization_name": "Godavari Processors Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

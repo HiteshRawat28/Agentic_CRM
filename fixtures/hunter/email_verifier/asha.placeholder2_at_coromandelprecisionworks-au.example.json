@@ -1,0 +1,22 @@
+{
+  "data": {
+    "status": "unknown",
+    "score": 40,
+    "email": "asha.placeholder2@coromandelprecisionworks-au.example",
+    "regexp": true,
+    "gibberish": false,
+    "disposable": false,
+    "webmail": false,
+    "mx_records": true,
+    "smtp_server": true,
+    "smtp_check": false,
+    "accept_all": false,
+    "block": false,
+    "sources": []
+  },
+  "meta": {
+    "params": {
+      "email": "asha.placeholder2@coromandelprecisionworks-au.example"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "d45f51684e8253366438b84d",
+    "name": "Chambal Weaving Mills Pvt Ltd",
+    "primary_domain": "chambalweavingmills-te.example",
+    "website_url": "http://www.chambalweavingmills-te.example",
+    "industry": "textile",
+    "keywords": [
+      "weaving"
+    ],
+    "estimated_num_employees": 480,
+    "city": "Surat",
+    "state": "Gujarat",
+    "country": "India",
+    "raw_address": "Surat, Gujarat, India",
+    "short_description": "Fictional textile company."
+  }
+}

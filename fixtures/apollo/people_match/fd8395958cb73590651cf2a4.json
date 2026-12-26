@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "fd8395958cb73590651cf2a4",
+    "first_name": "Meera",
+    "last_name": "Testwala",
+    "name": "Meera Testwala",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "meera.testwala0@deccanahmedabadspinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "720ebe48f48e57534f3dc93b",
+    "employment_history": [
+      {
+        "organization_id": "720ebe48f48e57534f3dc93b",
+        "organization_name": "Deccan Ahmedabad Spinners Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

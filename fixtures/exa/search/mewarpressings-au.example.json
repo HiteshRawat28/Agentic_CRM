@@ -1,0 +1,22 @@
+{
+  "requestId": "5827ee75fd1c3b6041b46ffb",
+  "results": [
+    {
+      "id": "https://www.mewarpressings-au.example/plant",
+      "title": "Mewar Pressings Pvt Ltd - Plant",
+      "url": "https://www.mewarpressings-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Mewar Pressings Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra. The plant carries out sheet metal stamping and welding. Its production classification is stamping fabrication. Equipment on the shop floor includes mechanical presses. Equipment on the shop floor includes robotic weld cells. Equipment on the shop floor includes air compressors. The site employs about 45 people. The company is hiring engineers to reduce unplanned breakdowns.",
+      "highlights": [
+        "Mewar Pressings Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

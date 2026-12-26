@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "03eecd85e56192df8a0b13d0",
+    "name": "Tapti Spinners Pvt Ltd",
+    "primary_domain": "taptispinners-te.example",
+    "website_url": "http://www.taptispinners-te.example",
+    "industry": "textile",
+    "keywords": [
+      "spinning"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Surat",
+    "state": "Gujarat",
+    "country": "India",
+    "raw_address": "Surat, Gujarat, India",
+    "short_description": "Fictional textile company."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Coimbatore, Tamil Nadu",
+      "excerpt": "Coromandel Processors Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu.",
+      "sourceUrl": "https://www.coromandelprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "dyeing and finishing",
+      "excerpt": "The plant carries out dyeing and finishing.",
+      "sourceUrl": "https://www.coromandelprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "processing_dyeing",
+      "excerpt": "Its production classification is processing dyeing.",
+      "sourceUrl": "https://www.coromandelprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "circulation pumps",
+      "excerpt": "Equipment on the shop floor includes circulation pumps.",
+      "sourceUrl": "https://www.coromandelprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "stenter fans",
+      "excerpt": "Equipment on the shop floor includes stenter fans.",
+      "sourceUrl": "https://www.coromandelprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "boiler feed pumps",
+      "excerpt": "Equipment on the shop floor includes boiler feed pumps.",
+      "sourceUrl": "https://www.coromandelprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://www.coromandelprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 2200,
+      "excerpt": "The site employs about 2200 people.",
+      "sourceUrl": "https://www.coromandelprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

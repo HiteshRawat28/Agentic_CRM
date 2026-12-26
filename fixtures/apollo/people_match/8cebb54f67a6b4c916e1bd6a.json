@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "8cebb54f67a6b4c916e1bd6a",
+    "first_name": "Rohan",
+    "last_name": "Testwala",
+    "name": "Rohan Testwala",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "rohan.testwala2@vindhyapressings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "33a744efae8557f720c1a728",
+    "employment_history": [
+      {
+        "organization_id": "33a744efae8557f720c1a728",
+        "organization_name": "Vindhya Pressings Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "cd1ee5ea29aec78f101d0644",
+    "first_name": "Divya",
+    "last_name": "Fixturkar",
+    "name": "Divya Fixturkar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "divya.fixturkar1@narmadaprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "ed233eca4c76b4095c3e3f37",
+    "employment_history": [
+      {
+        "organization_id": "ed233eca4c76b4095c3e3f37",
+        "organization_name": "Narmada Processors Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

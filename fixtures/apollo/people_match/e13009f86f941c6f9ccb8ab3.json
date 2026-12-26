@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "e13009f86f941c6f9ccb8ab3",
+    "first_name": "Imran",
+    "last_name": "Placeholder",
+    "name": "Imran Placeholder",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "imran.placeholder1@malwaautocomponents-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "d1285048db7b052fa4b2ee53",
+    "employment_history": [
+      {
+        "organization_id": "d1285048db7b052fa4b2ee53",
+        "organization_name": "Malwa Auto Components Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

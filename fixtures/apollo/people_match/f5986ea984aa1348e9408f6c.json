@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f5986ea984aa1348e9408f6c",
+    "first_name": "Meera",
+    "last_name": "Mockar",
+    "name": "Meera Mockar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.mockar0@satpurafabricators-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "a6fc61d0a1e3255704caa0c8",
+    "employment_history": [
+      {
+        "organization_id": "a6fc61d0a1e3255704caa0c8",
+        "organization_name": "Satpura Fabricators Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "303e60ad882049a5810163e0",
+    "name": "Marudhar Auto Components Pvt Ltd",
+    "primary_domain": "marudharautocomponents-au.example",
+    "website_url": "http://www.marudharautocomponents-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "auto components"
+    ],
+    "estimated_num_employees": 260,
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Mumbai, Maharashtra, India",
+    "short_description": "Fictional automobile company."
+  }
+}

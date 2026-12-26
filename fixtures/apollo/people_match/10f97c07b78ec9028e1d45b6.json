@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "10f97c07b78ec9028e1d45b6",
+    "first_name": "Sanjay",
+    "last_name": "Mockar",
+    "name": "Sanjay Mockar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.mockar2@deccanjamshedpurforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "8e0f395f2c5b942ad0aa3fee",
+    "employment_history": [
+      {
+        "organization_id": "8e0f395f2c5b942ad0aa3fee",
+        "organization_name": "Deccan Jamshedpur Forgings Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

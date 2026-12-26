@@ -1,0 +1,52 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Nashik, Maharashtra",
+      "excerpt": "Shivalik Precision Works Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra.",
+      "sourceUrl": "https://www.shivalikprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "precision CNC machining",
+      "excerpt": "The plant carries out precision CNC machining.",
+      "sourceUrl": "https://www.shivalikprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "cnc_machining",
+      "excerpt": "Its production classification is cnc machining.",
+      "sourceUrl": "https://www.shivalikprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "CNC spindles",
+      "excerpt": "Equipment on the shop floor includes CNC spindles.",
+      "sourceUrl": "https://www.shivalikprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "coolant pumps",
+      "excerpt": "Equipment on the shop floor includes coolant pumps.",
+      "sourceUrl": "https://www.shivalikprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 45,
+      "excerpt": "The site employs about 45 people.",
+      "sourceUrl": "https://www.shivalikprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

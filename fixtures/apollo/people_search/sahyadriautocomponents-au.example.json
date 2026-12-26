@@ -1,0 +1,39 @@
+{
+  "total_entries": 2,
+  "people": [
+    {
+      "id": "3a66d9fc4afaa3bc8eb04614",
+      "first_name": "Imran",
+      "last_name_obfuscated": "Fi***r",
+      "title": "Procurement Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Sahyadri Auto Components Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "3d5c120cce7b58bbeb282745",
+      "first_name": "Sanjay",
+      "last_name_obfuscated": "Sa***n",
+      "title": "Maintenance Head",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Sahyadri Auto Components Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

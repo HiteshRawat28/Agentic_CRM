@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "3a66d9fc4afaa3bc8eb04614",
+    "first_name": "Imran",
+    "last_name": "Fixturkar",
+    "name": "Imran Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "imran.fixturkar0@sahyadriautocomponents-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "5490a99c949676b455be680f",
+    "employment_history": [
+      {
+        "organization_id": "5490a99c949676b455be680f",
+        "organization_name": "Sahyadri Auto Components Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "c5013813618799f324687d62",
+    "first_name": "Kiran",
+    "last_name": "Fixturkar",
+    "name": "Kiran Fixturkar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.fixturkar2@chambalweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "d45f51684e8253366438b84d",
+    "employment_history": [
+      {
+        "organization_id": "d45f51684e8253366438b84d",
+        "organization_name": "Chambal Weaving Mills Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

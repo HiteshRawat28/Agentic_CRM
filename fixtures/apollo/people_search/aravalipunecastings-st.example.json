@@ -1,0 +1,73 @@
+{
+  "total_entries": 4,
+  "people": [
+    {
+      "id": "9364704c7a00fac2a018ffd0",
+      "first_name": "Ritu",
+      "last_name_obfuscated": "Fi***r",
+      "title": "Procurement Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Aravali Pune Castings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "b487012ee787de8e6d2decd6",
+      "first_name": "Arjun",
+      "last_name_obfuscated": "De***j",
+      "title": "Reliability Engineer Lead",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Aravali Pune Castings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "2286d39292ce810f9aabe94e",
+      "first_name": "Ritu",
+      "last_name_obfuscated": "De***j",
+      "title": "Operations Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Aravali Pune Castings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "6a5b36b82647dc12f17fc747",
+      "first_name": "Farah",
+      "last_name_obfuscated": "Mo***r",
+      "title": "Managing Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Aravali Pune Castings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

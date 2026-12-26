@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "cd4f002d7123bbc8c4e4f537",
+    "first_name": "Imran",
+    "last_name": "Mockar",
+    "name": "Imran Mockar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "imran.mockar0@chambalautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "f7bc4c7f7d60514838a20693",
+    "employment_history": [
+      {
+        "organization_id": "f7bc4c7f7d60514838a20693",
+        "organization_name": "Chambal Auto Components Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

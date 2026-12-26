@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "6c67aa519e8df461e256d5c5",
+    "first_name": "Meera",
+    "last_name": "Testwala",
+    "name": "Meera Testwala",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "meera.testwala1@chambalweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "d45f51684e8253366438b84d",
+    "employment_history": [
+      {
+        "organization_id": "d45f51684e8253366438b84d",
+        "organization_name": "Chambal Weaving Mills Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

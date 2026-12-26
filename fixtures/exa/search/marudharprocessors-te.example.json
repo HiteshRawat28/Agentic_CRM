@@ -1,0 +1,22 @@
+{
+  "requestId": "2161c3eaf393dd9c587b699c",
+  "results": [
+    {
+      "id": "https://www.marudharprocessors-te.example/plant",
+      "title": "Marudhar Processors Pvt Ltd - Plant",
+      "url": "https://www.marudharprocessors-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Marudhar Processors Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh. The plant carries out dyeing and finishing. Its production classification is processing dyeing. Equipment on the shop floor includes circulation pumps. Equipment on the shop floor includes stenter fans. Equipment on the shop floor includes boiler feed pumps. Production runs continuously in three shifts. The site employs about 45 people. The company is hiring engineers to reduce unplanned breakdowns.",
+      "highlights": [
+        "Marudhar Processors Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

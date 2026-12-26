@@ -1,0 +1,22 @@
+{
+  "requestId": "8fdd8879a71fc8bac35b3d49",
+  "results": [
+    {
+      "id": "https://www.sahyadricoimbatoreautocomponents-au.example/plant",
+      "title": "Sahyadri Coimbatore Auto Components Pvt Ltd - Plant",
+      "url": "https://www.sahyadricoimbatoreautocomponents-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Sahyadri Coimbatore Auto Components Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu. The plant carries out machining and assembly of components. Its production classification is auto components. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes hydraulic power units. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes conveyors. The site employs about 480 people.",
+      "highlights": [
+        "Sahyadri Coimbatore Auto Components Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

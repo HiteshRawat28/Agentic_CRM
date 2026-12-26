@@ -1,0 +1,22 @@
+{
+  "requestId": "4f342f2aa4485b72d0402676",
+  "results": [
+    {
+      "id": "https://directory.example/5490a99c949676b455be680f/plant",
+      "title": "Sahyadri Auto Components Pvt Ltd - Plant",
+      "url": "https://directory.example/5490a99c949676b455be680f/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Sahyadri Auto Components Pvt Ltd operates a manufacturing plant at Jamshedpur, Jharkhand. The plant carries out machining and assembly of components. Its production classification is auto components. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes hydraulic power units. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes conveyors. The site employs about 900 people.",
+      "highlights": [
+        "Sahyadri Auto Components Pvt Ltd operates a manufacturing plant at Jamshedpur, Jharkhand."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

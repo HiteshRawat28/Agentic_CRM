@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "778c2037d8c7211314d11031",
+    "first_name": "Arjun",
+    "last_name": "Demoraj",
+    "name": "Arjun Demoraj",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "arjun.demoraj3@kaverijaipurrollingmills-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "5dfea005d6599839a8dd88f4",
+    "employment_history": [
+      {
+        "organization_id": "5dfea005d6599839a8dd88f4",
+        "organization_name": "Kaveri Jaipur Rolling Mills Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "80b6a64cfde8877431633149",
+    "first_name": "Sanjay",
+    "last_name": "Fixturkar",
+    "name": "Sanjay Fixturkar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.fixturkar1@taptispinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "03eecd85e56192df8a0b13d0",
+    "employment_history": [
+      {
+        "organization_id": "03eecd85e56192df8a0b13d0",
+        "organization_name": "Tapti Spinners Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

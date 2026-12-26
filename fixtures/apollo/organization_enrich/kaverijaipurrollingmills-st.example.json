@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "5dfea005d6599839a8dd88f4",
+    "name": "Kaveri Jaipur Rolling Mills Pvt Ltd",
+    "primary_domain": "kaverijaipurrollingmills-st.example",
+    "website_url": "http://www.kaverijaipurrollingmills-st.example",
+    "industry": "steel",
+    "keywords": [
+      "rolling mill"
+    ],
+    "estimated_num_employees": 2200,
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "raw_address": "Jaipur, Rajasthan, India",
+    "short_description": "Fictional steel company."
+  }
+}

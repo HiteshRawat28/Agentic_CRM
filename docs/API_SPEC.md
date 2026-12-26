@@ -1,0 +1,99 @@
+# API Specification (Problem 1)
+
+Base path `/api/v1`. JSON with camelCase fields. Timestamps are ISO 8601 UTC. Request and response schemas live in `packages/shared` (Zod), and OpenAPI is generated from the API.
+
+## Conventions
+- Auth: session cookie. State-changing requests send `X-CSRF-Token`.
+- Lists: `?limit=25&cursor=...` returns `{ "data": [], "nextCursor": null }`. Maximum limit 100.
+- Single items: `{ "data": {} }`.
+- Starting work returns `202`. `Idempotency-Key` is required on campaign start and import confirm.
+- Updates to accounts and contacts send `updatedAt`; a stale value returns `409`.
+
+## Errors
+```json
+{ "error": { "code": "VALIDATION_FAILED", "message": "Readable text",
+  "details": [{ "field": "industry", "issue": "required" }], "requestId": "..." } }
+```
+Codes: `VALIDATION_FAILED` 400, `UNAUTHENTICATED` 401, `FORBIDDEN` 403, `NOT_FOUND` 404, `CONFLICT` / `INVALID_STATE` 409, `RATE_LIMITED` 429, `PROVIDER_UNAVAILABLE` 503, `INTERNAL` 500.
+
+## Endpoints
+Roles: A admin, M manager, S sales rep.
+
+| Method and path | Purpose | Roles |
+|---|---|---|
+| POST /auth/login, POST /auth/logout, GET /auth/me | Session and CSRF token | all |
+| GET, POST /users; PATCH /users/:id | User management | A |
+| GET, POST /campaigns | List, create | read all; write A M |
+| GET, PATCH /campaigns/:id | Detail and progress; edit draft | read all; write A M |
+| POST /campaigns/:id/start, /cancel | Run control | A M |
+| GET /campaigns/:id/jobs, /accounts | Jobs, results | all |
+| POST /jobs/:id/retry | Retry a failed job | A M |
+| POST /campaigns/:id/imports | Upload CSV, get preview | A M |
+| POST /imports/:id/confirm; GET /imports/:id | Process, report | A M |
+| GET, POST /accounts; GET, PATCH /accounts/:id | Companies | all |
+| POST /accounts/:id/facilities; PATCH /facilities/:id | Plants | all |
+| POST /accounts/:id/contacts; PATCH /contacts/:id | People and roles | all |
+| GET /accounts/:id/evidence; POST /accounts/:id/evidence | Read, add manual evidence | all |
+| PATCH /evidence/:id | Accept or reject | all |
+| POST /contacts/:id/verify | Queue verification | A M |
+| GET /leads; GET /leads/:id | Prospect list and reasons | all |
+| GET /plants | Plants ranked by suitability; filters `industry`, `state`, `band`, `minCoverage` | all |
+| GET /facilities/:id/assessment | Factor breakdown with evidence | all |
+| PATCH /leads/:id | Assign owner | A M |
+| POST /leads/:id/reassess | Re-run rules | all |
+| PUT, DELETE /leads/:id/override | Set or remove override | A M |
+| GET /review-items | Review queue | all |
+| POST /duplicates/:id/merge, /reject | Resolve | A M |
+| POST /merges/:id/revert | Unmerge | A |
+| GET, POST /suppressions | Do-not-contact | all |
+| DELETE /suppressions/:id | Remove, audited | A |
+| GET /dashboard/lead-intelligence | Counts | all |
+| GET /providers/usage, /audit-events | Cost and audit | A M |
+| GET /health, /ready (no /api/v1 prefix) | Probes | public |
+
+There are no send, call or message endpoints.
+
+`GET /leads` filters: `status`, `priority`, `industry`, `state`, `ownerId`, `campaignId`, `q`.
+
+## Examples
+`POST /campaigns`
+```json
+{ "name": "Pune auto components", "country": "IN", "industry": "automobile",
+  "subIndustries": ["auto_components"], "states": ["Maharashtra"], "cities": ["Pune"],
+  "keywords": ["CNC", "forging"], "sources": ["mock"],
+  "contactTitles": ["Maintenance Head", "Plant Manager"], "enrichContacts": false,
+  "maxCompanies": 50, "maxContactsPerAccount": 5, "maxProviderCalls": 200 }
+```
+`GET /campaigns/:id`
+```json
+{ "data": { "id": "uuid", "status": "running", "stopReason": null,
+  "jobs": { "pending": 3, "running": 2, "succeeded": 20, "failed": 1 },
+  "results": { "discovered": 34, "qualified": 8, "needsReview": 12,
+    "incomplete": 10, "notFit": 4, "possibleDuplicates": 2 },
+  "providerCallsUsed": 61, "maxProviderCalls": 200 } }
+```
+`GET /leads/:id`
+```json
+{ "data": { "id": "uuid", "account": { "id": "uuid", "displayName": "Example Forge (fixture)" },
+  "qualificationStatus": "qualified", "priority": "B", "provisional": true,
+  "assessments": {
+    "companyFit": { "status": "qualified", "reasonCodes": ["ICP_MATCH"],
+      "evidenceIds": ["uuid"], "missing": ["product_compatibility"], "ruleSetVersion": "v0" },
+    "buyingIntent": { "status": "not_observed", "reasonCodes": [] },
+    "dataConfidence": { "status": "high", "reasonCodes": ["OFFICIAL_SOURCE"] } },
+  "contacts": [{ "id": "uuid", "jobTitle": "Maintenance Head", "relevance": "high",
+    "emailStatus": "unknown", "suppressed": false }] } }
+```
+
+`GET /plants` item (latest assessment per plant):
+```json
+{ "facilityId": "uuid", "accountName": "Aravali Ispat Pvt Ltd", "leadId": "uuid",
+  "suitability": { "score": 65, "rangeMax": 80, "coverage": 85, "band": "medium" },
+  "factors": [{ "factor": "continuous_process", "state": "known", "points": 30, "evidenceIds": ["uuid"] },
+              { "factor": "monitoring", "state": "unknown", "points": 0, "evidenceIds": [] }] }
+```
+(`factors` is shortened.)
+
+## CSV columns
+Required: `company_name`. Optional: `website, cin, industry, sub_industry, city, state, facility_name, facility_address, contact_name, job_title, email, phone, source_note, source_url`.
+CSV values are unverified evidence until corroborated or accepted by a person.

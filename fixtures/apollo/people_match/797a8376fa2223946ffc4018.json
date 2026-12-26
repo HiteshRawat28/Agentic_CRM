@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "797a8376fa2223946ffc4018",
+    "first_name": "Ritu",
+    "last_name": "Mockar",
+    "name": "Ritu Mockar",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "ritu.mockar0@mewarweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "820a2e7fbdbce25303c811e2",
+    "employment_history": [
+      {
+        "organization_id": "820a2e7fbdbce25303c811e2",
+        "organization_name": "Mewar Weaving Mills Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

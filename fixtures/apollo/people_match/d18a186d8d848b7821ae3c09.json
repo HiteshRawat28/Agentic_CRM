@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "d18a186d8d848b7821ae3c09",
+    "first_name": "Kiran",
+    "last_name": "Placeholder",
+    "name": "Kiran Placeholder",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "kiran.placeholder0@satpuraprecisionworks-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "b924fbc17b2bfb1a5fcca119",
+    "employment_history": [
+      {
+        "organization_id": "b924fbc17b2bfb1a5fcca119",
+        "organization_name": "Satpura Precision Works Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

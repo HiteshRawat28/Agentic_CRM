@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Jaipur, Rajasthan",
+      "excerpt": "Nilgiri Ispat Pvt Ltd operates a manufacturing plant at Jaipur, Rajasthan.",
+      "sourceUrl": "https://www.nilgiriispat-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "ironmaking, steelmaking and hot rolling",
+      "excerpt": "The plant carries out ironmaking, steelmaking and hot rolling.",
+      "sourceUrl": "https://www.nilgiriispat-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "integrated_steel",
+      "excerpt": "Its production classification is integrated steel.",
+      "sourceUrl": "https://www.nilgiriispat-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "blast furnace blowers",
+      "excerpt": "Equipment on the shop floor includes blast furnace blowers.",
+      "sourceUrl": "https://www.nilgiriispat-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "rolling mill drives",
+      "excerpt": "Equipment on the shop floor includes rolling mill drives.",
+      "sourceUrl": "https://www.nilgiriispat-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "cooling water pumps",
+      "excerpt": "Equipment on the shop floor includes cooling water pumps.",
+      "sourceUrl": "https://www.nilgiriispat-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "gearboxes",
+      "excerpt": "Equipment on the shop floor includes gearboxes.",
+      "sourceUrl": "https://www.nilgiriispat-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://www.nilgiriispat-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 260,
+      "excerpt": "The site employs about 260 people.",
+      "sourceUrl": "https://www.nilgiriispat-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

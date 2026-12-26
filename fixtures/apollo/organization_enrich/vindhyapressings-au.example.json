@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "33a744efae8557f720c1a728",
+    "name": "Vindhya Pressings Pvt Ltd",
+    "primary_domain": "vindhyapressings-au.example",
+    "website_url": "http://www.vindhyapressings-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "stamping fabrication"
+    ],
+    "estimated_num_employees": 2200,
+    "city": "Gurugram",
+    "state": "Haryana",
+    "country": "India",
+    "raw_address": "Gurugram, Haryana, India",
+    "short_description": "Fictional automobile company."
+  }
+}

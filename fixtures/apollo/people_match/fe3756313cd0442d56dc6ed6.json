@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "fe3756313cd0442d56dc6ed6",
+    "first_name": "Neha",
+    "last_name": "Testwala",
+    "name": "Neha Testwala",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "neha.testwala0@coromandelprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "6fea1790398a4f3aa4073042",
+    "employment_history": [
+      {
+        "organization_id": "6fea1790398a4f3aa4073042",
+        "organization_name": "Coromandel Processors Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

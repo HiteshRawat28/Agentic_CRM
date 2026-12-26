@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "56f63a67231acd1c67b4c066",
+    "first_name": "Asha",
+    "last_name": "Demoraj",
+    "name": "Asha Demoraj",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "asha.demoraj0@taptispinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "03eecd85e56192df8a0b13d0",
+    "employment_history": [
+      {
+        "organization_id": "03eecd85e56192df8a0b13d0",
+        "organization_name": "Tapti Spinners Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

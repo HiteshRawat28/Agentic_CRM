@@ -1,0 +1,22 @@
+{
+  "requestId": "f6720f0ba599301564977199",
+  "results": [
+    {
+      "id": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "title": "Konkan Rolling Mills Pvt Ltd - Plant",
+      "url": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Konkan Rolling Mills Pvt Ltd operates a manufacturing plant at Jamshedpur, Jharkhand. The plant carries out hot rolling of long products. Its production classification is rolling mill. Equipment on the shop floor includes mill stand motors. Equipment on the shop floor includes gearboxes. Equipment on the shop floor includes cooling water pumps. Equipment on the shop floor includes roller tables. Production runs continuously in three shifts. The site employs about 120 people.",
+      "highlights": [
+        "Konkan Rolling Mills Pvt Ltd operates a manufacturing plant at Jamshedpur, Jharkhand."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

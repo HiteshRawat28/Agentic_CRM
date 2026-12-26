@@ -1,0 +1,84 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Jaipur, Rajasthan",
+      "excerpt": "Kaveri Jaipur Rolling Mills Pvt Ltd operates a manufacturing plant at Jaipur, Rajasthan.",
+      "sourceUrl": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "hot rolling of long products",
+      "excerpt": "The plant carries out hot rolling of long products.",
+      "sourceUrl": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "rolling_mill",
+      "excerpt": "Its production classification is rolling mill.",
+      "sourceUrl": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "mill stand motors",
+      "excerpt": "Equipment on the shop floor includes mill stand motors.",
+      "sourceUrl": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "gearboxes",
+      "excerpt": "Equipment on the shop floor includes gearboxes.",
+      "sourceUrl": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "cooling water pumps",
+      "excerpt": "Equipment on the shop floor includes cooling water pumps.",
+      "sourceUrl": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "roller tables",
+      "excerpt": "Equipment on the shop floor includes roller tables.",
+      "sourceUrl": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 2200,
+      "excerpt": "The site employs about 2200 people.",
+      "sourceUrl": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "monitoring_system",
+      "value": "PLC/SCADA",
+      "excerpt": "Line status is monitored through a PLC and SCADA system.",
+      "sourceUrl": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

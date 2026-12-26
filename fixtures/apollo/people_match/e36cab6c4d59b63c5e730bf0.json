@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "e36cab6c4d59b63c5e730bf0",
+    "first_name": "Sanjay",
+    "last_name": "Placeholder",
+    "name": "Sanjay Placeholder",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.placeholder2@malwaispat-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "61d285d708ed9482df75ac72",
+    "employment_history": [
+      {
+        "organization_id": "61d285d708ed9482df75ac72",
+        "organization_name": "Malwa Ispat Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

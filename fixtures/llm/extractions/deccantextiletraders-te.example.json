@@ -1,0 +1,12 @@
+{
+  "claims": [
+    {
+      "field": "sub_industry",
+      "value": "trader",
+      "excerpt": "Deccan Textile Traders is a trading company that distributes textile products and owns no factory.",
+      "sourceUrl": "https://www.deccantextiletraders-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

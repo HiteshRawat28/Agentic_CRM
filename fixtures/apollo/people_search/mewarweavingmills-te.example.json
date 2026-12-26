@@ -1,0 +1,56 @@
+{
+  "total_entries": 3,
+  "people": [
+    {
+      "id": "797a8376fa2223946ffc4018",
+      "first_name": "Ritu",
+      "last_name_obfuscated": "Mo***r",
+      "title": "Maintenance Head",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Mewar Weaving Mills Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "e04db308c17fe0c1fb2c63fb",
+      "first_name": "Farah",
+      "last_name_obfuscated": "Sa***n",
+      "title": "Procurement Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Mewar Weaving Mills Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "dfc6506205b594f93a6e2410",
+      "first_name": "Kiran",
+      "last_name_obfuscated": "Mo***r",
+      "title": "Reliability Engineer Lead",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Mewar Weaving Mills Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

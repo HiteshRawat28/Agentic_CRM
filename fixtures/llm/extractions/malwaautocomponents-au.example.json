@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Ludhiana, Punjab",
+      "excerpt": "Malwa Auto Components Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab.",
+      "sourceUrl": "https://www.malwaautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "machining and assembly of components",
+      "excerpt": "The plant carries out machining and assembly of components.",
+      "sourceUrl": "https://www.malwaautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "auto_components",
+      "excerpt": "Its production classification is auto components.",
+      "sourceUrl": "https://www.malwaautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "CNC spindles",
+      "excerpt": "Equipment on the shop floor includes CNC spindles.",
+      "sourceUrl": "https://www.malwaautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "hydraulic power units",
+      "excerpt": "Equipment on the shop floor includes hydraulic power units.",
+      "sourceUrl": "https://www.malwaautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://www.malwaautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "conveyors",
+      "excerpt": "Equipment on the shop floor includes conveyors.",
+      "sourceUrl": "https://www.malwaautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 120,
+      "excerpt": "The site employs about 120 people.",
+      "sourceUrl": "https://www.malwaautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "monitoring_system",
+      "value": "PLC/SCADA",
+      "excerpt": "Line status is monitored through a PLC and SCADA system.",
+      "sourceUrl": "https://www.malwaautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "total_entries": 2,
+  "people": [
+    {
+      "id": "5108264be267297acb79faf3",
+      "first_name": "Ritu",
+      "last_name_obfuscated": "Fi***r",
+      "title": "Operations Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Aravali Raipur Auto Components Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "1221db49215fbc8aee5102fa",
+      "first_name": "Farah",
+      "last_name_obfuscated": "Te***a",
+      "title": "Managing Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Aravali Raipur Auto Components Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

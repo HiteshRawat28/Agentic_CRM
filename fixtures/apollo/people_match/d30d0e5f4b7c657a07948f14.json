@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "d30d0e5f4b7c657a07948f14",
+    "first_name": "Meera",
+    "last_name": "Fixturkar",
+    "name": "Meera Fixturkar",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "meera.fixturkar1@sutlejcastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "693d4d6a8eb377fb3ce58b5b",
+    "employment_history": [
+      {
+        "organization_id": "693d4d6a8eb377fb3ce58b5b",
+        "organization_name": "Sutlej Castings Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

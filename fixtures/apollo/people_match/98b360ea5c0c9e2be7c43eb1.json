@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "98b360ea5c0c9e2be7c43eb1",
+    "first_name": "Kiran",
+    "last_name": "Fixturkar",
+    "name": "Kiran Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.fixturkar1@coromandelprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "6fea1790398a4f3aa4073042",
+    "employment_history": [
+      {
+        "organization_id": "6fea1790398a4f3aa4073042",
+        "organization_name": "Coromandel Processors Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

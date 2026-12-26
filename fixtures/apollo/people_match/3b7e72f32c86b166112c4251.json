@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "3b7e72f32c86b166112c4251",
+    "first_name": "Rohan",
+    "last_name": "Mockar",
+    "name": "Rohan Mockar",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "rohan.mockar0@kutchispat-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "f81f81dfbf250f1a1134a53d",
+    "employment_history": [
+      {
+        "organization_id": "f81f81dfbf250f1a1134a53d",
+        "organization_name": "Kutch Ispat Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

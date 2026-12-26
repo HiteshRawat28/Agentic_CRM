@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "fd058bf21d0f3af77d03488b",
+    "first_name": "Arjun",
+    "last_name": "Testwala",
+    "name": "Arjun Testwala",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "arjun.testwala2@marudharcoimbatoreautocomponents-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "4fc6471469e49de423b49180",
+    "employment_history": [
+      {
+        "organization_id": "4fc6471469e49de423b49180",
+        "organization_name": "Marudhar Coimbatore Auto Components Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

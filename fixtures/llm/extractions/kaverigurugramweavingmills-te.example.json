@@ -1,0 +1,68 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Gurugram, Haryana",
+      "excerpt": "Kaveri Gurugram Weaving Mills Pvt Ltd operates a manufacturing plant at Gurugram, Haryana.",
+      "sourceUrl": "https://www.kaverigurugramweavingmills-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "fabric weaving",
+      "excerpt": "The plant carries out fabric weaving.",
+      "sourceUrl": "https://www.kaverigurugramweavingmills-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "weaving",
+      "excerpt": "Its production classification is weaving.",
+      "sourceUrl": "https://www.kaverigurugramweavingmills-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "air jet looms",
+      "excerpt": "Equipment on the shop floor includes air jet looms.",
+      "sourceUrl": "https://www.kaverigurugramweavingmills-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://www.kaverigurugramweavingmills-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "warping machines",
+      "excerpt": "Equipment on the shop floor includes warping machines.",
+      "sourceUrl": "https://www.kaverigurugramweavingmills-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://www.kaverigurugramweavingmills-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 260,
+      "excerpt": "The site employs about 260 people.",
+      "sourceUrl": "https://www.kaverigurugramweavingmills-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

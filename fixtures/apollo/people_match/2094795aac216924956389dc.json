@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "2094795aac216924956389dc",
+    "first_name": "Vikram",
+    "last_name": "Sampleton",
+    "name": "Vikram Sampleton",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "vikram.sampleton2@sahyadriweavingmills-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "8b77c6c0a69303481aef2e0c",
+    "employment_history": [
+      {
+        "organization_id": "8b77c6c0a69303481aef2e0c",
+        "organization_name": "Sahyadri Weaving Mills Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

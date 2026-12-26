@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "db3222ee6b61c0e2edc357bc",
+    "first_name": "Sanjay",
+    "last_name": "Mockar",
+    "name": "Sanjay Mockar",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.mockar0@marudharcastings-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "13b367d6ccbcdeac28a43ad8",
+    "employment_history": [
+      {
+        "organization_id": "13b367d6ccbcdeac28a43ad8",
+        "organization_name": "Marudhar Castings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

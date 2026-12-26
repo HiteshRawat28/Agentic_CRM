@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "c44cd623f8e6832d5755ffa6",
+    "first_name": "Neha",
+    "last_name": "Sampleton",
+    "name": "Neha Sampleton",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "neha.sampleton3@coromandelprecisionworks-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b2d6d1551dbc6829095da7d8",
+    "employment_history": [
+      {
+        "organization_id": "b2d6d1551dbc6829095da7d8",
+        "organization_name": "Coromandel Precision Works Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

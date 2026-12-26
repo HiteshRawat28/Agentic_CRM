@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "18233a9c1eea628187245cbb",
+    "first_name": "Farah",
+    "last_name": "Demoraj",
+    "name": "Farah Demoraj",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "farah.demoraj3@vindhyaspinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "5f4d6114846d09007df6f41a",
+    "employment_history": [
+      {
+        "organization_id": "5f4d6114846d09007df6f41a",
+        "organization_name": "Vindhya Spinners Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

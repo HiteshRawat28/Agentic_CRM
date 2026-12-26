@@ -1,0 +1,73 @@
+{
+  "total_entries": 4,
+  "people": [
+    {
+      "id": "f2f6f2a21cad7868d4a8082e",
+      "first_name": "Rohan",
+      "last_name_obfuscated": "Sa***n",
+      "title": "Operations Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Coromandel Precision Works Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "81a168bea5f85b2c90582ca9",
+      "first_name": "Imran",
+      "last_name_obfuscated": "Mo***r",
+      "title": "Reliability Engineer Lead",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Coromandel Precision Works Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "5548d0690c20db3d774ade2c",
+      "first_name": "Asha",
+      "last_name_obfuscated": "Pl***r",
+      "title": "Procurement Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Coromandel Precision Works Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "c44cd623f8e6832d5755ffa6",
+      "first_name": "Neha",
+      "last_name_obfuscated": "Sa***n",
+      "title": "Maintenance Head",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Coromandel Precision Works Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

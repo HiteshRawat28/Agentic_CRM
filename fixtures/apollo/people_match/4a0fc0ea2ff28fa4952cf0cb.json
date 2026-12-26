@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "4a0fc0ea2ff28fa4952cf0cb",
+    "first_name": "Rohan",
+    "last_name": "Placeholder",
+    "name": "Rohan Placeholder",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "rohan.placeholder1@aravalispinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "de4de71a78fd66e0b2689d7a",
+    "employment_history": [
+      {
+        "organization_id": "de4de71a78fd66e0b2689d7a",
+        "organization_name": "Aravali Spinners Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

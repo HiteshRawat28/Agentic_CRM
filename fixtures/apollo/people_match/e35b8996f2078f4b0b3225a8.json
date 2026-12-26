@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "e35b8996f2078f4b0b3225a8",
+    "first_name": "Rohan",
+    "last_name": "Demoraj",
+    "name": "Rohan Demoraj",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "rohan.demoraj0@godavaripressings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "ccb1404647c6c9975a6c761f",
+    "employment_history": [
+      {
+        "organization_id": "ccb1404647c6c9975a6c761f",
+        "organization_name": "Godavari Pressings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

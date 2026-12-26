@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "3846b3c88a0c0827f4d5dcd4",
+    "first_name": "Vikram",
+    "last_name": "Fixturkar",
+    "name": "Vikram Fixturkar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "vikram.fixturkar1@sahyadricoimbatoreautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b8457bd55a3f3ca289e9db52",
+    "employment_history": [
+      {
+        "organization_id": "b8457bd55a3f3ca289e9db52",
+        "organization_name": "Sahyadri Coimbatore Auto Components Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

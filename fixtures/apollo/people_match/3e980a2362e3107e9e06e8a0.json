@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "3e980a2362e3107e9e06e8a0",
+    "first_name": "Divya",
+    "last_name": "Placeholder",
+    "name": "Divya Placeholder",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "divya.placeholder2@taptiispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "2e70615fca11b20e6398529e",
+    "employment_history": [
+      {
+        "organization_id": "2e70615fca11b20e6398529e",
+        "organization_name": "Tapti Ispat Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

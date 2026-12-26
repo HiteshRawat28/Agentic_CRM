@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "d7e29569593876c485a3c7f4",
+    "first_name": "Rohan",
+    "last_name": "Fixturkar",
+    "name": "Rohan Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "rohan.fixturkar2@satpuraapparels-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "527b430964b32a844c1b2fbf",
+    "employment_history": [
+      {
+        "organization_id": "527b430964b32a844c1b2fbf",
+        "organization_name": "Satpura Apparels Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "a45ede12f0e2695680ef59f6",
+    "name": "Sutlej Processors Pvt Ltd",
+    "primary_domain": "sutlejprocessors-te.example",
+    "website_url": "http://www.sutlejprocessors-te.example",
+    "industry": "textile",
+    "keywords": [
+      "processing dyeing"
+    ],
+    "estimated_num_employees": 260,
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "raw_address": "Chennai, Tamil Nadu, India",
+    "short_description": "Fictional textile company."
+  }
+}

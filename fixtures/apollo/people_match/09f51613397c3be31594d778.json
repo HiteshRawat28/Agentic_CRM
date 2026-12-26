@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "09f51613397c3be31594d778",
+    "first_name": "Kiran",
+    "last_name": "Placeholder",
+    "name": "Kiran Placeholder",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.placeholder1@narmadasuratweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "ac893c092cc1d082162d4fd3",
+    "employment_history": [
+      {
+        "organization_id": "ac893c092cc1d082162d4fd3",
+        "organization_name": "Narmada Surat Weaving Mills Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

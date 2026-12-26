@@ -1,0 +1,39 @@
+{
+  "total_entries": 2,
+  "people": [
+    {
+      "id": "d6d06623d6cc94efa6f7ed32",
+      "first_name": "Sanjay",
+      "last_name_obfuscated": "Mo***r",
+      "title": "Procurement Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Kaveri Chennai Precision Works Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "3d1763bb0f5c2d6a02370c2c",
+      "first_name": "Neha",
+      "last_name_obfuscated": "Te***a",
+      "title": "Plant Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Kaveri Chennai Precision Works Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "0ae02c7819e3edc3b6eedf36",
+    "first_name": "Vikram",
+    "last_name": "Demoraj",
+    "name": "Vikram Demoraj",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "vikram.demoraj2@taptispinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "03eecd85e56192df8a0b13d0",
+    "employment_history": [
+      {
+        "organization_id": "03eecd85e56192df8a0b13d0",
+        "organization_name": "Tapti Spinners Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "0b300d01f7ab16a4ff419bc3",
+    "first_name": "Sanjay",
+    "last_name": "Fixturkar",
+    "name": "Sanjay Fixturkar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.fixturkar2@chambalrollingmills-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "7f4e9de295695cf6b3faec61",
+    "employment_history": [
+      {
+        "organization_id": "7f4e9de295695cf6b3faec61",
+        "organization_name": "Chambal Rolling Mills Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

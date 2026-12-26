@@ -1,0 +1,20 @@
+company_name,website,industry,sub_industry,city,state,contact_name,job_title,email,phone,source_note
+Malwa Ispat Pvt Ltd,malwaispat-st.example,steel,integrated_steel,Ahmedabad,Gujarat,,,,+910000086775,mock trade list
+Doab Rolling Mills Pvt Ltd,doabrollingmills-st.example,steel,rolling_mill,Bhilwara,Rajasthan,,,,+910000046970,mock trade list
+Coromandel Castings Pvt Ltd,coromandelcastings-st.example,steel,foundry_casting,Raipur,Chhattisgarh,,,,+910000053137,mock trade list
+Tapti Ispat Pvt Ltd,taptiispat-st.example,steel,integrated_steel,Ahmedabad,Gujarat,,,,+910000016895,mock trade list
+Chambal Rolling Mills Pvt Ltd,chambalrollingmills-st.example,steel,rolling_mill,Surat,Gujarat,,,,+910000058658,mock trade list
+Sutlej Castings Pvt Ltd,sutlejcastings-st.example,steel,foundry_casting,Jaipur,Rajasthan,,,,+910000025194,mock trade list
+Kutch Ispat Pvt Ltd,kutchispat-st.example,steel,integrated_steel,Jamshedpur,Jharkhand,,,,+910000014431,mock trade list
+Mewar Rolling Mills Pvt Ltd,mewarrollingmills-st.example,steel,rolling_mill,Bhilwara,Rajasthan,,,,+910000044369,mock trade list
+Aravali Pune Castings Pvt Ltd,aravalipunecastings-st.example,steel,foundry_casting,Pune,Maharashtra,,,,+910000031962,mock trade list
+Deccan Coimbatore Ispat Pvt Ltd,deccancoimbatoreispat-st.example,steel,integrated_steel,Coimbatore,Tamil Nadu,,,,+910000005725,mock trade list
+Kaveri Jaipur Rolling Mills Pvt Ltd,kaverijaipurrollingmills-st.example,steel,rolling_mill,Jaipur,Rajasthan,,,,+910000068197,mock trade list
+Vindhya Coimbatore Castings Pvt Ltd,vindhyacoimbatorecastings-st.example,steel,foundry_casting,Coimbatore,Tamil Nadu,,,,+910000027891,mock trade list
+Malwa Ispat Pvt Ltd,malwaispat-st.example,steel,integrated_steel,Ahmedabad,Gujarat,,,,+910000086775,mock trade list
+DOAB ROLLING MILLS PRIVATE LIMITED,https://www.doabrollingmills-st.example/about,steel,rolling_mill,Bhilwara,Rajasthan,,,,+910000046970,mock trade list
+Coromaandel Castings Pvt Ltd,,steel,foundry_casting,Raipur,Chhattisgarh,,,,+910000053137,mock trade list
+Tapti Ispat Pvt Ltd Logistics,taptiispat-st.example,steel,integrated_steel,Ahmedabad,Gujarat,,,,+910000016895,mock trade list
+,chambalrollingmills-st.example,steel,rolling_mill,Surat,Gujarat,,,,+910000058658,mock trade list
+Sutlej Castings Pvt Ltd,sutlejcastings-st.example,steel,foundry_casting,Jaipur,Rajasthan,,,not-an-email,+910000025194,mock trade list
+Kutch Ispat Pvt Ltd,kutchispat-st.example,steel,integrated_steel,Jamshedpur,Jharkhand,,,,+910000014431,"=HYPERLINK(""http://x.example"")"

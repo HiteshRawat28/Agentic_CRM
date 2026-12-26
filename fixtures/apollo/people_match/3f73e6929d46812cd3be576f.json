@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "3f73e6929d46812cd3be576f",
+    "first_name": "Divya",
+    "last_name": "Fixturkar",
+    "name": "Divya Fixturkar",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "divya.fixturkar2@vindhyaispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b433b2a8c7a97fa3f552b481",
+    "employment_history": [
+      {
+        "organization_id": "b433b2a8c7a97fa3f552b481",
+        "organization_name": "Vindhya Ispat Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

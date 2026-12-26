@@ -1,0 +1,39 @@
+{
+  "total_entries": 2,
+  "people": [
+    {
+      "id": "30bf883545ba9aebe48270b3",
+      "first_name": "Ritu",
+      "last_name_obfuscated": "Fi***r",
+      "title": "Reliability Engineer Lead",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Vindhya Raipur Pressings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "5021e603d0127e9e2265723d",
+      "first_name": "Meera",
+      "last_name_obfuscated": "Te***a",
+      "title": "Procurement Manager",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Vindhya Raipur Pressings Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

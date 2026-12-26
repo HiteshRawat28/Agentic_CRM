@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "2286d39292ce810f9aabe94e",
+    "first_name": "Ritu",
+    "last_name": "Demoraj",
+    "name": "Ritu Demoraj",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.demoraj2@aravalipunecastings-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "fb6888bad951e386e4a75ff4",
+    "employment_history": [
+      {
+        "organization_id": "fb6888bad951e386e4a75ff4",
+        "organization_name": "Aravali Pune Castings Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

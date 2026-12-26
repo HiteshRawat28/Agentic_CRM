@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "d9afe80c19b1bf8b4887d511",
+    "first_name": "Divya",
+    "last_name": "Placeholder",
+    "name": "Divya Placeholder",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "divya.placeholder3@marudharautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "303e60ad882049a5810163e0",
+    "employment_history": [
+      {
+        "organization_id": "303e60ad882049a5810163e0",
+        "organization_name": "Marudhar Auto Components Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

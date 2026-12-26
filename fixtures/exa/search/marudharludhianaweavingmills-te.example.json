@@ -1,0 +1,22 @@
+{
+  "requestId": "3a650441395b84479d9936f9",
+  "results": [
+    {
+      "id": "https://www.marudharludhianaweavingmills-te.example/plant",
+      "title": "Marudhar Ludhiana Weaving Mills Pvt Ltd - Plant",
+      "url": "https://www.marudharludhianaweavingmills-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Marudhar Ludhiana Weaving Mills Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab. The plant carries out fabric weaving. Its production classification is weaving. Equipment on the shop floor includes air jet looms. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes warping machines. Production runs continuously in three shifts. The site employs about 480 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Marudhar Ludhiana Weaving Mills Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

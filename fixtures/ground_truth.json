@@ -1,0 +1,1124 @@
+[
+  {
+    "apolloId": "36ff9566ed19c3ecaf61e78b",
+    "name": "Aravali Ispat Pvt Ltd",
+    "domain": "aravaliispat-st.example",
+    "industry": "steel",
+    "scenario": "ideal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "ca8fc67e4f53790ab29f41cc",
+    "name": "Deccan Steel Traders",
+    "domain": "deccansteeltraders-st.example",
+    "industry": "steel",
+    "scenario": "trader",
+    "expectedFit": "not_fit",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "d3c6c5e103432b00ad42b1f2",
+    "name": "Kaveri Castings Pvt Ltd",
+    "domain": "kavericastings-st.example",
+    "industry": "steel",
+    "scenario": "no_evidence",
+    "expectedFit": "incomplete",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "b433b2a8c7a97fa3f552b481",
+    "name": "Vindhya Ispat Pvt Ltd",
+    "domain": "vindhyaispat-st.example",
+    "industry": "steel",
+    "scenario": "conflict",
+    "expectedFit": "needs_review",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "5f80c89e15ced7ccfcea5f81",
+    "name": "Sahyadri Rolling Mills Pvt Ltd",
+    "domain": "sahyadrirollingmills-st.example",
+    "industry": "steel",
+    "scenario": "weak_source",
+    "expectedFit": "needs_review",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "e72cfb0b85a3bf9420a7f562",
+    "name": "Narmada Castings Pvt Ltd",
+    "domain": "narmadacastings-st.example",
+    "industry": "steel",
+    "scenario": "foreign_only",
+    "expectedFit": "not_fit",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "a6fc61d0a1e3255704caa0c8",
+    "name": "Satpura Fabricators Pvt Ltd",
+    "domain": "satpurafabricators-st.example",
+    "industry": "steel",
+    "scenario": "review_subindustry",
+    "expectedFit": "needs_review",
+    "expectedSuitability": {
+      "score": 30,
+      "coverage": 50,
+      "band": "low"
+    }
+  },
+  {
+    "apolloId": "da6132c9349df5ab826fb51e",
+    "name": "Konkan Rolling Mills Pvt Ltd",
+    "domain": null,
+    "industry": "steel",
+    "scenario": "no_domain",
+    "expectedFit": "needs_review",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "13b367d6ccbcdeac28a43ad8",
+    "name": "Marudhar Castings Pvt Ltd",
+    "domain": "marudharcastings-st.example",
+    "industry": "steel",
+    "scenario": "plant_outside_hq",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 55,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "88c79646be391740492d719d",
+    "name": "Nilgiri Ispat Pvt Ltd",
+    "domain": "nilgiriispat-st.example",
+    "industry": "steel",
+    "scenario": "injection",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 75,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "c523d27d846bff853673648e",
+    "name": "Shivalik Rolling Mills Pvt Ltd",
+    "domain": "shivalikrollingmills-st.example",
+    "industry": "steel",
+    "scenario": "no_contacts",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "75490ab6ec7142d25e84bc0d",
+    "name": "Godavari Castings Pvt Ltd",
+    "domain": "godavaricastings-st.example",
+    "industry": "steel",
+    "scenario": "foreign_hq_india_plant",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 45,
+      "coverage": 50,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "61d285d708ed9482df75ac72",
+    "name": "Malwa Ispat Pvt Ltd",
+    "domain": "malwaispat-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 100,
+      "coverage": 100,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "e8d4993a9a5b8ecb428c7bf0",
+    "name": "Doab Rolling Mills Pvt Ltd",
+    "domain": "doabrollingmills-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "a9a4d9b149dc80cc59ce53ec",
+    "name": "Coromandel Castings Pvt Ltd",
+    "domain": "coromandelcastings-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "2e70615fca11b20e6398529e",
+    "name": "Tapti Ispat Pvt Ltd",
+    "domain": "taptiispat-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 90,
+      "coverage": 100,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "7f4e9de295695cf6b3faec61",
+    "name": "Chambal Rolling Mills Pvt Ltd",
+    "domain": "chambalrollingmills-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "693d4d6a8eb377fb3ce58b5b",
+    "name": "Sutlej Castings Pvt Ltd",
+    "domain": "sutlejcastings-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 60,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "f81f81dfbf250f1a1134a53d",
+    "name": "Kutch Ispat Pvt Ltd",
+    "domain": "kutchispat-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 85,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "154503517bbf5a5cfbdf6b32",
+    "name": "Mewar Rolling Mills Pvt Ltd",
+    "domain": "mewarrollingmills-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "fb6888bad951e386e4a75ff4",
+    "name": "Aravali Pune Castings Pvt Ltd",
+    "domain": "aravalipunecastings-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 40,
+      "coverage": 50,
+      "band": "low"
+    }
+  },
+  {
+    "apolloId": "614b023dbf64fdddf0a6b683",
+    "name": "Deccan Coimbatore Ispat Pvt Ltd",
+    "domain": "deccancoimbatoreispat-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 85,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "5dfea005d6599839a8dd88f4",
+    "name": "Kaveri Jaipur Rolling Mills Pvt Ltd",
+    "domain": "kaverijaipurrollingmills-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 90,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "e651e9930c95c756571c78d7",
+    "name": "Vindhya Coimbatore Castings Pvt Ltd",
+    "domain": "vindhyacoimbatorecastings-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 50,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "53d9f5b21cdc68e11baf24d2",
+    "name": "Sahyadri Raipur Ispat Pvt Ltd",
+    "domain": "sahyadriraipurispat-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "f8717305034adb8c204b2411",
+    "name": "Narmada Jaipur Rolling Mills Pvt Ltd",
+    "domain": "narmadajaipurrollingmills-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 75,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "887b684af81399466b5f8c96",
+    "name": "Satpura Raipur Castings Pvt Ltd",
+    "domain": "satpuraraipurcastings-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "10b0b1118fda7f396a1e1d9a",
+    "name": "Konkan Pune Ispat Pvt Ltd",
+    "domain": "konkanpuneispat-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 90,
+      "coverage": 100,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "fb218100929f5d53f71778f8",
+    "name": "Marudhar Bhilwara Rolling Mills Pvt Ltd",
+    "domain": "marudharbhilwararollingmills-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 75,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "6508af130a2e04583b499a9c",
+    "name": "Nilgiri Jaipur Castings Pvt Ltd",
+    "domain": "nilgirijaipurcastings-st.example",
+    "industry": "steel",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 45,
+      "coverage": 50,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "0014875c54f67e33790a856e",
+    "name": "Aravali Auto Components Pvt Ltd",
+    "domain": "aravaliautocomponents-au.example",
+    "industry": "automobile",
+    "scenario": "ideal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 50,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "525a8f73fa0519724843f3c0",
+    "name": "Deccan Automobile Traders",
+    "domain": "deccanautomobiletraders-au.example",
+    "industry": "automobile",
+    "scenario": "trader",
+    "expectedFit": "not_fit",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "35cb7f044644ae51be1e6452",
+    "name": "Kaveri Precision Works Pvt Ltd",
+    "domain": "kaveriprecisionworks-au.example",
+    "industry": "automobile",
+    "scenario": "no_evidence",
+    "expectedFit": "incomplete",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "33a744efae8557f720c1a728",
+    "name": "Vindhya Pressings Pvt Ltd",
+    "domain": "vindhyapressings-au.example",
+    "industry": "automobile",
+    "scenario": "conflict",
+    "expectedFit": "needs_review",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "5490a99c949676b455be680f",
+    "name": "Sahyadri Auto Components Pvt Ltd",
+    "domain": "sahyadriautocomponents-au.example",
+    "industry": "automobile",
+    "scenario": "weak_source",
+    "expectedFit": "needs_review",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 50,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "45aad0da5e3721b02076ec8a",
+    "name": "Narmada Forgings Pvt Ltd",
+    "domain": "narmadaforgings-au.example",
+    "industry": "automobile",
+    "scenario": "foreign_only",
+    "expectedFit": "not_fit",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "b924fbc17b2bfb1a5fcca119",
+    "name": "Satpura Precision Works Pvt Ltd",
+    "domain": "satpuraprecisionworks-au.example",
+    "industry": "automobile",
+    "scenario": "review_subindustry",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 30,
+      "coverage": 50,
+      "band": "low"
+    }
+  },
+  {
+    "apolloId": "a3054e68275352244e9afaa7",
+    "name": "Konkan Pressings Pvt Ltd",
+    "domain": null,
+    "industry": "automobile",
+    "scenario": "no_domain",
+    "expectedFit": "needs_review",
+    "expectedSuitability": {
+      "score": 40,
+      "coverage": 50,
+      "band": "low"
+    }
+  },
+  {
+    "apolloId": "303e60ad882049a5810163e0",
+    "name": "Marudhar Auto Components Pvt Ltd",
+    "domain": "marudharautocomponents-au.example",
+    "industry": "automobile",
+    "scenario": "plant_outside_hq",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 45,
+      "coverage": 50,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "e56bea428896d3202c1edc74",
+    "name": "Nilgiri Forgings Pvt Ltd",
+    "domain": "nilgiriforgings-au.example",
+    "industry": "automobile",
+    "scenario": "injection",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "e50d16765a57c82ba5227d9e",
+    "name": "Shivalik Precision Works Pvt Ltd",
+    "domain": "shivalikprecisionworks-au.example",
+    "industry": "automobile",
+    "scenario": "no_contacts",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 30,
+      "coverage": 50,
+      "band": "low"
+    }
+  },
+  {
+    "apolloId": "ccb1404647c6c9975a6c761f",
+    "name": "Godavari Pressings Pvt Ltd",
+    "domain": "godavaripressings-au.example",
+    "industry": "automobile",
+    "scenario": "foreign_hq_india_plant",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "d1285048db7b052fa4b2ee53",
+    "name": "Malwa Auto Components Pvt Ltd",
+    "domain": "malwaautocomponents-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "4d8d217230d784e869d4f80e",
+    "name": "Doab Forgings Pvt Ltd",
+    "domain": "doabforgings-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "b2d6d1551dbc6829095da7d8",
+    "name": "Coromandel Precision Works Pvt Ltd",
+    "domain": "coromandelprecisionworks-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 30,
+      "coverage": 50,
+      "band": "low"
+    }
+  },
+  {
+    "apolloId": "c2a4af9ba0261cf22b9faff5",
+    "name": "Tapti Pressings Pvt Ltd",
+    "domain": "taptipressings-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 60,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "f7bc4c7f7d60514838a20693",
+    "name": "Chambal Auto Components Pvt Ltd",
+    "domain": "chambalautocomponents-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 60,
+      "coverage": 70,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "15bdb66d793194e51aafcc2c",
+    "name": "Sutlej Forgings Pvt Ltd",
+    "domain": "sutlejforgings-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "e8eab1df21cd62befe4e7b4d",
+    "name": "Kutch Precision Works Pvt Ltd",
+    "domain": "kutchprecisionworks-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 40,
+      "coverage": 60,
+      "band": "low"
+    }
+  },
+  {
+    "apolloId": "196725b853eaadfc62eb4cd9",
+    "name": "Mewar Pressings Pvt Ltd",
+    "domain": "mewarpressings-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "0a63e5fb7566dcf97788b0ff",
+    "name": "Aravali Raipur Auto Components Pvt Ltd",
+    "domain": "aravaliraipurautocomponents-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 55,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "8e0f395f2c5b942ad0aa3fee",
+    "name": "Deccan Jamshedpur Forgings Pvt Ltd",
+    "domain": "deccanjamshedpurforgings-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "ea6345f43f81bdf25ea8b323",
+    "name": "Kaveri Chennai Precision Works Pvt Ltd",
+    "domain": "kaverichennaiprecisionworks-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 30,
+      "coverage": 50,
+      "band": "low"
+    }
+  },
+  {
+    "apolloId": "f8bd75e686ae3f2db8dc4939",
+    "name": "Vindhya Raipur Pressings Pvt Ltd",
+    "domain": "vindhyaraipurpressings-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "b8457bd55a3f3ca289e9db52",
+    "name": "Sahyadri Coimbatore Auto Components Pvt Ltd",
+    "domain": "sahyadricoimbatoreautocomponents-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 45,
+      "coverage": 50,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "2baa4e7f6aac0a60c4fd24a4",
+    "name": "Narmada Bhilwara Forgings Pvt Ltd",
+    "domain": "narmadabhilwaraforgings-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 90,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "06245e9d8d74f2b7fbed2407",
+    "name": "Satpura Coimbatore Precision Works Pvt Ltd",
+    "domain": "satpuracoimbatoreprecisionworks-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "249cbc10963511cbe00c7ac5",
+    "name": "Konkan Raipur Pressings Pvt Ltd",
+    "domain": "konkanraipurpressings-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "4fc6471469e49de423b49180",
+    "name": "Marudhar Coimbatore Auto Components Pvt Ltd",
+    "domain": "marudharcoimbatoreautocomponents-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 60,
+      "coverage": 70,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "7de0df565983588af3ef03b3",
+    "name": "Nilgiri Nashik Forgings Pvt Ltd",
+    "domain": "nilgirinashikforgings-au.example",
+    "industry": "automobile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 75,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "de4de71a78fd66e0b2689d7a",
+    "name": "Aravali Spinners Pvt Ltd",
+    "domain": "aravalispinners-te.example",
+    "industry": "textile",
+    "scenario": "ideal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "3259c5b8f3d846e7d60a4335",
+    "name": "Deccan Textile Traders",
+    "domain": "deccantextiletraders-te.example",
+    "industry": "textile",
+    "scenario": "trader",
+    "expectedFit": "not_fit",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "2e38ed77aa509396598eaa98",
+    "name": "Kaveri Processors Pvt Ltd",
+    "domain": "kaveriprocessors-te.example",
+    "industry": "textile",
+    "scenario": "no_evidence",
+    "expectedFit": "incomplete",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "5f4d6114846d09007df6f41a",
+    "name": "Vindhya Spinners Pvt Ltd",
+    "domain": "vindhyaspinners-te.example",
+    "industry": "textile",
+    "scenario": "conflict",
+    "expectedFit": "needs_review",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "8b77c6c0a69303481aef2e0c",
+    "name": "Sahyadri Weaving Mills Pvt Ltd",
+    "domain": "sahyadriweavingmills-te.example",
+    "industry": "textile",
+    "scenario": "weak_source",
+    "expectedFit": "needs_review",
+    "expectedSuitability": {
+      "score": 75,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "ed233eca4c76b4095c3e3f37",
+    "name": "Narmada Processors Pvt Ltd",
+    "domain": "narmadaprocessors-te.example",
+    "industry": "textile",
+    "scenario": "foreign_only",
+    "expectedFit": "not_fit",
+    "expectedSuitability": null
+  },
+  {
+    "apolloId": "527b430964b32a844c1b2fbf",
+    "name": "Satpura Apparels Pvt Ltd",
+    "domain": "satpuraapparels-te.example",
+    "industry": "textile",
+    "scenario": "review_subindustry",
+    "expectedFit": "needs_review",
+    "expectedSuitability": {
+      "score": 50,
+      "coverage": 60,
+      "band": "medium"
+    }
+  },
+  {
+    "apolloId": "46195807dbe1e4340e9a47d1",
+    "name": "Konkan Weaving Mills Pvt Ltd",
+    "domain": null,
+    "industry": "textile",
+    "scenario": "no_domain",
+    "expectedFit": "needs_review",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "3f130bd21c04ee1010a2dd39",
+    "name": "Marudhar Processors Pvt Ltd",
+    "domain": "marudharprocessors-te.example",
+    "industry": "textile",
+    "scenario": "plant_outside_hq",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "83e6e2678a496e6a89a39b5a",
+    "name": "Nilgiri Spinners Pvt Ltd",
+    "domain": "nilgirispinners-te.example",
+    "industry": "textile",
+    "scenario": "injection",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 75,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "345122e34fc0142e24662baa",
+    "name": "Shivalik Weaving Mills Pvt Ltd",
+    "domain": "shivalikweavingmills-te.example",
+    "industry": "textile",
+    "scenario": "no_contacts",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "6131954912af2f99224338e1",
+    "name": "Godavari Processors Pvt Ltd",
+    "domain": "godavariprocessors-te.example",
+    "industry": "textile",
+    "scenario": "foreign_hq_india_plant",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "2b618f91d0e385fc0bc3d4e0",
+    "name": "Malwa Spinners Pvt Ltd",
+    "domain": "malwaspinners-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 85,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "a2076204a374d39f67b7d473",
+    "name": "Doab Weaving Mills Pvt Ltd",
+    "domain": "doabweavingmills-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "6fea1790398a4f3aa4073042",
+    "name": "Coromandel Processors Pvt Ltd",
+    "domain": "coromandelprocessors-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 80,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "03eecd85e56192df8a0b13d0",
+    "name": "Tapti Spinners Pvt Ltd",
+    "domain": "taptispinners-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "d45f51684e8253366438b84d",
+    "name": "Chambal Weaving Mills Pvt Ltd",
+    "domain": "chambalweavingmills-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 85,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "a45ede12f0e2695680ef59f6",
+    "name": "Sutlej Processors Pvt Ltd",
+    "domain": "sutlejprocessors-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 75,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "b348deda72c152c5b0b9969a",
+    "name": "Kutch Spinners Pvt Ltd",
+    "domain": "kutchspinners-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 75,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "820a2e7fbdbce25303c811e2",
+    "name": "Mewar Weaving Mills Pvt Ltd",
+    "domain": "mewarweavingmills-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "9d5cc4f043c21194e1638ffc",
+    "name": "Aravali Jamshedpur Processors Pvt Ltd",
+    "domain": "aravalijamshedpurprocessors-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 75,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "720ebe48f48e57534f3dc93b",
+    "name": "Deccan Ahmedabad Spinners Pvt Ltd",
+    "domain": "deccanahmedabadspinners-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 85,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "4d7f17ae5c48502e8d82b798",
+    "name": "Kaveri Gurugram Weaving Mills Pvt Ltd",
+    "domain": "kaverigurugramweavingmills-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 75,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "76b9942c3c1663f6d631f894",
+    "name": "Vindhya Bhilwara Processors Pvt Ltd",
+    "domain": "vindhyabhilwaraprocessors-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 90,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "77121f8c694c375420149eab",
+    "name": "Sahyadri Surat Spinners Pvt Ltd",
+    "domain": "sahyadrisuratspinners-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 90,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "ac893c092cc1d082162d4fd3",
+    "name": "Narmada Surat Weaving Mills Pvt Ltd",
+    "domain": "narmadasuratweavingmills-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "4de6db178924cd4b92d5dfda",
+    "name": "Satpura Jamshedpur Processors Pvt Ltd",
+    "domain": "satpurajamshedpurprocessors-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 95,
+      "coverage": 100,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "4a405b407da8c90946dd6bd1",
+    "name": "Konkan Ahmedabad Spinners Pvt Ltd",
+    "domain": "konkanahmedabadspinners-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "973d3107f8103c7cc00162d4",
+    "name": "Marudhar Ludhiana Weaving Mills Pvt Ltd",
+    "domain": "marudharludhianaweavingmills-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 85,
+      "coverage": 90,
+      "band": "high"
+    }
+  },
+  {
+    "apolloId": "33c68b458a95e65cc9436140",
+    "name": "Nilgiri Pune Processors Pvt Ltd",
+    "domain": "nilgiripuneprocessors-te.example",
+    "industry": "textile",
+    "scenario": "normal",
+    "expectedFit": "qualified",
+    "expectedSuitability": {
+      "score": 70,
+      "coverage": 80,
+      "band": "high"
+    }
+  }
+]

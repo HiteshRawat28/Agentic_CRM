@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "829708cdd7e39bc91e2389a4",
+    "first_name": "Kiran",
+    "last_name": "Placeholder",
+    "name": "Kiran Placeholder",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "kiran.placeholder0@marudharprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "3f130bd21c04ee1010a2dd39",
+    "employment_history": [
+      {
+        "organization_id": "3f130bd21c04ee1010a2dd39",
+        "organization_name": "Marudhar Processors Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "59adfddc304a3d9ec976ab4e",
+    "first_name": "Vikram",
+    "last_name": "Fixturkar",
+    "name": "Vikram Fixturkar",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "vikram.fixturkar1@sutlejforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "15bdb66d793194e51aafcc2c",
+    "employment_history": [
+      {
+        "organization_id": "15bdb66d793194e51aafcc2c",
+        "organization_name": "Sutlej Forgings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "requestId": "ff6b6aa00a099d4e425be0a1",
+  "results": [
+    {
+      "id": "https://www.shivalikprecisionworks-au.example/plant",
+      "title": "Shivalik Precision Works Pvt Ltd - Plant",
+      "url": "https://www.shivalikprecisionworks-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Shivalik Precision Works Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra. The plant carries out precision CNC machining. Its production classification is cnc machining. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes coolant pumps. The site employs about 45 people.",
+      "highlights": [
+        "Shivalik Precision Works Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

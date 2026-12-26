@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "6e99caffc177eba976b30bd5",
+    "first_name": "Rohan",
+    "last_name": "Demoraj",
+    "name": "Rohan Demoraj",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "rohan.demoraj3@satpuraapparels-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "527b430964b32a844c1b2fbf",
+    "employment_history": [
+      {
+        "organization_id": "527b430964b32a844c1b2fbf",
+        "organization_name": "Satpura Apparels Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

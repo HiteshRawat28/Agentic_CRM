@@ -1,0 +1,22 @@
+{
+  "requestId": "cfe9b760bd566f8baffd9297",
+  "results": [
+    {
+      "id": "https://www.sutlejforgings-au.example/plant",
+      "title": "Sutlej Forgings Pvt Ltd - Plant",
+      "url": "https://www.sutlejforgings-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Sutlej Forgings Pvt Ltd operates a manufacturing plant at Pune, Maharashtra. The plant carries out closed die forging and heat treatment. Its production classification is forging casting. Equipment on the shop floor includes forging presses. Equipment on the shop floor includes furnace blowers. Equipment on the shop floor includes air compressors. Production runs continuously in three shifts. The site employs about 900 people.",
+      "highlights": [
+        "Sutlej Forgings Pvt Ltd operates a manufacturing plant at Pune, Maharashtra."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

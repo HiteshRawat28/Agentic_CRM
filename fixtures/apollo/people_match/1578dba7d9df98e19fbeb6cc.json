@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "1578dba7d9df98e19fbeb6cc",
+    "first_name": "Sanjay",
+    "last_name": "Testwala",
+    "name": "Sanjay Testwala",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "sanjay.testwala1@konkanraipurpressings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "249cbc10963511cbe00c7ac5",
+    "employment_history": [
+      {
+        "organization_id": "249cbc10963511cbe00c7ac5",
+        "organization_name": "Konkan Raipur Pressings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

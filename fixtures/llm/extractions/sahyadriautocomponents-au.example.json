@@ -1,0 +1,68 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Jamshedpur, Jharkhand",
+      "excerpt": "Sahyadri Auto Components Pvt Ltd operates a manufacturing plant at Jamshedpur, Jharkhand.",
+      "sourceUrl": "https://directory.example/5490a99c949676b455be680f/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "machining and assembly of components",
+      "excerpt": "The plant carries out machining and assembly of components.",
+      "sourceUrl": "https://directory.example/5490a99c949676b455be680f/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "sub_industry",
+      "value": "auto_components",
+      "excerpt": "Its production classification is auto components.",
+      "sourceUrl": "https://directory.example/5490a99c949676b455be680f/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "CNC spindles",
+      "excerpt": "Equipment on the shop floor includes CNC spindles.",
+      "sourceUrl": "https://directory.example/5490a99c949676b455be680f/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "hydraulic power units",
+      "excerpt": "Equipment on the shop floor includes hydraulic power units.",
+      "sourceUrl": "https://directory.example/5490a99c949676b455be680f/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://directory.example/5490a99c949676b455be680f/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "conveyors",
+      "excerpt": "Equipment on the shop floor includes conveyors.",
+      "sourceUrl": "https://directory.example/5490a99c949676b455be680f/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "scale_employees",
+      "value": 900,
+      "excerpt": "The site employs about 900 people.",
+      "sourceUrl": "https://directory.example/5490a99c949676b455be680f/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    }
+  ]
+}

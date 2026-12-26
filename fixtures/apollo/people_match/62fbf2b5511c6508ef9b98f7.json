@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "62fbf2b5511c6508ef9b98f7",
+    "first_name": "Meera",
+    "last_name": "Testwala",
+    "name": "Meera Testwala",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "meera.testwala2@marudharbhilwararollingmills-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "fb218100929f5d53f71778f8",
+    "employment_history": [
+      {
+        "organization_id": "fb218100929f5d53f71778f8",
+        "organization_name": "Marudhar Bhilwara Rolling Mills Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

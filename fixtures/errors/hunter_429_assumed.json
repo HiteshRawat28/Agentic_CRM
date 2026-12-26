@@ -1,0 +1,12 @@
+{
+  "status": 429,
+  "body": {
+    "errors": [
+      {
+        "id": "too_many_requests",
+        "code": 429,
+        "details": "Mock"
+      }
+    ]
+  }
+}

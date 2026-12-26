@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "ec79db0f4f0ec3aab5039a78",
+    "first_name": "Neha",
+    "last_name": "Fixturkar",
+    "name": "Neha Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "neha.fixturkar2@marudharprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "3f130bd21c04ee1010a2dd39",
+    "employment_history": [
+      {
+        "organization_id": "3f130bd21c04ee1010a2dd39",
+        "organization_name": "Marudhar Processors Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "88c79646be391740492d719d",
+    "name": "Nilgiri Ispat Pvt Ltd",
+    "primary_domain": "nilgiriispat-st.example",
+    "website_url": "http://www.nilgiriispat-st.example",
+    "industry": "steel",
+    "keywords": [
+      "integrated steel"
+    ],
+    "estimated_num_employees": 260,
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "raw_address": "Jaipur, Rajasthan, India",
+    "short_description": "Fictional steel company."
+  }
+}

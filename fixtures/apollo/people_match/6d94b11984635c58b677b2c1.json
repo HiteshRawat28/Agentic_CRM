@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "6d94b11984635c58b677b2c1",
+    "first_name": "Neha",
+    "last_name": "Placeholder",
+    "name": "Neha Placeholder",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "neha.placeholder3@narmadaforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "45aad0da5e3721b02076ec8a",
+    "employment_history": [
+      {
+        "organization_id": "45aad0da5e3721b02076ec8a",
+        "organization_name": "Narmada Forgings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

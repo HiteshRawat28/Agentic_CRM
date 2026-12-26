@@ -1,0 +1,22 @@
+{
+  "requestId": "2a77e7e7ebd62ed9cfe07b17",
+  "results": [
+    {
+      "id": "https://www.konkanraipurpressings-au.example/plant",
+      "title": "Konkan Raipur Pressings Pvt Ltd - Plant",
+      "url": "https://www.konkanraipurpressings-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Konkan Raipur Pressings Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh. The plant carries out sheet metal stamping and welding. Its production classification is stamping fabrication. Equipment on the shop floor includes mechanical presses. Equipment on the shop floor includes robotic weld cells. Equipment on the shop floor includes air compressors. The site employs about 120 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Konkan Raipur Pressings Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

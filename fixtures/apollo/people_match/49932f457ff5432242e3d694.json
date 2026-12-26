@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "49932f457ff5432242e3d694",
+    "first_name": "Rohan",
+    "last_name": "Placeholder",
+    "name": "Rohan Placeholder",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "rohan.placeholder0@sahyadrirollingmills-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "5f80c89e15ced7ccfcea5f81",
+    "employment_history": [
+      {
+        "organization_id": "5f80c89e15ced7ccfcea5f81",
+        "organization_name": "Sahyadri Rolling Mills Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

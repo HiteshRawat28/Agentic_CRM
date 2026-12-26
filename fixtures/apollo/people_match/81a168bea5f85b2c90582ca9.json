@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "81a168bea5f85b2c90582ca9",
+    "first_name": "Imran",
+    "last_name": "Mockar",
+    "name": "Imran Mockar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "imran.mockar1@coromandelprecisionworks-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b2d6d1551dbc6829095da7d8",
+    "employment_history": [
+      {
+        "organization_id": "b2d6d1551dbc6829095da7d8",
+        "organization_name": "Coromandel Precision Works Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

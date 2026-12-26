@@ -1,0 +1,22 @@
+{
+  "requestId": "6321209000f86db6833ff97e",
+  "results": [
+    {
+      "id": "https://www.marudharcastings-st.example/plant",
+      "title": "Marudhar Castings Pvt Ltd - Plant",
+      "url": "https://www.marudharcastings-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Marudhar Castings Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh. The plant carries out melting, moulding and casting. Its production classification is foundry casting. Equipment on the shop floor includes induction furnaces. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes dust extraction fans. The site employs about 480 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Marudhar Castings Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

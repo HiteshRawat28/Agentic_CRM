@@ -1,0 +1,22 @@
+{
+  "requestId": "f040e1bf3ef5d2a75f3effd8",
+  "results": [
+    {
+      "id": "https://directory.example/a3054e68275352244e9afaa7/plant",
+      "title": "Konkan Pressings Pvt Ltd - Plant",
+      "url": "https://directory.example/a3054e68275352244e9afaa7/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Konkan Pressings Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab. The plant carries out sheet metal stamping and welding. Its production classification is stamping fabrication. Equipment on the shop floor includes mechanical presses. Equipment on the shop floor includes robotic weld cells. Equipment on the shop floor includes air compressors. The site employs about 45 people.",
+      "highlights": [
+        "Konkan Pressings Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

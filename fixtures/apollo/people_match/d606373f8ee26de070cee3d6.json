@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "d606373f8ee26de070cee3d6",
+    "first_name": "Kiran",
+    "last_name": "Sampleton",
+    "name": "Kiran Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.sampleton1@marudharbhilwararollingmills-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "fb218100929f5d53f71778f8",
+    "employment_history": [
+      {
+        "organization_id": "fb218100929f5d53f71778f8",
+        "organization_name": "Marudhar Bhilwara Rolling Mills Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "requestId": "26f88bbd2438622796f7ac23",
+  "results": [
+    {
+      "id": "https://www.vindhyaspinners-te.example/plant",
+      "title": "Vindhya Spinners Pvt Ltd - Plant",
+      "url": "https://www.vindhyaspinners-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Vindhya Spinners Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu. The plant carries out cotton and blended yarn spinning. Its production classification is spinning. Equipment on the shop floor includes ring frame motors. Equipment on the shop floor includes humidification fans. Equipment on the shop floor includes air compressors. Production runs continuously in three shifts. The site employs about 45 people. Line status is monitored through a PLC and SCADA system. The company is hiring engineers to reduce unplanned breakdowns.",
+      "highlights": [
+        "Vindhya Spinners Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    },
+    {
+      "id": "https://directory.example/5f4d6114846d09007df6f41a/listing",
+      "title": "Vindhya Spinners Pvt Ltd listing",
+      "url": "https://directory.example/5f4d6114846d09007df6f41a/listing",
+      "publishedDate": null,
+      "author": null,
+      "text": "Vindhya Spinners Pvt Ltd is listed only as a trader with no production unit.",
+      "highlights": [
+        "Vindhya Spinners Pvt Ltd is listed only as a trader with no production unit."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

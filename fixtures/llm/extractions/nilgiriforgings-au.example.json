@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Surat, Gujarat",
+      "excerpt": "Nilgiri Forgings Pvt Ltd operates a manufacturing plant at Surat, Gujarat.",
+      "sourceUrl": "https://www.nilgiriforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "closed die forging and heat treatment",
+      "excerpt": "The plant carries out closed die forging and heat treatment.",
+      "sourceUrl": "https://www.nilgiriforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "forging_casting",
+      "excerpt": "Its production classification is forging casting.",
+      "sourceUrl": "https://www.nilgiriforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "forging presses",
+      "excerpt": "Equipment on the shop floor includes forging presses.",
+      "sourceUrl": "https://www.nilgiriforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "furnace blowers",
+      "excerpt": "Equipment on the shop floor includes furnace blowers.",
+      "sourceUrl": "https://www.nilgiriforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://www.nilgiriforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://www.nilgiriforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 120,
+      "excerpt": "The site employs about 120 people.",
+      "sourceUrl": "https://www.nilgiriforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "monitoring_system",
+      "value": "PLC/SCADA",
+      "excerpt": "Line status is monitored through a PLC and SCADA system.",
+      "sourceUrl": "https://www.nilgiriforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

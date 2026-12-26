@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b43b31b24e2b4a0b328a61c1",
+    "first_name": "Divya",
+    "last_name": "Sampleton",
+    "name": "Divya Sampleton",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "divya.sampleton3@sahyadricoimbatoreautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b8457bd55a3f3ca289e9db52",
+    "employment_history": [
+      {
+        "organization_id": "b8457bd55a3f3ca289e9db52",
+        "organization_name": "Sahyadri Coimbatore Auto Components Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

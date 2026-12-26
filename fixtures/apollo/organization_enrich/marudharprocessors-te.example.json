@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "3f130bd21c04ee1010a2dd39",
+    "name": "Marudhar Processors Pvt Ltd",
+    "primary_domain": "marudharprocessors-te.example",
+    "website_url": "http://www.marudharprocessors-te.example",
+    "industry": "textile",
+    "keywords": [
+      "processing dyeing"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Mumbai, Maharashtra, India",
+    "short_description": "Fictional textile company."
+  }
+}

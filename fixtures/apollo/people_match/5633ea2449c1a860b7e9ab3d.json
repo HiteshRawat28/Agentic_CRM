@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "5633ea2449c1a860b7e9ab3d",
+    "first_name": "Divya",
+    "last_name": "Mockar",
+    "name": "Divya Mockar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "divya.mockar2@sahyadriraipurispat-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "53d9f5b21cdc68e11baf24d2",
+    "employment_history": [
+      {
+        "organization_id": "53d9f5b21cdc68e11baf24d2",
+        "organization_name": "Sahyadri Raipur Ispat Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

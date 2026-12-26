@@ -1,0 +1,56 @@
+{
+  "total_entries": 3,
+  "people": [
+    {
+      "id": "fd8395958cb73590651cf2a4",
+      "first_name": "Meera",
+      "last_name_obfuscated": "Te***a",
+      "title": "Managing Director",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Deccan Ahmedabad Spinners Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "f3605f3ce6f306d00839706b",
+      "first_name": "Rohan",
+      "last_name_obfuscated": "Pl***r",
+      "title": "Reliability Engineer Lead",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Deccan Ahmedabad Spinners Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    },
+    {
+      "id": "1370cd6107badf4d29f9a31c",
+      "first_name": "Sanjay",
+      "last_name_obfuscated": "De***j",
+      "title": "Maintenance Head",
+      "last_refreshed_at": "2026-12-01T00:00:00.000+00:00",
+      "has_email": true,
+      "has_city": true,
+      "has_state": true,
+      "has_country": true,
+      "has_direct_phone": "Yes",
+      "organization": {
+        "name": "Deccan Ahmedabad Spinners Pvt Ltd",
+        "has_industry": true,
+        "has_employee_count": true
+      }
+    }
+  ]
+}

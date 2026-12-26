@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "af45cdf497fde334e99e2d9d",
+    "first_name": "Vikram",
+    "last_name": "Sampleton",
+    "name": "Vikram Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "vikram.sampleton2@satpuraprecisionworks-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "b924fbc17b2bfb1a5fcca119",
+    "employment_history": [
+      {
+        "organization_id": "b924fbc17b2bfb1a5fcca119",
+        "organization_name": "Satpura Precision Works Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

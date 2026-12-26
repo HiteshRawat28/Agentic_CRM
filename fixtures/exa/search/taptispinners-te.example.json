@@ -1,0 +1,22 @@
+{
+  "requestId": "ccd70705b27b9daa6e8d35e4",
+  "results": [
+    {
+      "id": "https://www.taptispinners-te.example/plant",
+      "title": "Tapti Spinners Pvt Ltd - Plant",
+      "url": "https://www.taptispinners-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Tapti Spinners Pvt Ltd operates a manufacturing plant at Surat, Gujarat. The plant carries out cotton and blended yarn spinning. Its production classification is spinning. Equipment on the shop floor includes ring frame motors. Equipment on the shop floor includes humidification fans. Equipment on the shop floor includes air compressors. Production runs continuously in three shifts. The site employs about 120 people.",
+      "highlights": [
+        "Tapti Spinners Pvt Ltd operates a manufacturing plant at Surat, Gujarat."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

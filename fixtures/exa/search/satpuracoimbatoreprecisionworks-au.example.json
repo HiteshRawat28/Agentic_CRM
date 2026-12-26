@@ -1,0 +1,22 @@
+{
+  "requestId": "13f03c82e75e7736845a5e3c",
+  "results": [
+    {
+      "id": "https://www.satpuracoimbatoreprecisionworks-au.example/plant",
+      "title": "Satpura Coimbatore Precision Works Pvt Ltd - Plant",
+      "url": "https://www.satpuracoimbatoreprecisionworks-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Satpura Coimbatore Precision Works Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu. The plant carries out precision CNC machining. Its production classification is cnc machining. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes coolant pumps. The site employs about 2200 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Satpura Coimbatore Precision Works Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

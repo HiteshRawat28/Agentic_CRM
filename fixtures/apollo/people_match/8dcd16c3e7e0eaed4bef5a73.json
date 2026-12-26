@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "8dcd16c3e7e0eaed4bef5a73",
+    "first_name": "Ritu",
+    "last_name": "Placeholder",
+    "name": "Ritu Placeholder",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "ritu.placeholder0@narmadasuratweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "ac893c092cc1d082162d4fd3",
+    "employment_history": [
+      {
+        "organization_id": "ac893c092cc1d082162d4fd3",
+        "organization_name": "Narmada Surat Weaving Mills Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

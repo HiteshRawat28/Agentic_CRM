@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "30bf883545ba9aebe48270b3",
+    "first_name": "Ritu",
+    "last_name": "Fixturkar",
+    "name": "Ritu Fixturkar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "ritu.fixturkar0@vindhyaraipurpressings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "f8bd75e686ae3f2db8dc4939",
+    "employment_history": [
+      {
+        "organization_id": "f8bd75e686ae3f2db8dc4939",
+        "organization_name": "Vindhya Raipur Pressings Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

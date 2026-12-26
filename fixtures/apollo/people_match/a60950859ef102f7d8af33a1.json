@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "a60950859ef102f7d8af33a1",
+    "first_name": "Imran",
+    "last_name": "Mockar",
+    "name": "Imran Mockar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "imran.mockar2@marudharludhianaweavingmills-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "973d3107f8103c7cc00162d4",
+    "employment_history": [
+      {
+        "organization_id": "973d3107f8103c7cc00162d4",
+        "organization_name": "Marudhar Ludhiana Weaving Mills Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

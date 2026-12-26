@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f22403cdcc9373e79221834d",
+    "first_name": "Vikram",
+    "last_name": "Sampleton",
+    "name": "Vikram Sampleton",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "vikram.sampleton0@marudharcoimbatoreautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "4fc6471469e49de423b49180",
+    "employment_history": [
+      {
+        "organization_id": "4fc6471469e49de423b49180",
+        "organization_name": "Marudhar Coimbatore Auto Components Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

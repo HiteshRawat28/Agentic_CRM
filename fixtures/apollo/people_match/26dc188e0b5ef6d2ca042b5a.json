@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "26dc188e0b5ef6d2ca042b5a",
+    "first_name": "Farah",
+    "last_name": "Placeholder",
+    "name": "Farah Placeholder",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "farah.placeholder3@vindhyapressings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "33a744efae8557f720c1a728",
+    "employment_history": [
+      {
+        "organization_id": "33a744efae8557f720c1a728",
+        "organization_name": "Vindhya Pressings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

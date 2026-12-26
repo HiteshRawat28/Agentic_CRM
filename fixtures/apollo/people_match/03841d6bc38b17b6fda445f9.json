@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "03841d6bc38b17b6fda445f9",
+    "first_name": "Asha",
+    "last_name": "Placeholder",
+    "name": "Asha Placeholder",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "asha.placeholder0@aravalispinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "de4de71a78fd66e0b2689d7a",
+    "employment_history": [
+      {
+        "organization_id": "de4de71a78fd66e0b2689d7a",
+        "organization_name": "Aravali Spinners Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

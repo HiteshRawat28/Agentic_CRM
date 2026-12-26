@@ -1,0 +1,60 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Ludhiana, Punjab",
+      "excerpt": "Konkan Pressings Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab.",
+      "sourceUrl": "https://directory.example/a3054e68275352244e9afaa7/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "sheet metal stamping and welding",
+      "excerpt": "The plant carries out sheet metal stamping and welding.",
+      "sourceUrl": "https://directory.example/a3054e68275352244e9afaa7/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "sub_industry",
+      "value": "stamping_fabrication",
+      "excerpt": "Its production classification is stamping fabrication.",
+      "sourceUrl": "https://directory.example/a3054e68275352244e9afaa7/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "mechanical presses",
+      "excerpt": "Equipment on the shop floor includes mechanical presses.",
+      "sourceUrl": "https://directory.example/a3054e68275352244e9afaa7/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "robotic weld cells",
+      "excerpt": "Equipment on the shop floor includes robotic weld cells.",
+      "sourceUrl": "https://directory.example/a3054e68275352244e9afaa7/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://directory.example/a3054e68275352244e9afaa7/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "scale_employees",
+      "value": 45,
+      "excerpt": "The site employs about 45 people.",
+      "sourceUrl": "https://directory.example/a3054e68275352244e9afaa7/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    }
+  ]
+}

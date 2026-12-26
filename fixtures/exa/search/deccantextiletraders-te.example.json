@@ -1,0 +1,22 @@
+{
+  "requestId": "f299e82b89d9343db3ba2628",
+  "results": [
+    {
+      "id": "https://www.deccantextiletraders-te.example/plant",
+      "title": "Deccan Textile Traders - Plant",
+      "url": "https://www.deccantextiletraders-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Deccan Textile Traders is a trading company that distributes textile products and owns no factory.",
+      "highlights": [
+        "Deccan Textile Traders is a trading company that distributes textile products and owns no factory."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

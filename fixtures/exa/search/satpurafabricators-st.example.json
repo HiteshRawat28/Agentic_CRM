@@ -1,0 +1,22 @@
+{
+  "requestId": "aef98ccb4dd2c8472a3cf085",
+  "results": [
+    {
+      "id": "https://www.satpurafabricators-st.example/plant",
+      "title": "Satpura Fabricators Pvt Ltd - Plant",
+      "url": "https://www.satpurafabricators-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Satpura Fabricators Pvt Ltd operates a manufacturing plant at Pune, Maharashtra. The plant carries out cutting, welding and structural fabrication. Its production classification is fabrication. Equipment on the shop floor includes welding sets. Equipment on the shop floor includes overhead cranes. The site employs about 120 people.",
+      "highlights": [
+        "Satpura Fabricators Pvt Ltd operates a manufacturing plant at Pune, Maharashtra."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

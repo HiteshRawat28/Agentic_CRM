@@ -1,0 +1,22 @@
+{
+  "requestId": "517f45957b8b1d942fc7e7ce",
+  "results": [
+    {
+      "id": "https://www.taptiispat-st.example/plant",
+      "title": "Tapti Ispat Pvt Ltd - Plant",
+      "url": "https://www.taptiispat-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Tapti Ispat Pvt Ltd operates a manufacturing plant at Ahmedabad, Gujarat. The plant carries out ironmaking, steelmaking and hot rolling. Its production classification is integrated steel. Equipment on the shop floor includes blast furnace blowers. Equipment on the shop floor includes rolling mill drives. Equipment on the shop floor includes cooling water pumps. Equipment on the shop floor includes gearboxes. Production runs continuously in three shifts. The site employs about 120 people. Line status is monitored through a PLC and SCADA system. The company is hiring engineers to reduce unplanned breakdowns.",
+      "highlights": [
+        "Tapti Ispat Pvt Ltd operates a manufacturing plant at Ahmedabad, Gujarat."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

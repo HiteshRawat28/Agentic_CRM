@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "eca3f173aa252f187a1a824d",
+    "first_name": "Divya",
+    "last_name": "Testwala",
+    "name": "Divya Testwala",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "divya.testwala0@narmadabhilwaraforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "2baa4e7f6aac0a60c4fd24a4",
+    "employment_history": [
+      {
+        "organization_id": "2baa4e7f6aac0a60c4fd24a4",
+        "organization_name": "Narmada Bhilwara Forgings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

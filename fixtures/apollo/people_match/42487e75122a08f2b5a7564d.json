@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "42487e75122a08f2b5a7564d",
+    "first_name": "Vikram",
+    "last_name": "Demoraj",
+    "name": "Vikram Demoraj",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "vikram.demoraj2@chambalautocomponents-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "f7bc4c7f7d60514838a20693",
+    "employment_history": [
+      {
+        "organization_id": "f7bc4c7f7d60514838a20693",
+        "organization_name": "Chambal Auto Components Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "5b3bed20817c90508be42fce",
+    "first_name": "Sanjay",
+    "last_name": "Testwala",
+    "name": "Sanjay Testwala",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "sanjay.testwala3@kutchspinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b348deda72c152c5b0b9969a",
+    "employment_history": [
+      {
+        "organization_id": "b348deda72c152c5b0b9969a",
+        "organization_name": "Kutch Spinners Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

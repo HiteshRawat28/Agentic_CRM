@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "a6d7467ec223da55d043af6a",
+    "first_name": "Farah",
+    "last_name": "Fixturkar",
+    "name": "Farah Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "farah.fixturkar1@narmadabhilwaraforgings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "2baa4e7f6aac0a60c4fd24a4",
+    "employment_history": [
+      {
+        "organization_id": "2baa4e7f6aac0a60c4fd24a4",
+        "organization_name": "Narmada Bhilwara Forgings Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

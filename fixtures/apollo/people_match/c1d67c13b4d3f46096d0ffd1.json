@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "c1d67c13b4d3f46096d0ffd1",
+    "first_name": "Sanjay",
+    "last_name": "Testwala",
+    "name": "Sanjay Testwala",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.testwala2@kutchspinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "b348deda72c152c5b0b9969a",
+    "employment_history": [
+      {
+        "organization_id": "b348deda72c152c5b0b9969a",
+        "organization_name": "Kutch Spinners Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

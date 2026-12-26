@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "949ff36b55c03e83d1569ece",
+    "first_name": "Meera",
+    "last_name": "Testwala",
+    "name": "Meera Testwala",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "meera.testwala0@konkanahmedabadspinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "4a405b407da8c90946dd6bd1",
+    "employment_history": [
+      {
+        "organization_id": "4a405b407da8c90946dd6bd1",
+        "organization_name": "Konkan Ahmedabad Spinners Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "99b3942ed1413b252c1357d5",
+    "first_name": "Asha",
+    "last_name": "Sampleton",
+    "name": "Asha Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "asha.sampleton1@konkanpuneispat-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "10b0b1118fda7f396a1e1d9a",
+    "employment_history": [
+      {
+        "organization_id": "10b0b1118fda7f396a1e1d9a",
+        "organization_name": "Konkan Pune Ispat Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

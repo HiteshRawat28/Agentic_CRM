@@ -1,0 +1,52 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Pune, Maharashtra",
+      "excerpt": "Satpura Fabricators Pvt Ltd operates a manufacturing plant at Pune, Maharashtra.",
+      "sourceUrl": "https://www.satpurafabricators-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "cutting, welding and structural fabrication",
+      "excerpt": "The plant carries out cutting, welding and structural fabrication.",
+      "sourceUrl": "https://www.satpurafabricators-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "fabrication",
+      "excerpt": "Its production classification is fabrication.",
+      "sourceUrl": "https://www.satpurafabricators-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "welding sets",
+      "excerpt": "Equipment on the shop floor includes welding sets.",
+      "sourceUrl": "https://www.satpurafabricators-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "overhead cranes",
+      "excerpt": "Equipment on the shop floor includes overhead cranes.",
+      "sourceUrl": "https://www.satpurafabricators-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 120,
+      "excerpt": "The site employs about 120 people.",
+      "sourceUrl": "https://www.satpurafabricators-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

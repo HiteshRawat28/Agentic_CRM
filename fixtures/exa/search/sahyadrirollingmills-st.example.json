@@ -1,0 +1,22 @@
+{
+  "requestId": "1b4a919301e6e67a4e20abde",
+  "results": [
+    {
+      "id": "https://directory.example/5f80c89e15ced7ccfcea5f81/plant",
+      "title": "Sahyadri Rolling Mills Pvt Ltd - Plant",
+      "url": "https://directory.example/5f80c89e15ced7ccfcea5f81/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Sahyadri Rolling Mills Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab. The plant carries out hot rolling of long products. Its production classification is rolling mill. Equipment on the shop floor includes mill stand motors. Equipment on the shop floor includes gearboxes. Equipment on the shop floor includes cooling water pumps. Equipment on the shop floor includes roller tables. Production runs continuously in three shifts. The site employs about 120 people.",
+      "highlights": [
+        "Sahyadri Rolling Mills Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

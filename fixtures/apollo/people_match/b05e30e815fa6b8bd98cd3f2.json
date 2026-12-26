@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b05e30e815fa6b8bd98cd3f2",
+    "first_name": "Imran",
+    "last_name": "Demoraj",
+    "name": "Imran Demoraj",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "imran.demoraj0@marudharbhilwararollingmills-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "fb218100929f5d53f71778f8",
+    "employment_history": [
+      {
+        "organization_id": "fb218100929f5d53f71778f8",
+        "organization_name": "Marudhar Bhilwara Rolling Mills Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

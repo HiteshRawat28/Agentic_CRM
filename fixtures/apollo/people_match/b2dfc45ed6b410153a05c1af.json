@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b2dfc45ed6b410153a05c1af",
+    "first_name": "Sanjay",
+    "last_name": "Demoraj",
+    "name": "Sanjay Demoraj",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.demoraj0@satpuracoimbatoreprecisionworks-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "06245e9d8d74f2b7fbed2407",
+    "employment_history": [
+      {
+        "organization_id": "06245e9d8d74f2b7fbed2407",
+        "organization_name": "Satpura Coimbatore Precision Works Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b606dbbe58739b6476dbbb47",
+    "first_name": "Neha",
+    "last_name": "Fixturkar",
+    "name": "Neha Fixturkar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "neha.fixturkar2@nilgiriispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "88c79646be391740492d719d",
+    "employment_history": [
+      {
+        "organization_id": "88c79646be391740492d719d",
+        "organization_name": "Nilgiri Ispat Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

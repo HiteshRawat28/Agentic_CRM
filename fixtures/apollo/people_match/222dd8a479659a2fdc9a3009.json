@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "222dd8a479659a2fdc9a3009",
+    "first_name": "Ritu",
+    "last_name": "Demoraj",
+    "name": "Ritu Demoraj",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.demoraj2@nilgiriforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "e56bea428896d3202c1edc74",
+    "employment_history": [
+      {
+        "organization_id": "e56bea428896d3202c1edc74",
+        "organization_name": "Nilgiri Forgings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

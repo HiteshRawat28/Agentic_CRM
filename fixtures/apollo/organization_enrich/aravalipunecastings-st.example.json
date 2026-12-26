@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "fb6888bad951e386e4a75ff4",
+    "name": "Aravali Pune Castings Pvt Ltd",
+    "primary_domain": "aravalipunecastings-st.example",
+    "website_url": "http://www.aravalipunecastings-st.example",
+    "industry": "steel",
+    "keywords": [
+      "foundry casting"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Pune",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Pune, Maharashtra, India",
+    "short_description": "Fictional steel company."
+  }
+}

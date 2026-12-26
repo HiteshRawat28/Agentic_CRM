@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "7bbe9efc8b66dbe12010dce1",
+    "first_name": "Kiran",
+    "last_name": "Testwala",
+    "name": "Kiran Testwala",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.testwala0@narmadacastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "e72cfb0b85a3bf9420a7f562",
+    "employment_history": [
+      {
+        "organization_id": "e72cfb0b85a3bf9420a7f562",
+        "organization_name": "Narmada Castings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

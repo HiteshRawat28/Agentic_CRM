@@ -1,0 +1,22 @@
+{
+  "requestId": "2203cd0d22a3b523e3b2b4d3",
+  "results": [
+    {
+      "id": "https://www.sutlejcastings-st.example/plant",
+      "title": "Sutlej Castings Pvt Ltd - Plant",
+      "url": "https://www.sutlejcastings-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Sutlej Castings Pvt Ltd operates a manufacturing plant at Jaipur, Rajasthan. The plant carries out melting, moulding and casting. Its production classification is foundry casting. Equipment on the shop floor includes induction furnaces. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes dust extraction fans. The site employs about 2200 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Sutlej Castings Pvt Ltd operates a manufacturing plant at Jaipur, Rajasthan."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

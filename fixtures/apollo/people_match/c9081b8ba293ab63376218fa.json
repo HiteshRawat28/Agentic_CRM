@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "c9081b8ba293ab63376218fa",
+    "first_name": "Ritu",
+    "last_name": "Sampleton",
+    "name": "Ritu Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.sampleton1@deccancoimbatoreispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "614b023dbf64fdddf0a6b683",
+    "employment_history": [
+      {
+        "organization_id": "614b023dbf64fdddf0a6b683",
+        "organization_name": "Deccan Coimbatore Ispat Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

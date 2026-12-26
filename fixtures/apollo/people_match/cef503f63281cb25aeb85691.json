@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "cef503f63281cb25aeb85691",
+    "first_name": "Meera",
+    "last_name": "Testwala",
+    "name": "Meera Testwala",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.testwala1@sahyadrisuratspinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "77121f8c694c375420149eab",
+    "employment_history": [
+      {
+        "organization_id": "77121f8c694c375420149eab",
+        "organization_name": "Sahyadri Surat Spinners Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

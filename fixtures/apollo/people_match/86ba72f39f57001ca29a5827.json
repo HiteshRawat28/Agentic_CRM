@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "86ba72f39f57001ca29a5827",
+    "first_name": "Ritu",
+    "last_name": "Mockar",
+    "name": "Ritu Mockar",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.mockar1@kaverijaipurrollingmills-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "5dfea005d6599839a8dd88f4",
+    "employment_history": [
+      {
+        "organization_id": "5dfea005d6599839a8dd88f4",
+        "organization_name": "Kaveri Jaipur Rolling Mills Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

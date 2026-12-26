@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b99be51471037a750d9b9749",
+    "first_name": "Kiran",
+    "last_name": "Mockar",
+    "name": "Kiran Mockar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.mockar2@kutchispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "f81f81dfbf250f1a1134a53d",
+    "employment_history": [
+      {
+        "organization_id": "f81f81dfbf250f1a1134a53d",
+        "organization_name": "Kutch Ispat Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

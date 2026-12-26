@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "48032b43eada5c5478dc472b",
+    "first_name": "Farah",
+    "last_name": "Sampleton",
+    "name": "Farah Sampleton",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "farah.sampleton1@satpuraprecisionworks-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b924fbc17b2bfb1a5fcca119",
+    "employment_history": [
+      {
+        "organization_id": "b924fbc17b2bfb1a5fcca119",
+        "organization_name": "Satpura Precision Works Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

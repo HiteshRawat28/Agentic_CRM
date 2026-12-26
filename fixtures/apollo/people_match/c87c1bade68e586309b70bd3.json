@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "c87c1bade68e586309b70bd3",
+    "first_name": "Divya",
+    "last_name": "Testwala",
+    "name": "Divya Testwala",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "divya.testwala2@konkanahmedabadspinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "4a405b407da8c90946dd6bd1",
+    "employment_history": [
+      {
+        "organization_id": "4a405b407da8c90946dd6bd1",
+        "organization_name": "Konkan Ahmedabad Spinners Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

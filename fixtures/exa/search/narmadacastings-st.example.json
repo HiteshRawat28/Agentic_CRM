@@ -1,0 +1,22 @@
+{
+  "requestId": "835425ab6c68128109cf9999",
+  "results": [
+    {
+      "id": "https://www.narmadacastings-st.example/plant",
+      "title": "Narmada Castings Pvt Ltd - Plant",
+      "url": "https://www.narmadacastings-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Narmada Castings Pvt Ltd operates a manufacturing plant at Hanoi, Vietnam. The plant carries out melting, moulding and casting. Its production classification is foundry casting. Equipment on the shop floor includes induction furnaces. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes dust extraction fans. The site employs about 120 people.",
+      "highlights": [
+        "Narmada Castings Pvt Ltd operates a manufacturing plant at Hanoi, Vietnam."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

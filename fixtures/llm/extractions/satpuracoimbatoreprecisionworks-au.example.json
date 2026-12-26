@@ -1,0 +1,60 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Coimbatore, Tamil Nadu",
+      "excerpt": "Satpura Coimbatore Precision Works Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu.",
+      "sourceUrl": "https://www.satpuracoimbatoreprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "precision CNC machining",
+      "excerpt": "The plant carries out precision CNC machining.",
+      "sourceUrl": "https://www.satpuracoimbatoreprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "cnc_machining",
+      "excerpt": "Its production classification is cnc machining.",
+      "sourceUrl": "https://www.satpuracoimbatoreprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "CNC spindles",
+      "excerpt": "Equipment on the shop floor includes CNC spindles.",
+      "sourceUrl": "https://www.satpuracoimbatoreprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "coolant pumps",
+      "excerpt": "Equipment on the shop floor includes coolant pumps.",
+      "sourceUrl": "https://www.satpuracoimbatoreprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 2200,
+      "excerpt": "The site employs about 2200 people.",
+      "sourceUrl": "https://www.satpuracoimbatoreprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "monitoring_system",
+      "value": "PLC/SCADA",
+      "excerpt": "Line status is monitored through a PLC and SCADA system.",
+      "sourceUrl": "https://www.satpuracoimbatoreprecisionworks-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "196725b853eaadfc62eb4cd9",
+    "name": "Mewar Pressings Pvt Ltd",
+    "primary_domain": "mewarpressings-au.example",
+    "website_url": "http://www.mewarpressings-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "stamping fabrication"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Nashik, Maharashtra, India",
+    "short_description": "Fictional automobile company."
+  }
+}

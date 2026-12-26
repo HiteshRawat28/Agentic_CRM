@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "de1629108534065bc3d8c87d",
+    "first_name": "Ritu",
+    "last_name": "Fixturkar",
+    "name": "Ritu Fixturkar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "ritu.fixturkar0@malwaautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "d1285048db7b052fa4b2ee53",
+    "employment_history": [
+      {
+        "organization_id": "d1285048db7b052fa4b2ee53",
+        "organization_name": "Malwa Auto Components Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

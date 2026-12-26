@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "a0fd83de3b49705223a8dbd1",
+    "first_name": "Neha",
+    "last_name": "Sampleton",
+    "name": "Neha Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "neha.sampleton3@aravaliautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "0014875c54f67e33790a856e",
+    "employment_history": [
+      {
+        "organization_id": "0014875c54f67e33790a856e",
+        "organization_name": "Aravali Auto Components Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

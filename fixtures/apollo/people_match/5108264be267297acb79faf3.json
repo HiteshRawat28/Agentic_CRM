@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "5108264be267297acb79faf3",
+    "first_name": "Ritu",
+    "last_name": "Fixturkar",
+    "name": "Ritu Fixturkar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.fixturkar0@aravaliraipurautocomponents-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "0a63e5fb7566dcf97788b0ff",
+    "employment_history": [
+      {
+        "organization_id": "0a63e5fb7566dcf97788b0ff",
+        "organization_name": "Aravali Raipur Auto Components Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

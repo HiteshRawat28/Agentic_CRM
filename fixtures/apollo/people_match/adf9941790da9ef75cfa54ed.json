@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "adf9941790da9ef75cfa54ed",
+    "first_name": "Vikram",
+    "last_name": "Mockar",
+    "name": "Vikram Mockar",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "vikram.mockar2@kutchprecisionworks-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "e8eab1df21cd62befe4e7b4d",
+    "employment_history": [
+      {
+        "organization_id": "e8eab1df21cd62befe4e7b4d",
+        "organization_name": "Kutch Precision Works Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

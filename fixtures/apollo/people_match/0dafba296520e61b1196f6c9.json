@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "0dafba296520e61b1196f6c9",
+    "first_name": "Farah",
+    "last_name": "Sampleton",
+    "name": "Farah Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "farah.sampleton2@doabweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "a2076204a374d39f67b7d473",
+    "employment_history": [
+      {
+        "organization_id": "a2076204a374d39f67b7d473",
+        "organization_name": "Doab Weaving Mills Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

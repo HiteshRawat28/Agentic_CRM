@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "1f77a1999862c99b85212f23",
+    "first_name": "Kiran",
+    "last_name": "Mockar",
+    "name": "Kiran Mockar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.mockar3@vindhyaispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b433b2a8c7a97fa3f552b481",
+    "employment_history": [
+      {
+        "organization_id": "b433b2a8c7a97fa3f552b481",
+        "organization_name": "Vindhya Ispat Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

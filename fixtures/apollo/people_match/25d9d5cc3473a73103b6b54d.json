@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "25d9d5cc3473a73103b6b54d",
+    "first_name": "Meera",
+    "last_name": "Sampleton",
+    "name": "Meera Sampleton",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.sampleton3@konkanraipurpressings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "249cbc10963511cbe00c7ac5",
+    "employment_history": [
+      {
+        "organization_id": "249cbc10963511cbe00c7ac5",
+        "organization_name": "Konkan Raipur Pressings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

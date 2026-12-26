@@ -1,0 +1,36 @@
+{
+  "requestId": "324d1f276072c499fd8935d3",
+  "results": [
+    {
+      "id": "https://www.vindhyapressings-au.example/plant",
+      "title": "Vindhya Pressings Pvt Ltd - Plant",
+      "url": "https://www.vindhyapressings-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Vindhya Pressings Pvt Ltd operates a manufacturing plant at Gurugram, Haryana. The plant carries out sheet metal stamping and welding. Its production classification is stamping fabrication. Equipment on the shop floor includes mechanical presses. Equipment on the shop floor includes robotic weld cells. Equipment on the shop floor includes air compressors. The site employs about 2200 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Vindhya Pressings Pvt Ltd operates a manufacturing plant at Gurugram, Haryana."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    },
+    {
+      "id": "https://directory.example/33a744efae8557f720c1a728/listing",
+      "title": "Vindhya Pressings Pvt Ltd listing",
+      "url": "https://directory.example/33a744efae8557f720c1a728/listing",
+      "publishedDate": null,
+      "author": null,
+      "text": "Vindhya Pressings Pvt Ltd is listed only as a trader with no production unit.",
+      "highlights": [
+        "Vindhya Pressings Pvt Ltd is listed only as a trader with no production unit."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

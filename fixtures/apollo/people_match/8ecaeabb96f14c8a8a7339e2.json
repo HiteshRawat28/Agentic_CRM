@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "8ecaeabb96f14c8a8a7339e2",
+    "first_name": "Sanjay",
+    "last_name": "Fixturkar",
+    "name": "Sanjay Fixturkar",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "sanjay.fixturkar1@godavariprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "6131954912af2f99224338e1",
+    "employment_history": [
+      {
+        "organization_id": "6131954912af2f99224338e1",
+        "organization_name": "Godavari Processors Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b487012ee787de8e6d2decd6",
+    "first_name": "Arjun",
+    "last_name": "Demoraj",
+    "name": "Arjun Demoraj",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "arjun.demoraj1@aravalipunecastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "fb6888bad951e386e4a75ff4",
+    "employment_history": [
+      {
+        "organization_id": "fb6888bad951e386e4a75ff4",
+        "organization_name": "Aravali Pune Castings Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

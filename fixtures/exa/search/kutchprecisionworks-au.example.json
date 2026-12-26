@@ -1,0 +1,22 @@
+{
+  "requestId": "fc1b30feec851f9a11149e0d",
+  "results": [
+    {
+      "id": "https://www.kutchprecisionworks-au.example/plant",
+      "title": "Kutch Precision Works Pvt Ltd - Plant",
+      "url": "https://www.kutchprecisionworks-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Kutch Precision Works Pvt Ltd operates a manufacturing plant at Pune, Maharashtra. The plant carries out precision CNC machining. Its production classification is cnc machining. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes coolant pumps. The site employs about 45 people. The company is hiring engineers to reduce unplanned breakdowns.",
+      "highlights": [
+        "Kutch Precision Works Pvt Ltd operates a manufacturing plant at Pune, Maharashtra."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

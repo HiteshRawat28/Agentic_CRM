@@ -1,0 +1,22 @@
+{
+  "requestId": "e8e146c9ca04af550e6c1975",
+  "results": [
+    {
+      "id": "https://www.malwaspinners-te.example/plant",
+      "title": "Malwa Spinners Pvt Ltd - Plant",
+      "url": "https://www.malwaspinners-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Malwa Spinners Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh. The plant carries out cotton and blended yarn spinning. Its production classification is spinning. Equipment on the shop floor includes ring frame motors. Equipment on the shop floor includes humidification fans. Equipment on the shop floor includes air compressors. Production runs continuously in three shifts. The site employs about 480 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Malwa Spinners Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

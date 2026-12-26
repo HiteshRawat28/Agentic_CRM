@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "7f616b1ee385a2be34a0d5fc",
+    "first_name": "Ritu",
+    "last_name": "Placeholder",
+    "name": "Ritu Placeholder",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.placeholder2@aravaliautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "0014875c54f67e33790a856e",
+    "employment_history": [
+      {
+        "organization_id": "0014875c54f67e33790a856e",
+        "organization_name": "Aravali Auto Components Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "2834e23391ea0eb251d07d62",
+    "first_name": "Meera",
+    "last_name": "Fixturkar",
+    "name": "Meera Fixturkar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.fixturkar2@narmadasuratweavingmills-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "ac893c092cc1d082162d4fd3",
+    "employment_history": [
+      {
+        "organization_id": "ac893c092cc1d082162d4fd3",
+        "organization_name": "Narmada Surat Weaving Mills Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

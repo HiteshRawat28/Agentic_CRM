@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "a6fc61d0a1e3255704caa0c8",
+    "name": "Satpura Fabricators Pvt Ltd",
+    "primary_domain": "satpurafabricators-st.example",
+    "website_url": "http://www.satpurafabricators-st.example",
+    "industry": "steel",
+    "keywords": [
+      "fabrication"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Pune",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Pune, Maharashtra, India",
+    "short_description": "Fictional steel company."
+  }
+}

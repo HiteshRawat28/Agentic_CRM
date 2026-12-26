@@ -1,0 +1,22 @@
+{
+  "requestId": "4b144521575665565f0747a0",
+  "results": [
+    {
+      "id": "https://directory.example/8b77c6c0a69303481aef2e0c/plant",
+      "title": "Sahyadri Weaving Mills Pvt Ltd - Plant",
+      "url": "https://directory.example/8b77c6c0a69303481aef2e0c/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Sahyadri Weaving Mills Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu. The plant carries out fabric weaving. Its production classification is weaving. Equipment on the shop floor includes air jet looms. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes warping machines. Production runs continuously in three shifts. The site employs about 260 people.",
+      "highlights": [
+        "Sahyadri Weaving Mills Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "00ba50022b4e6cc651183931",
+    "first_name": "Neha",
+    "last_name": "Placeholder",
+    "name": "Neha Placeholder",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "neha.placeholder0@aravaliispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "36ff9566ed19c3ecaf61e78b",
+    "employment_history": [
+      {
+        "organization_id": "36ff9566ed19c3ecaf61e78b",
+        "organization_name": "Aravali Ispat Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

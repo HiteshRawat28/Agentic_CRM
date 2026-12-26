@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "c10689ddd06378ea39faca00",
+    "first_name": "Rohan",
+    "last_name": "Placeholder",
+    "name": "Rohan Placeholder",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "rohan.placeholder0@nilgiriforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "e56bea428896d3202c1edc74",
+    "employment_history": [
+      {
+        "organization_id": "e56bea428896d3202c1edc74",
+        "organization_name": "Nilgiri Forgings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "4ef682159a18601d80c14146",
+    "first_name": "Meera",
+    "last_name": "Demoraj",
+    "name": "Meera Demoraj",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "meera.demoraj3@taptiispat-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "2e70615fca11b20e6398529e",
+    "employment_history": [
+      {
+        "organization_id": "2e70615fca11b20e6398529e",
+        "organization_name": "Tapti Ispat Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "requestId": "6368513c5b9750fe9bafce63",
+  "results": [
+    {
+      "id": "https://www.aravaliautocomponents-au.example/plant",
+      "title": "Aravali Auto Components Pvt Ltd - Plant",
+      "url": "https://www.aravaliautocomponents-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Aravali Auto Components Pvt Ltd operates a manufacturing plant at Pune, Maharashtra. The plant carries out machining and assembly of components. Its production classification is auto components. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes hydraulic power units. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes conveyors. The site employs about 2200 people.",
+      "highlights": [
+        "Aravali Auto Components Pvt Ltd operates a manufacturing plant at Pune, Maharashtra."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

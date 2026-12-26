@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "ca5a5a021ae76b7ca2bf88e8",
+    "first_name": "Arjun",
+    "last_name": "Testwala",
+    "name": "Arjun Testwala",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "arjun.testwala1@vindhyaispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b433b2a8c7a97fa3f552b481",
+    "employment_history": [
+      {
+        "organization_id": "b433b2a8c7a97fa3f552b481",
+        "organization_name": "Vindhya Ispat Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

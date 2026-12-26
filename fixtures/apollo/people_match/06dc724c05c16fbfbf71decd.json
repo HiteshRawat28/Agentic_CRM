@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "06dc724c05c16fbfbf71decd",
+    "first_name": "Farah",
+    "last_name": "Testwala",
+    "name": "Farah Testwala",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "farah.testwala0@sutlejforgings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "15bdb66d793194e51aafcc2c",
+    "employment_history": [
+      {
+        "organization_id": "15bdb66d793194e51aafcc2c",
+        "organization_name": "Sutlej Forgings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

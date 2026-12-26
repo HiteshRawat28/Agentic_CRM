@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "24e6264141831cffeb59b888",
+    "first_name": "Farah",
+    "last_name": "Placeholder",
+    "name": "Farah Placeholder",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "farah.placeholder1@deccanjamshedpurforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "8e0f395f2c5b942ad0aa3fee",
+    "employment_history": [
+      {
+        "organization_id": "8e0f395f2c5b942ad0aa3fee",
+        "organization_name": "Deccan Jamshedpur Forgings Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

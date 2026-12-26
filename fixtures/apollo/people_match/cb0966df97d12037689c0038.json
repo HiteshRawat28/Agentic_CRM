@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "cb0966df97d12037689c0038",
+    "first_name": "Arjun",
+    "last_name": "Placeholder",
+    "name": "Arjun Placeholder",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "arjun.placeholder1@sahyadriweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "8b77c6c0a69303481aef2e0c",
+    "employment_history": [
+      {
+        "organization_id": "8b77c6c0a69303481aef2e0c",
+        "organization_name": "Sahyadri Weaving Mills Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

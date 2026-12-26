@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "488d1715e4068570f205de1d",
+    "first_name": "Vikram",
+    "last_name": "Placeholder",
+    "name": "Vikram Placeholder",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "vikram.placeholder1@doabrollingmills-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "e8d4993a9a5b8ecb428c7bf0",
+    "employment_history": [
+      {
+        "organization_id": "e8d4993a9a5b8ecb428c7bf0",
+        "organization_name": "Doab Rolling Mills Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

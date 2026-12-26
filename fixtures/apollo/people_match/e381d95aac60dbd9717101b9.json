@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "e381d95aac60dbd9717101b9",
+    "first_name": "Ritu",
+    "last_name": "Placeholder",
+    "name": "Ritu Placeholder",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.placeholder3@malwaispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "61d285d708ed9482df75ac72",
+    "employment_history": [
+      {
+        "organization_id": "61d285d708ed9482df75ac72",
+        "organization_name": "Malwa Ispat Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "4a405b407da8c90946dd6bd1",
+    "name": "Konkan Ahmedabad Spinners Pvt Ltd",
+    "primary_domain": "konkanahmedabadspinners-te.example",
+    "website_url": "http://www.konkanahmedabadspinners-te.example",
+    "industry": "textile",
+    "keywords": [
+      "spinning"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "raw_address": "Ahmedabad, Gujarat, India",
+    "short_description": "Fictional textile company."
+  }
+}

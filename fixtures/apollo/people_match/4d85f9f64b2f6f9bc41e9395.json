@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "4d85f9f64b2f6f9bc41e9395",
+    "first_name": "Kiran",
+    "last_name": "Placeholder",
+    "name": "Kiran Placeholder",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "kiran.placeholder2@sahyadricoimbatoreautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b8457bd55a3f3ca289e9db52",
+    "employment_history": [
+      {
+        "organization_id": "b8457bd55a3f3ca289e9db52",
+        "organization_name": "Sahyadri Coimbatore Auto Components Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

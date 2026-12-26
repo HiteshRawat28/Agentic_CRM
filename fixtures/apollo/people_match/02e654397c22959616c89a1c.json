@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "02e654397c22959616c89a1c",
+    "first_name": "Farah",
+    "last_name": "Fixturkar",
+    "name": "Farah Fixturkar",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "farah.fixturkar2@aravalispinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "de4de71a78fd66e0b2689d7a",
+    "employment_history": [
+      {
+        "organization_id": "de4de71a78fd66e0b2689d7a",
+        "organization_name": "Aravali Spinners Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

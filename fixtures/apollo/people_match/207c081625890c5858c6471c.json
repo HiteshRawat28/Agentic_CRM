@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "207c081625890c5858c6471c",
+    "first_name": "Divya",
+    "last_name": "Fixturkar",
+    "name": "Divya Fixturkar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "divya.fixturkar1@vindhyabhilwaraprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "76b9942c3c1663f6d631f894",
+    "employment_history": [
+      {
+        "organization_id": "76b9942c3c1663f6d631f894",
+        "organization_name": "Vindhya Bhilwara Processors Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

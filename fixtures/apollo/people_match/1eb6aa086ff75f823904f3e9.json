@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "1eb6aa086ff75f823904f3e9",
+    "first_name": "Ritu",
+    "last_name": "Mockar",
+    "name": "Ritu Mockar",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "ritu.mockar2@narmadaforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "45aad0da5e3721b02076ec8a",
+    "employment_history": [
+      {
+        "organization_id": "45aad0da5e3721b02076ec8a",
+        "organization_name": "Narmada Forgings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

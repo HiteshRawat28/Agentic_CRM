@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "eb9336c56445d777c54ee070",
+    "first_name": "Ritu",
+    "last_name": "Testwala",
+    "name": "Ritu Testwala",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.testwala1@kutchispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "f81f81dfbf250f1a1134a53d",
+    "employment_history": [
+      {
+        "organization_id": "f81f81dfbf250f1a1134a53d",
+        "organization_name": "Kutch Ispat Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

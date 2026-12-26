@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "e8eab1df21cd62befe4e7b4d",
+    "name": "Kutch Precision Works Pvt Ltd",
+    "primary_domain": "kutchprecisionworks-au.example",
+    "website_url": "http://www.kutchprecisionworks-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "cnc machining"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Pune",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Pune, Maharashtra, India",
+    "short_description": "Fictional automobile company."
+  }
+}

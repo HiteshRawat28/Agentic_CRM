@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "81acbf12672368c73263a38e",
+    "first_name": "Ritu",
+    "last_name": "Mockar",
+    "name": "Ritu Mockar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.mockar1@nilgirispinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "83e6e2678a496e6a89a39b5a",
+    "employment_history": [
+      {
+        "organization_id": "83e6e2678a496e6a89a39b5a",
+        "organization_name": "Nilgiri Spinners Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

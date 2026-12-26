@@ -1,0 +1,22 @@
+{
+  "requestId": "59e8c7f42162c3060020cea1",
+  "results": [
+    {
+      "id": "https://www.coromandelprocessors-te.example/plant",
+      "title": "Coromandel Processors Pvt Ltd - Plant",
+      "url": "https://www.coromandelprocessors-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Coromandel Processors Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu. The plant carries out dyeing and finishing. Its production classification is processing dyeing. Equipment on the shop floor includes circulation pumps. Equipment on the shop floor includes stenter fans. Equipment on the shop floor includes boiler feed pumps. Production runs continuously in three shifts. The site employs about 2200 people.",
+      "highlights": [
+        "Coromandel Processors Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

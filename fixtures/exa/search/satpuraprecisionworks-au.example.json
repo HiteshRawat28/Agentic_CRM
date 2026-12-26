@@ -1,0 +1,22 @@
+{
+  "requestId": "e17c692504e45ca56d522866",
+  "results": [
+    {
+      "id": "https://www.satpuraprecisionworks-au.example/plant",
+      "title": "Satpura Precision Works Pvt Ltd - Plant",
+      "url": "https://www.satpuraprecisionworks-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Satpura Precision Works Pvt Ltd operates a manufacturing plant at Ahmedabad, Gujarat. The plant carries out precision CNC machining. Its production classification is cnc machining. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes coolant pumps. The site employs about 120 people.",
+      "highlights": [
+        "Satpura Precision Works Pvt Ltd operates a manufacturing plant at Ahmedabad, Gujarat."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

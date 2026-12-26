@@ -1,0 +1,22 @@
+{
+  "requestId": "6723d3a51f3ae4e03d1c4c45",
+  "results": [
+    {
+      "id": "https://www.doabforgings-au.example/plant",
+      "title": "Doab Forgings Pvt Ltd - Plant",
+      "url": "https://www.doabforgings-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Doab Forgings Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu. The plant carries out closed die forging and heat treatment. Its production classification is forging casting. Equipment on the shop floor includes forging presses. Equipment on the shop floor includes furnace blowers. Equipment on the shop floor includes air compressors. Production runs continuously in three shifts. The site employs about 120 people.",
+      "highlights": [
+        "Doab Forgings Pvt Ltd operates a manufacturing plant at Coimbatore, Tamil Nadu."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

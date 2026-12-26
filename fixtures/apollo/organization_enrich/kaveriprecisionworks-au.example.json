@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "35cb7f044644ae51be1e6452",
+    "name": "Kaveri Precision Works Pvt Ltd",
+    "primary_domain": "kaveriprecisionworks-au.example",
+    "website_url": "http://www.kaveriprecisionworks-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "cnc machining"
+    ],
+    "estimated_num_employees": 480,
+    "city": "Surat",
+    "state": "Gujarat",
+    "country": "India",
+    "raw_address": "Surat, Gujarat, India",
+    "short_description": "Fictional automobile company."
+  }
+}

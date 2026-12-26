@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "6ee131751b12897e38969628",
+    "first_name": "Farah",
+    "last_name": "Demoraj",
+    "name": "Farah Demoraj",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "farah.demoraj1@chambalautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "f7bc4c7f7d60514838a20693",
+    "employment_history": [
+      {
+        "organization_id": "f7bc4c7f7d60514838a20693",
+        "organization_name": "Chambal Auto Components Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

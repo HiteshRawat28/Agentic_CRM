@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "a2076204a374d39f67b7d473",
+    "name": "Doab Weaving Mills Pvt Ltd",
+    "primary_domain": "doabweavingmills-te.example",
+    "website_url": "http://www.doabweavingmills-te.example",
+    "industry": "textile",
+    "keywords": [
+      "weaving"
+    ],
+    "estimated_num_employees": 900,
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "country": "India",
+    "raw_address": "Raipur, Chhattisgarh, India",
+    "short_description": "Fictional textile company."
+  }
+}

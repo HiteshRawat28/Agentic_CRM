@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "154503517bbf5a5cfbdf6b32",
+    "name": "Mewar Rolling Mills Pvt Ltd",
+    "primary_domain": "mewarrollingmills-st.example",
+    "website_url": "http://www.mewarrollingmills-st.example",
+    "industry": "steel",
+    "keywords": [
+      "rolling mill"
+    ],
+    "estimated_num_employees": 2200,
+    "city": "Bhilwara",
+    "state": "Rajasthan",
+    "country": "India",
+    "raw_address": "Bhilwara, Rajasthan, India",
+    "short_description": "Fictional steel company."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "a0e311bbf7a0b6f80b845f0c",
+    "first_name": "Meera",
+    "last_name": "Mockar",
+    "name": "Meera Mockar",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.mockar1@marudharautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "303e60ad882049a5810163e0",
+    "employment_history": [
+      {
+        "organization_id": "303e60ad882049a5810163e0",
+        "organization_name": "Marudhar Auto Components Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

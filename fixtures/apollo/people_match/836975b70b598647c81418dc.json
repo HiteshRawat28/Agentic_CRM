@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "836975b70b598647c81418dc",
+    "first_name": "Meera",
+    "last_name": "Fixturkar",
+    "name": "Meera Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.fixturkar1@nilgiriforgings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "e56bea428896d3202c1edc74",
+    "employment_history": [
+      {
+        "organization_id": "e56bea428896d3202c1edc74",
+        "organization_name": "Nilgiri Forgings Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

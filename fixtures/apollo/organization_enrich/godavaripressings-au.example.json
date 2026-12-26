@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "ccb1404647c6c9975a6c761f",
+    "name": "Godavari Pressings Pvt Ltd",
+    "primary_domain": "godavaripressings-au.example",
+    "website_url": "http://www.godavaripressings-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "stamping fabrication"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Osaka",
+    "state": "Osaka",
+    "country": "Japan",
+    "raw_address": "Osaka, Osaka, Japan",
+    "short_description": "Fictional automobile company."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "requestId": "aa5eeb4caea12aa21934eb1e",
+  "results": [
+    {
+      "id": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "title": "Kaveri Jaipur Rolling Mills Pvt Ltd - Plant",
+      "url": "https://www.kaverijaipurrollingmills-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Kaveri Jaipur Rolling Mills Pvt Ltd operates a manufacturing plant at Jaipur, Rajasthan. The plant carries out hot rolling of long products. Its production classification is rolling mill. Equipment on the shop floor includes mill stand motors. Equipment on the shop floor includes gearboxes. Equipment on the shop floor includes cooling water pumps. Equipment on the shop floor includes roller tables. Production runs continuously in three shifts. The site employs about 2200 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Kaveri Jaipur Rolling Mills Pvt Ltd operates a manufacturing plant at Jaipur, Rajasthan."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

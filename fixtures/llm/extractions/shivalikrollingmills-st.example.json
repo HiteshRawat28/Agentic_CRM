@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Ludhiana, Punjab",
+      "excerpt": "Shivalik Rolling Mills Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab.",
+      "sourceUrl": "https://www.shivalikrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "hot rolling of long products",
+      "excerpt": "The plant carries out hot rolling of long products.",
+      "sourceUrl": "https://www.shivalikrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "rolling_mill",
+      "excerpt": "Its production classification is rolling mill.",
+      "sourceUrl": "https://www.shivalikrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "mill stand motors",
+      "excerpt": "Equipment on the shop floor includes mill stand motors.",
+      "sourceUrl": "https://www.shivalikrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "gearboxes",
+      "excerpt": "Equipment on the shop floor includes gearboxes.",
+      "sourceUrl": "https://www.shivalikrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "cooling water pumps",
+      "excerpt": "Equipment on the shop floor includes cooling water pumps.",
+      "sourceUrl": "https://www.shivalikrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "roller tables",
+      "excerpt": "Equipment on the shop floor includes roller tables.",
+      "sourceUrl": "https://www.shivalikrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://www.shivalikrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 45,
+      "excerpt": "The site employs about 45 people.",
+      "sourceUrl": "https://www.shivalikrollingmills-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

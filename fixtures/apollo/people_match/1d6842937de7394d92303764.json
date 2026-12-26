@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "1d6842937de7394d92303764",
+    "first_name": "Neha",
+    "last_name": "Demoraj",
+    "name": "Neha Demoraj",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "neha.demoraj1@marudharprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "3f130bd21c04ee1010a2dd39",
+    "employment_history": [
+      {
+        "organization_id": "3f130bd21c04ee1010a2dd39",
+        "organization_name": "Marudhar Processors Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

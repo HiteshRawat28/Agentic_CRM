@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b063d5669401ef3da9948824",
+    "first_name": "Meera",
+    "last_name": "Placeholder",
+    "name": "Meera Placeholder",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.placeholder1@mewarrollingmills-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "154503517bbf5a5cfbdf6b32",
+    "employment_history": [
+      {
+        "organization_id": "154503517bbf5a5cfbdf6b32",
+        "organization_name": "Mewar Rolling Mills Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

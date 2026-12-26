@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "a07b5e51a9408d05faf9abf8",
+    "first_name": "Asha",
+    "last_name": "Mockar",
+    "name": "Asha Mockar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "asha.mockar1@nilgirijaipurcastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "6508af130a2e04583b499a9c",
+    "employment_history": [
+      {
+        "organization_id": "6508af130a2e04583b499a9c",
+        "organization_name": "Nilgiri Jaipur Castings Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

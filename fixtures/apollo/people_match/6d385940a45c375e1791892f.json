@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "6d385940a45c375e1791892f",
+    "first_name": "Neha",
+    "last_name": "Mockar",
+    "name": "Neha Mockar",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "neha.mockar3@coromandelprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "6fea1790398a4f3aa4073042",
+    "employment_history": [
+      {
+        "organization_id": "6fea1790398a4f3aa4073042",
+        "organization_name": "Coromandel Processors Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

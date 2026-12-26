@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "d2f0e2ace5c9a20d0cc26161",
+    "first_name": "Neha",
+    "last_name": "Mockar",
+    "name": "Neha Mockar",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "neha.mockar1@doabforgings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "4d8d217230d784e869d4f80e",
+    "employment_history": [
+      {
+        "organization_id": "4d8d217230d784e869d4f80e",
+        "organization_name": "Doab Forgings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

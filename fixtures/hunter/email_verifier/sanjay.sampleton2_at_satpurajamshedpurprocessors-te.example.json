@@ -1,0 +1,22 @@
+{
+  "data": {
+    "status": "valid",
+    "score": 95,
+    "email": "sanjay.sampleton2@satpurajamshedpurprocessors-te.example",
+    "regexp": true,
+    "gibberish": false,
+    "disposable": false,
+    "webmail": false,
+    "mx_records": true,
+    "smtp_server": true,
+    "smtp_check": true,
+    "accept_all": false,
+    "block": false,
+    "sources": []
+  },
+  "meta": {
+    "params": {
+      "email": "sanjay.sampleton2@satpurajamshedpurprocessors-te.example"
+    }
+  }
+}

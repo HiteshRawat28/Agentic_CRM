@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f0641744fd8ebee66b83c904",
+    "first_name": "Arjun",
+    "last_name": "Demoraj",
+    "name": "Arjun Demoraj",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "arjun.demoraj0@nilgirispinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "83e6e2678a496e6a89a39b5a",
+    "employment_history": [
+      {
+        "organization_id": "83e6e2678a496e6a89a39b5a",
+        "organization_name": "Nilgiri Spinners Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

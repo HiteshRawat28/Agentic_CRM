@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "64a11452c8d28e04e1e1bc8f",
+    "first_name": "Sanjay",
+    "last_name": "Placeholder",
+    "name": "Sanjay Placeholder",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.placeholder1@kutchspinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b348deda72c152c5b0b9969a",
+    "employment_history": [
+      {
+        "organization_id": "b348deda72c152c5b0b9969a",
+        "organization_name": "Kutch Spinners Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f3605f3ce6f306d00839706b",
+    "first_name": "Rohan",
+    "last_name": "Placeholder",
+    "name": "Rohan Placeholder",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "rohan.placeholder1@deccanahmedabadspinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "720ebe48f48e57534f3dc93b",
+    "employment_history": [
+      {
+        "organization_id": "720ebe48f48e57534f3dc93b",
+        "organization_name": "Deccan Ahmedabad Spinners Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

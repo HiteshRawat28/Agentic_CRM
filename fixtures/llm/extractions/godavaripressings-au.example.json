@@ -1,0 +1,68 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Ludhiana, Punjab",
+      "excerpt": "Godavari Pressings Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab.",
+      "sourceUrl": "https://www.godavaripressings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "sheet metal stamping and welding",
+      "excerpt": "The plant carries out sheet metal stamping and welding.",
+      "sourceUrl": "https://www.godavaripressings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "stamping_fabrication",
+      "excerpt": "Its production classification is stamping fabrication.",
+      "sourceUrl": "https://www.godavaripressings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "mechanical presses",
+      "excerpt": "Equipment on the shop floor includes mechanical presses.",
+      "sourceUrl": "https://www.godavaripressings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "robotic weld cells",
+      "excerpt": "Equipment on the shop floor includes robotic weld cells.",
+      "sourceUrl": "https://www.godavaripressings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://www.godavaripressings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 120,
+      "excerpt": "The site employs about 120 people.",
+      "sourceUrl": "https://www.godavaripressings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "monitoring_system",
+      "value": "PLC/SCADA",
+      "excerpt": "Line status is monitored through a PLC and SCADA system.",
+      "sourceUrl": "https://www.godavaripressings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

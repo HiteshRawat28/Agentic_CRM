@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "c0be0e89f6e1d42dea36b67a",
+    "first_name": "Rohan",
+    "last_name": "Fixturkar",
+    "name": "Rohan Fixturkar",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "rohan.fixturkar2@sahyadrisuratspinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "77121f8c694c375420149eab",
+    "employment_history": [
+      {
+        "organization_id": "77121f8c694c375420149eab",
+        "organization_name": "Sahyadri Surat Spinners Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

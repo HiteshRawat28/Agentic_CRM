@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "af8c7ef7200f3eb1ededcb1a",
+    "first_name": "Sanjay",
+    "last_name": "Fixturkar",
+    "name": "Sanjay Fixturkar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "sanjay.fixturkar0@nilgiriispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "88c79646be391740492d719d",
+    "employment_history": [
+      {
+        "organization_id": "88c79646be391740492d719d",
+        "organization_name": "Nilgiri Ispat Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

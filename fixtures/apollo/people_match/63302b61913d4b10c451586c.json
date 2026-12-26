@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "63302b61913d4b10c451586c",
+    "first_name": "Arjun",
+    "last_name": "Demoraj",
+    "name": "Arjun Demoraj",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "arjun.demoraj2@sahyadrirollingmills-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "5f80c89e15ced7ccfcea5f81",
+    "employment_history": [
+      {
+        "organization_id": "5f80c89e15ced7ccfcea5f81",
+        "organization_name": "Sahyadri Rolling Mills Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

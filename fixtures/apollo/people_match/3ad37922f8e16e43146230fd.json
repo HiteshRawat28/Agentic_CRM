@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "3ad37922f8e16e43146230fd",
+    "first_name": "Ritu",
+    "last_name": "Placeholder",
+    "name": "Ritu Placeholder",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "ritu.placeholder1@sahyadriraipurispat-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "53d9f5b21cdc68e11baf24d2",
+    "employment_history": [
+      {
+        "organization_id": "53d9f5b21cdc68e11baf24d2",
+        "organization_name": "Sahyadri Raipur Ispat Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

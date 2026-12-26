@@ -1,0 +1,22 @@
+{
+  "requestId": "9d08cd5d41af5d02e9379999",
+  "results": [
+    {
+      "id": "https://www.sutlejprocessors-te.example/plant",
+      "title": "Sutlej Processors Pvt Ltd - Plant",
+      "url": "https://www.sutlejprocessors-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Sutlej Processors Pvt Ltd operates a manufacturing plant at Chennai, Tamil Nadu. The plant carries out dyeing and finishing. Its production classification is processing dyeing. Equipment on the shop floor includes circulation pumps. Equipment on the shop floor includes stenter fans. Equipment on the shop floor includes boiler feed pumps. Production runs continuously in three shifts. The site employs about 260 people.",
+      "highlights": [
+        "Sutlej Processors Pvt Ltd operates a manufacturing plant at Chennai, Tamil Nadu."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "d6d06623d6cc94efa6f7ed32",
+    "first_name": "Sanjay",
+    "last_name": "Mockar",
+    "name": "Sanjay Mockar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.mockar0@kaverichennaiprecisionworks-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "ea6345f43f81bdf25ea8b323",
+    "employment_history": [
+      {
+        "organization_id": "ea6345f43f81bdf25ea8b323",
+        "organization_name": "Kaveri Chennai Precision Works Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

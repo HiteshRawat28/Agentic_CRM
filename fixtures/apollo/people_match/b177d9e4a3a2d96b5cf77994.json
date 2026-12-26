@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b177d9e4a3a2d96b5cf77994",
+    "first_name": "Asha",
+    "last_name": "Testwala",
+    "name": "Asha Testwala",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "asha.testwala0@sutlejcastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "693d4d6a8eb377fb3ce58b5b",
+    "employment_history": [
+      {
+        "organization_id": "693d4d6a8eb377fb3ce58b5b",
+        "organization_name": "Sutlej Castings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

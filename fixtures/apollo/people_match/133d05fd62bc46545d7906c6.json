@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "133d05fd62bc46545d7906c6",
+    "first_name": "Neha",
+    "last_name": "Placeholder",
+    "name": "Neha Placeholder",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "neha.placeholder0@chambalrollingmills-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "7f4e9de295695cf6b3faec61",
+    "employment_history": [
+      {
+        "organization_id": "7f4e9de295695cf6b3faec61",
+        "organization_name": "Chambal Rolling Mills Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

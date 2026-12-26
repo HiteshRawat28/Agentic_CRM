@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "e26fa3d6e0ac0f2fe43b7244",
+    "first_name": "Neha",
+    "last_name": "Fixturkar",
+    "name": "Neha Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "neha.fixturkar1@aravaliautocomponents-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "0014875c54f67e33790a856e",
+    "employment_history": [
+      {
+        "organization_id": "0014875c54f67e33790a856e",
+        "organization_name": "Aravali Auto Components Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

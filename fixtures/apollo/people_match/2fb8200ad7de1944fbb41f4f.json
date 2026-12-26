@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "2fb8200ad7de1944fbb41f4f",
+    "first_name": "Divya",
+    "last_name": "Mockar",
+    "name": "Divya Mockar",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "divya.mockar1@marudharludhianaweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "973d3107f8103c7cc00162d4",
+    "employment_history": [
+      {
+        "organization_id": "973d3107f8103c7cc00162d4",
+        "organization_name": "Marudhar Ludhiana Weaving Mills Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": 429,
+  "body": {
+    "error_details": {
+      "code": "USAGE.RATE_LIMIT.API_RATE_LIMIT_EXCEEDED",
+      "message": "Mock rate limit.",
+      "suggestions": [
+        {
+          "label": "Retry later",
+          "retry_after_seconds": 60
+        }
+      ],
+      "context": {}
+    }
+  }
+}

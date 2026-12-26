@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "71b6a597a5298ff04c1b3608",
+    "first_name": "Ritu",
+    "last_name": "Mockar",
+    "name": "Ritu Mockar",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "ritu.mockar0@vindhyapressings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "33a744efae8557f720c1a728",
+    "employment_history": [
+      {
+        "organization_id": "33a744efae8557f720c1a728",
+        "organization_name": "Vindhya Pressings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

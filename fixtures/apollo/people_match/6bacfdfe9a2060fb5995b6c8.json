@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "6bacfdfe9a2060fb5995b6c8",
+    "first_name": "Rohan",
+    "last_name": "Demoraj",
+    "name": "Rohan Demoraj",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "rohan.demoraj2@coromandelprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "6fea1790398a4f3aa4073042",
+    "employment_history": [
+      {
+        "organization_id": "6fea1790398a4f3aa4073042",
+        "organization_name": "Coromandel Processors Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

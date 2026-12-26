@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "561756f3060d09ad3d424be6",
+    "first_name": "Sanjay",
+    "last_name": "Placeholder",
+    "name": "Sanjay Placeholder",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "sanjay.placeholder2@coromandelcastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "a9a4d9b149dc80cc59ce53ec",
+    "employment_history": [
+      {
+        "organization_id": "a9a4d9b149dc80cc59ce53ec",
+        "organization_name": "Coromandel Castings Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

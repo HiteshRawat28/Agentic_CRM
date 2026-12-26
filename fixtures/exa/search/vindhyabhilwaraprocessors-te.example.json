@@ -1,0 +1,22 @@
+{
+  "requestId": "8c0a6254d0484f6802116e3b",
+  "results": [
+    {
+      "id": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "title": "Vindhya Bhilwara Processors Pvt Ltd - Plant",
+      "url": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Vindhya Bhilwara Processors Pvt Ltd operates a manufacturing plant at Bhilwara, Rajasthan. The plant carries out dyeing and finishing. Its production classification is processing dyeing. Equipment on the shop floor includes circulation pumps. Equipment on the shop floor includes stenter fans. Equipment on the shop floor includes boiler feed pumps. Production runs continuously in three shifts. The site employs about 900 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Vindhya Bhilwara Processors Pvt Ltd operates a manufacturing plant at Bhilwara, Rajasthan."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

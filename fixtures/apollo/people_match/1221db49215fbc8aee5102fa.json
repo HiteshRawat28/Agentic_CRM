@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "1221db49215fbc8aee5102fa",
+    "first_name": "Farah",
+    "last_name": "Testwala",
+    "name": "Farah Testwala",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "farah.testwala1@aravaliraipurautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "0a63e5fb7566dcf97788b0ff",
+    "employment_history": [
+      {
+        "organization_id": "0a63e5fb7566dcf97788b0ff",
+        "organization_name": "Aravali Raipur Auto Components Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "155c5cee08aeb4eb502bc327",
+    "first_name": "Ritu",
+    "last_name": "Sampleton",
+    "name": "Ritu Sampleton",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "ritu.sampleton0@doabweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "a2076204a374d39f67b7d473",
+    "employment_history": [
+      {
+        "organization_id": "a2076204a374d39f67b7d473",
+        "organization_name": "Doab Weaving Mills Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

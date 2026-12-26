@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "ae78ed758f9f386e5545124f",
+    "first_name": "Imran",
+    "last_name": "Placeholder",
+    "name": "Imran Placeholder",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "imran.placeholder1@narmadaforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "45aad0da5e3721b02076ec8a",
+    "employment_history": [
+      {
+        "organization_id": "45aad0da5e3721b02076ec8a",
+        "organization_name": "Narmada Forgings Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

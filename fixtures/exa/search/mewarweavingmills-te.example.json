@@ -1,0 +1,22 @@
+{
+  "requestId": "44fe057579beb6388b240b56",
+  "results": [
+    {
+      "id": "https://www.mewarweavingmills-te.example/plant",
+      "title": "Mewar Weaving Mills Pvt Ltd - Plant",
+      "url": "https://www.mewarweavingmills-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Mewar Weaving Mills Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra. The plant carries out fabric weaving. Its production classification is weaving. Equipment on the shop floor includes air jet looms. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes warping machines. Production runs continuously in three shifts. The site employs about 45 people.",
+      "highlights": [
+        "Mewar Weaving Mills Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

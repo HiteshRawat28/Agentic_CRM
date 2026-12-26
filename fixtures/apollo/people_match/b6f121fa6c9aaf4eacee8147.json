@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b6f121fa6c9aaf4eacee8147",
+    "first_name": "Ritu",
+    "last_name": "Fixturkar",
+    "name": "Ritu Fixturkar",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "ritu.fixturkar3@kutchispat-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "f81f81dfbf250f1a1134a53d",
+    "employment_history": [
+      {
+        "organization_id": "f81f81dfbf250f1a1134a53d",
+        "organization_name": "Kutch Ispat Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

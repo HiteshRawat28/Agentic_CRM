@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "5951cb25ba7effde063d3fc2",
+    "first_name": "Divya",
+    "last_name": "Placeholder",
+    "name": "Divya Placeholder",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "divya.placeholder2@satpuraraipurcastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "887b684af81399466b5f8c96",
+    "employment_history": [
+      {
+        "organization_id": "887b684af81399466b5f8c96",
+        "organization_name": "Satpura Raipur Castings Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

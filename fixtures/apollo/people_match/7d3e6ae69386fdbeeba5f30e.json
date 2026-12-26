@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "7d3e6ae69386fdbeeba5f30e",
+    "first_name": "Neha",
+    "last_name": "Mockar",
+    "name": "Neha Mockar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "neha.mockar0@mewarpressings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "196725b853eaadfc62eb4cd9",
+    "employment_history": [
+      {
+        "organization_id": "196725b853eaadfc62eb4cd9",
+        "organization_name": "Mewar Pressings Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

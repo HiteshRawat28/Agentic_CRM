@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "a2b0448c5cdb2e37f8c86bbc",
+    "first_name": "Meera",
+    "last_name": "Testwala",
+    "name": "Meera Testwala",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.testwala0@vindhyaspinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "5f4d6114846d09007df6f41a",
+    "employment_history": [
+      {
+        "organization_id": "5f4d6114846d09007df6f41a",
+        "organization_name": "Vindhya Spinners Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

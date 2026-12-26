@@ -1,0 +1,22 @@
+{
+  "requestId": "f49bd67fa8d692752ff0d816",
+  "results": [
+    {
+      "id": "https://www.chambalautocomponents-au.example/plant",
+      "title": "Chambal Auto Components Pvt Ltd - Plant",
+      "url": "https://www.chambalautocomponents-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Chambal Auto Components Pvt Ltd operates a manufacturing plant at Chennai, Tamil Nadu. The plant carries out machining and assembly of components. Its production classification is auto components. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes hydraulic power units. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes conveyors. The site employs about 45 people. Line status is monitored through a PLC and SCADA system. The company is hiring engineers to reduce unplanned breakdowns.",
+      "highlights": [
+        "Chambal Auto Components Pvt Ltd operates a manufacturing plant at Chennai, Tamil Nadu."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "9ade1fababe446db6fc17af8",
+    "first_name": "Arjun",
+    "last_name": "Sampleton",
+    "name": "Arjun Sampleton",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "arjun.sampleton2@doabrollingmills-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "e8d4993a9a5b8ecb428c7bf0",
+    "employment_history": [
+      {
+        "organization_id": "e8d4993a9a5b8ecb428c7bf0",
+        "organization_name": "Doab Rolling Mills Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

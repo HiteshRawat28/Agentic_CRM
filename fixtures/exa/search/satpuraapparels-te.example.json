@@ -1,0 +1,22 @@
+{
+  "requestId": "bb86f4921eead1ca158547a9",
+  "results": [
+    {
+      "id": "https://www.satpuraapparels-te.example/plant",
+      "title": "Satpura Apparels Pvt Ltd - Plant",
+      "url": "https://www.satpuraapparels-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Satpura Apparels Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab. The plant carries out garment stitching. Its production classification is garment unit. Equipment on the shop floor includes sewing machines. Equipment on the shop floor includes steam boilers. The site employs about 2200 people. The company is hiring engineers to reduce unplanned breakdowns.",
+      "highlights": [
+        "Satpura Apparels Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f2837ba997b9e7ffdafe5792",
+    "first_name": "Kiran",
+    "last_name": "Sampleton",
+    "name": "Kiran Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.sampleton0@konkanraipurpressings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "249cbc10963511cbe00c7ac5",
+    "employment_history": [
+      {
+        "organization_id": "249cbc10963511cbe00c7ac5",
+        "organization_name": "Konkan Raipur Pressings Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

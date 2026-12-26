@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "afa836561578bf6a10498cab",
+    "first_name": "Meera",
+    "last_name": "Testwala",
+    "name": "Meera Testwala",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "meera.testwala1@taptipressings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "c2a4af9ba0261cf22b9faff5",
+    "employment_history": [
+      {
+        "organization_id": "c2a4af9ba0261cf22b9faff5",
+        "organization_name": "Tapti Pressings Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

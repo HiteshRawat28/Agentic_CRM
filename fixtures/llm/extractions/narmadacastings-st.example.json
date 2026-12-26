@@ -1,0 +1,60 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Hanoi, Vietnam",
+      "excerpt": "Narmada Castings Pvt Ltd operates a manufacturing plant at Hanoi, Vietnam.",
+      "sourceUrl": "https://www.narmadacastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "melting, moulding and casting",
+      "excerpt": "The plant carries out melting, moulding and casting.",
+      "sourceUrl": "https://www.narmadacastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "foundry_casting",
+      "excerpt": "Its production classification is foundry casting.",
+      "sourceUrl": "https://www.narmadacastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "induction furnaces",
+      "excerpt": "Equipment on the shop floor includes induction furnaces.",
+      "sourceUrl": "https://www.narmadacastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://www.narmadacastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "dust extraction fans",
+      "excerpt": "Equipment on the shop floor includes dust extraction fans.",
+      "sourceUrl": "https://www.narmadacastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 120,
+      "excerpt": "The site employs about 120 people.",
+      "sourceUrl": "https://www.narmadacastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

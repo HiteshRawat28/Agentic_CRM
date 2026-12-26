@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b66186e4d44695b7651f1400",
+    "first_name": "Farah",
+    "last_name": "Sampleton",
+    "name": "Farah Sampleton",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "farah.sampleton2@deccancoimbatoreispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "614b023dbf64fdddf0a6b683",
+    "employment_history": [
+      {
+        "organization_id": "614b023dbf64fdddf0a6b683",
+        "organization_name": "Deccan Coimbatore Ispat Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

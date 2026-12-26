@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "2412b97d3fe254b2b693025f",
+    "first_name": "Kiran",
+    "last_name": "Demoraj",
+    "name": "Kiran Demoraj",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.demoraj2@kaverijaipurrollingmills-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "5dfea005d6599839a8dd88f4",
+    "employment_history": [
+      {
+        "organization_id": "5dfea005d6599839a8dd88f4",
+        "organization_name": "Kaveri Jaipur Rolling Mills Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

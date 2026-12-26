@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "9364704c7a00fac2a018ffd0",
+    "first_name": "Ritu",
+    "last_name": "Fixturkar",
+    "name": "Ritu Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.fixturkar0@aravalipunecastings-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "fb6888bad951e386e4a75ff4",
+    "employment_history": [
+      {
+        "organization_id": "fb6888bad951e386e4a75ff4",
+        "organization_name": "Aravali Pune Castings Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

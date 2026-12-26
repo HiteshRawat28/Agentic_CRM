@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "720ebe48f48e57534f3dc93b",
+    "name": "Deccan Ahmedabad Spinners Pvt Ltd",
+    "primary_domain": "deccanahmedabadspinners-te.example",
+    "website_url": "http://www.deccanahmedabadspinners-te.example",
+    "industry": "textile",
+    "keywords": [
+      "spinning"
+    ],
+    "estimated_num_employees": 260,
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "raw_address": "Ahmedabad, Gujarat, India",
+    "short_description": "Fictional textile company."
+  }
+}

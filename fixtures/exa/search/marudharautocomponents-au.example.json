@@ -1,0 +1,22 @@
+{
+  "requestId": "f7823b69170b3abda0111aa9",
+  "results": [
+    {
+      "id": "https://www.marudharautocomponents-au.example/plant",
+      "title": "Marudhar Auto Components Pvt Ltd - Plant",
+      "url": "https://www.marudharautocomponents-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Marudhar Auto Components Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh. The plant carries out machining and assembly of components. Its production classification is auto components. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes hydraulic power units. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes conveyors. The site employs about 260 people.",
+      "highlights": [
+        "Marudhar Auto Components Pvt Ltd operates a manufacturing plant at Raipur, Chhattisgarh."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

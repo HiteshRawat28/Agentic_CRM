@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "62c07a11112d0659ae7374fa",
+    "first_name": "Vikram",
+    "last_name": "Fixturkar",
+    "name": "Vikram Fixturkar",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "vikram.fixturkar0@marudharludhianaweavingmills-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "973d3107f8103c7cc00162d4",
+    "employment_history": [
+      {
+        "organization_id": "973d3107f8103c7cc00162d4",
+        "organization_name": "Marudhar Ludhiana Weaving Mills Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

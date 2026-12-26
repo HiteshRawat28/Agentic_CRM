@@ -1,0 +1,22 @@
+{
+  "requestId": "d364ce0dfae9010853b5b100",
+  "results": [
+    {
+      "id": "https://www.godavaripressings-au.example/plant",
+      "title": "Godavari Pressings Pvt Ltd - Plant",
+      "url": "https://www.godavaripressings-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Godavari Pressings Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab. The plant carries out sheet metal stamping and welding. Its production classification is stamping fabrication. Equipment on the shop floor includes mechanical presses. Equipment on the shop floor includes robotic weld cells. Equipment on the shop floor includes air compressors. The site employs about 120 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Godavari Pressings Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

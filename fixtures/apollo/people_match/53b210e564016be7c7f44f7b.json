@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "53b210e564016be7c7f44f7b",
+    "first_name": "Divya",
+    "last_name": "Placeholder",
+    "name": "Divya Placeholder",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "divya.placeholder1@sutlejprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "a45ede12f0e2695680ef59f6",
+    "employment_history": [
+      {
+        "organization_id": "a45ede12f0e2695680ef59f6",
+        "organization_name": "Sutlej Processors Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

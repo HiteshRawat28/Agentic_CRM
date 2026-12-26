@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "2ff1925dcd2ec7d41e2015a4",
+    "first_name": "Sanjay",
+    "last_name": "Sampleton",
+    "name": "Sanjay Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.sampleton1@satpurajamshedpurprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "4de6db178924cd4b92d5dfda",
+    "employment_history": [
+      {
+        "organization_id": "4de6db178924cd4b92d5dfda",
+        "organization_name": "Satpura Jamshedpur Processors Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

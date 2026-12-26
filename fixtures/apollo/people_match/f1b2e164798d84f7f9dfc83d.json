@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f1b2e164798d84f7f9dfc83d",
+    "first_name": "Imran",
+    "last_name": "Mockar",
+    "name": "Imran Mockar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "imran.mockar1@satpuraapparels-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "527b430964b32a844c1b2fbf",
+    "employment_history": [
+      {
+        "organization_id": "527b430964b32a844c1b2fbf",
+        "organization_name": "Satpura Apparels Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

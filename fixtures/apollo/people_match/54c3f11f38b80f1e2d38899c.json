@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "54c3f11f38b80f1e2d38899c",
+    "first_name": "Farah",
+    "last_name": "Demoraj",
+    "name": "Farah Demoraj",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "farah.demoraj0@deccancoimbatoreispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "614b023dbf64fdddf0a6b683",
+    "employment_history": [
+      {
+        "organization_id": "614b023dbf64fdddf0a6b683",
+        "organization_name": "Deccan Coimbatore Ispat Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

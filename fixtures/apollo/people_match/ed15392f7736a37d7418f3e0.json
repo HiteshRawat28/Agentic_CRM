@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "ed15392f7736a37d7418f3e0",
+    "first_name": "Vikram",
+    "last_name": "Demoraj",
+    "name": "Vikram Demoraj",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "vikram.demoraj0@mewarrollingmills-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "154503517bbf5a5cfbdf6b32",
+    "employment_history": [
+      {
+        "organization_id": "154503517bbf5a5cfbdf6b32",
+        "organization_name": "Mewar Rolling Mills Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

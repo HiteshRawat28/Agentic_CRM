@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "4575d1f8d63b5f11248ce5c8",
+    "first_name": "Arjun",
+    "last_name": "Demoraj",
+    "name": "Arjun Demoraj",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "arjun.demoraj0@satpuraapparels-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "527b430964b32a844c1b2fbf",
+    "employment_history": [
+      {
+        "organization_id": "527b430964b32a844c1b2fbf",
+        "organization_name": "Satpura Apparels Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

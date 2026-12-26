@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "3d1763bb0f5c2d6a02370c2c",
+    "first_name": "Neha",
+    "last_name": "Testwala",
+    "name": "Neha Testwala",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "neha.testwala1@kaverichennaiprecisionworks-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "ea6345f43f81bdf25ea8b323",
+    "employment_history": [
+      {
+        "organization_id": "ea6345f43f81bdf25ea8b323",
+        "organization_name": "Kaveri Chennai Precision Works Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

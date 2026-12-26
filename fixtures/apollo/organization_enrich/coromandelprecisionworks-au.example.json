@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "b2d6d1551dbc6829095da7d8",
+    "name": "Coromandel Precision Works Pvt Ltd",
+    "primary_domain": "coromandelprecisionworks-au.example",
+    "website_url": "http://www.coromandelprecisionworks-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "cnc machining"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Gurugram",
+    "state": "Haryana",
+    "country": "India",
+    "raw_address": "Gurugram, Haryana, India",
+    "short_description": "Fictional automobile company."
+  }
+}

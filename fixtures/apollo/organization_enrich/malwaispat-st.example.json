@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "61d285d708ed9482df75ac72",
+    "name": "Malwa Ispat Pvt Ltd",
+    "primary_domain": "malwaispat-st.example",
+    "website_url": "http://www.malwaispat-st.example",
+    "industry": "steel",
+    "keywords": [
+      "integrated steel"
+    ],
+    "estimated_num_employees": 900,
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "raw_address": "Ahmedabad, Gujarat, India",
+    "short_description": "Fictional steel company."
+  }
+}

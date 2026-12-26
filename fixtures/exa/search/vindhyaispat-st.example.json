@@ -1,0 +1,36 @@
+{
+  "requestId": "6f0e29017296c0756d5ca49f",
+  "results": [
+    {
+      "id": "https://www.vindhyaispat-st.example/plant",
+      "title": "Vindhya Ispat Pvt Ltd - Plant",
+      "url": "https://www.vindhyaispat-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Vindhya Ispat Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra. The plant carries out ironmaking, steelmaking and hot rolling. Its production classification is integrated steel. Equipment on the shop floor includes blast furnace blowers. Equipment on the shop floor includes rolling mill drives. Equipment on the shop floor includes cooling water pumps. Equipment on the shop floor includes gearboxes. Production runs continuously in three shifts. The site employs about 120 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Vindhya Ispat Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    },
+    {
+      "id": "https://directory.example/b433b2a8c7a97fa3f552b481/listing",
+      "title": "Vindhya Ispat Pvt Ltd listing",
+      "url": "https://directory.example/b433b2a8c7a97fa3f552b481/listing",
+      "publishedDate": null,
+      "author": null,
+      "text": "Vindhya Ispat Pvt Ltd is listed only as a trader with no production unit.",
+      "highlights": [
+        "Vindhya Ispat Pvt Ltd is listed only as a trader with no production unit."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

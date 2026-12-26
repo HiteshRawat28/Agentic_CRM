@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "48cce1fa819d2f05394b8d13",
+    "first_name": "Imran",
+    "last_name": "Placeholder",
+    "name": "Imran Placeholder",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "imran.placeholder1@narmadajaipurrollingmills-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "f8717305034adb8c204b2411",
+    "employment_history": [
+      {
+        "organization_id": "f8717305034adb8c204b2411",
+        "organization_name": "Narmada Jaipur Rolling Mills Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

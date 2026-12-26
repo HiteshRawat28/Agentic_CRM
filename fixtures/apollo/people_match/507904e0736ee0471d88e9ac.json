@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "507904e0736ee0471d88e9ac",
+    "first_name": "Neha",
+    "last_name": "Fixturkar",
+    "name": "Neha Fixturkar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "neha.fixturkar0@nilgiripuneprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "33c68b458a95e65cc9436140",
+    "employment_history": [
+      {
+        "organization_id": "33c68b458a95e65cc9436140",
+        "organization_name": "Nilgiri Pune Processors Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

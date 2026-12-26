@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "4d7f17ae5c48502e8d82b798",
+    "name": "Kaveri Gurugram Weaving Mills Pvt Ltd",
+    "primary_domain": "kaverigurugramweavingmills-te.example",
+    "website_url": "http://www.kaverigurugramweavingmills-te.example",
+    "industry": "textile",
+    "keywords": [
+      "weaving"
+    ],
+    "estimated_num_employees": 260,
+    "city": "Gurugram",
+    "state": "Haryana",
+    "country": "India",
+    "raw_address": "Gurugram, Haryana, India",
+    "short_description": "Fictional textile company."
+  }
+}

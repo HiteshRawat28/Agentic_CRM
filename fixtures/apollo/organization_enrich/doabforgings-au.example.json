@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "4d8d217230d784e869d4f80e",
+    "name": "Doab Forgings Pvt Ltd",
+    "primary_domain": "doabforgings-au.example",
+    "website_url": "http://www.doabforgings-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "forging casting"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "raw_address": "Coimbatore, Tamil Nadu, India",
+    "short_description": "Fictional automobile company."
+  }
+}

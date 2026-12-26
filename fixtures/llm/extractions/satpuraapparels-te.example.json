@@ -1,0 +1,60 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Ludhiana, Punjab",
+      "excerpt": "Satpura Apparels Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab.",
+      "sourceUrl": "https://www.satpuraapparels-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "garment stitching",
+      "excerpt": "The plant carries out garment stitching.",
+      "sourceUrl": "https://www.satpuraapparels-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "garment_unit",
+      "excerpt": "Its production classification is garment unit.",
+      "sourceUrl": "https://www.satpuraapparels-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "sewing machines",
+      "excerpt": "Equipment on the shop floor includes sewing machines.",
+      "sourceUrl": "https://www.satpuraapparels-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "steam boilers",
+      "excerpt": "Equipment on the shop floor includes steam boilers.",
+      "sourceUrl": "https://www.satpuraapparels-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 2200,
+      "excerpt": "The site employs about 2200 people.",
+      "sourceUrl": "https://www.satpuraapparels-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "maintenance_signal",
+      "value": "unplanned breakdowns",
+      "excerpt": "The company is hiring engineers to reduce unplanned breakdowns.",
+      "sourceUrl": "https://www.satpuraapparels-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "cd5225f3c4c2fe2a38d37a26",
+    "first_name": "Imran",
+    "last_name": "Sampleton",
+    "name": "Imran Sampleton",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "imran.sampleton1@marudharcastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "13b367d6ccbcdeac28a43ad8",
+    "employment_history": [
+      {
+        "organization_id": "13b367d6ccbcdeac28a43ad8",
+        "organization_name": "Marudhar Castings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

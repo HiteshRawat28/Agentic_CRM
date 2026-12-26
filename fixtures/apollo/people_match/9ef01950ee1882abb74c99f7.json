@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "9ef01950ee1882abb74c99f7",
+    "first_name": "Meera",
+    "last_name": "Placeholder",
+    "name": "Meera Placeholder",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "meera.placeholder1@nilgirinashikforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "7de0df565983588af3ef03b3",
+    "employment_history": [
+      {
+        "organization_id": "7de0df565983588af3ef03b3",
+        "organization_name": "Nilgiri Nashik Forgings Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

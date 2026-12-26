@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "ad60e31e3358430bef86d34e",
+    "first_name": "Kiran",
+    "last_name": "Placeholder",
+    "name": "Kiran Placeholder",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.placeholder1@coromandelcastings-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "a9a4d9b149dc80cc59ce53ec",
+    "employment_history": [
+      {
+        "organization_id": "a9a4d9b149dc80cc59ce53ec",
+        "organization_name": "Coromandel Castings Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

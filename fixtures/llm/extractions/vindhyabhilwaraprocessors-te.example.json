@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Bhilwara, Rajasthan",
+      "excerpt": "Vindhya Bhilwara Processors Pvt Ltd operates a manufacturing plant at Bhilwara, Rajasthan.",
+      "sourceUrl": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "dyeing and finishing",
+      "excerpt": "The plant carries out dyeing and finishing.",
+      "sourceUrl": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "processing_dyeing",
+      "excerpt": "Its production classification is processing dyeing.",
+      "sourceUrl": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "circulation pumps",
+      "excerpt": "Equipment on the shop floor includes circulation pumps.",
+      "sourceUrl": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "stenter fans",
+      "excerpt": "Equipment on the shop floor includes stenter fans.",
+      "sourceUrl": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "boiler feed pumps",
+      "excerpt": "Equipment on the shop floor includes boiler feed pumps.",
+      "sourceUrl": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 900,
+      "excerpt": "The site employs about 900 people.",
+      "sourceUrl": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "monitoring_system",
+      "value": "PLC/SCADA",
+      "excerpt": "Line status is monitored through a PLC and SCADA system.",
+      "sourceUrl": "https://www.vindhyabhilwaraprocessors-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

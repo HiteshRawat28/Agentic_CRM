@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "e50d16765a57c82ba5227d9e",
+    "name": "Shivalik Precision Works Pvt Ltd",
+    "primary_domain": "shivalikprecisionworks-au.example",
+    "website_url": "http://www.shivalikprecisionworks-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "cnc machining"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Nashik, Maharashtra, India",
+    "short_description": "Fictional automobile company."
+  }
+}

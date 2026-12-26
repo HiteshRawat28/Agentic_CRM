@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "b348deda72c152c5b0b9969a",
+    "name": "Kutch Spinners Pvt Ltd",
+    "primary_domain": "kutchspinners-te.example",
+    "website_url": "http://www.kutchspinners-te.example",
+    "industry": "textile",
+    "keywords": [
+      "spinning"
+    ],
+    "estimated_num_employees": 480,
+    "city": "Pune",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Pune, Maharashtra, India",
+    "short_description": "Fictional textile company."
+  }
+}

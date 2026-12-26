@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "273099bac4f1830cc42d5f62",
+    "first_name": "Arjun",
+    "last_name": "Fixturkar",
+    "name": "Arjun Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "arjun.fixturkar0@aravalijamshedpurprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "9d5cc4f043c21194e1638ffc",
+    "employment_history": [
+      {
+        "organization_id": "9d5cc4f043c21194e1638ffc",
+        "organization_name": "Aravali Jamshedpur Processors Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

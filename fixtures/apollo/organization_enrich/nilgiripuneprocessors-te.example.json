@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "33c68b458a95e65cc9436140",
+    "name": "Nilgiri Pune Processors Pvt Ltd",
+    "primary_domain": "nilgiripuneprocessors-te.example",
+    "website_url": "http://www.nilgiripuneprocessors-te.example",
+    "industry": "textile",
+    "keywords": [
+      "processing dyeing"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Pune",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Pune, Maharashtra, India",
+    "short_description": "Fictional textile company."
+  }
+}

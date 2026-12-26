@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "5038dacc83b8def843a30299",
+    "first_name": "Rohan",
+    "last_name": "Testwala",
+    "name": "Rohan Testwala",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "rohan.testwala3@malwaautocomponents-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "d1285048db7b052fa4b2ee53",
+    "employment_history": [
+      {
+        "organization_id": "d1285048db7b052fa4b2ee53",
+        "organization_name": "Malwa Auto Components Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

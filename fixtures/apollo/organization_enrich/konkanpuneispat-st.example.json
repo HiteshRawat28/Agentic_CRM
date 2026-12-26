@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "10b0b1118fda7f396a1e1d9a",
+    "name": "Konkan Pune Ispat Pvt Ltd",
+    "primary_domain": "konkanpuneispat-st.example",
+    "website_url": "http://www.konkanpuneispat-st.example",
+    "industry": "steel",
+    "keywords": [
+      "integrated steel"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Pune",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Pune, Maharashtra, India",
+    "short_description": "Fictional steel company."
+  }
+}

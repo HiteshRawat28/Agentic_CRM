@@ -1,0 +1,12 @@
+{
+  "claims": [
+    {
+      "field": "sub_industry",
+      "value": "trader",
+      "excerpt": "Deccan Steel Traders is a trading company that distributes steel products and owns no factory.",
+      "sourceUrl": "https://www.deccansteeltraders-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "requestId": "98fb64e520901da0f1a1893b",
+  "results": [
+    {
+      "id": "https://www.deccanautomobiletraders-au.example/plant",
+      "title": "Deccan Automobile Traders - Plant",
+      "url": "https://www.deccanautomobiletraders-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Deccan Automobile Traders is a trading company that distributes automobile products and owns no factory.",
+      "highlights": [
+        "Deccan Automobile Traders is a trading company that distributes automobile products and owns no factory."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

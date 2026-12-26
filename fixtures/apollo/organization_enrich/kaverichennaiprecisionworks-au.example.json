@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "ea6345f43f81bdf25ea8b323",
+    "name": "Kaveri Chennai Precision Works Pvt Ltd",
+    "primary_domain": "kaverichennaiprecisionworks-au.example",
+    "website_url": "http://www.kaverichennaiprecisionworks-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "cnc machining"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "raw_address": "Chennai, Tamil Nadu, India",
+    "short_description": "Fictional automobile company."
+  }
+}

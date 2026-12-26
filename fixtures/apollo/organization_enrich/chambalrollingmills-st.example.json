@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "7f4e9de295695cf6b3faec61",
+    "name": "Chambal Rolling Mills Pvt Ltd",
+    "primary_domain": "chambalrollingmills-st.example",
+    "website_url": "http://www.chambalrollingmills-st.example",
+    "industry": "steel",
+    "keywords": [
+      "rolling mill"
+    ],
+    "estimated_num_employees": 2200,
+    "city": "Surat",
+    "state": "Gujarat",
+    "country": "India",
+    "raw_address": "Surat, Gujarat, India",
+    "short_description": "Fictional steel company."
+  }
+}

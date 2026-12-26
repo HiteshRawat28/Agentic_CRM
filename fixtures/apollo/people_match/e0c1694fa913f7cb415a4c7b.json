@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "e0c1694fa913f7cb415a4c7b",
+    "first_name": "Vikram",
+    "last_name": "Mockar",
+    "name": "Vikram Mockar",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "vikram.mockar3@chambalrollingmills-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "7f4e9de295695cf6b3faec61",
+    "employment_history": [
+      {
+        "organization_id": "7f4e9de295695cf6b3faec61",
+        "organization_name": "Chambal Rolling Mills Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

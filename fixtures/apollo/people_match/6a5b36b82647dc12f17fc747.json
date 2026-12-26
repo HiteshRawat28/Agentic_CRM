@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "6a5b36b82647dc12f17fc747",
+    "first_name": "Farah",
+    "last_name": "Mockar",
+    "name": "Farah Mockar",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "farah.mockar3@aravalipunecastings-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "fb6888bad951e386e4a75ff4",
+    "employment_history": [
+      {
+        "organization_id": "fb6888bad951e386e4a75ff4",
+        "organization_name": "Aravali Pune Castings Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

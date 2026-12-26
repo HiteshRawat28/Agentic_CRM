@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "a8551c83f04a63ac8f33a711",
+    "first_name": "Meera",
+    "last_name": "Demoraj",
+    "name": "Meera Demoraj",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.demoraj2@sutlejcastings-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "693d4d6a8eb377fb3ce58b5b",
+    "employment_history": [
+      {
+        "organization_id": "693d4d6a8eb377fb3ce58b5b",
+        "organization_name": "Sutlej Castings Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

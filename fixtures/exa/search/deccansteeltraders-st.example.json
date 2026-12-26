@@ -1,0 +1,22 @@
+{
+  "requestId": "71516bbdb60701a1026fdec4",
+  "results": [
+    {
+      "id": "https://www.deccansteeltraders-st.example/plant",
+      "title": "Deccan Steel Traders - Plant",
+      "url": "https://www.deccansteeltraders-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Deccan Steel Traders is a trading company that distributes steel products and owns no factory.",
+      "highlights": [
+        "Deccan Steel Traders is a trading company that distributes steel products and owns no factory."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

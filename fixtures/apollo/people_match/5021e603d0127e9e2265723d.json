@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "5021e603d0127e9e2265723d",
+    "first_name": "Meera",
+    "last_name": "Testwala",
+    "name": "Meera Testwala",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.testwala1@vindhyaraipurpressings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "f8bd75e686ae3f2db8dc4939",
+    "employment_history": [
+      {
+        "organization_id": "f8bd75e686ae3f2db8dc4939",
+        "organization_name": "Vindhya Raipur Pressings Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "data": {
+    "status": "unknown",
+    "score": 40,
+    "email": "kiran.mockar0@sahyadriweavingmills-te.example",
+    "regexp": true,
+    "gibberish": false,
+    "disposable": false,
+    "webmail": false,
+    "mx_records": true,
+    "smtp_server": true,
+    "smtp_check": false,
+    "accept_all": false,
+    "block": false,
+    "sources": []
+  },
+  "meta": {
+    "params": {
+      "email": "kiran.mockar0@sahyadriweavingmills-te.example"
+    }
+  }
+}

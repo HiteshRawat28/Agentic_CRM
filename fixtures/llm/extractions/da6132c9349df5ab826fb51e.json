@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Jamshedpur, Jharkhand",
+      "excerpt": "Konkan Rolling Mills Pvt Ltd operates a manufacturing plant at Jamshedpur, Jharkhand.",
+      "sourceUrl": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "hot rolling of long products",
+      "excerpt": "The plant carries out hot rolling of long products.",
+      "sourceUrl": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "sub_industry",
+      "value": "rolling_mill",
+      "excerpt": "Its production classification is rolling mill.",
+      "sourceUrl": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "mill stand motors",
+      "excerpt": "Equipment on the shop floor includes mill stand motors.",
+      "sourceUrl": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "gearboxes",
+      "excerpt": "Equipment on the shop floor includes gearboxes.",
+      "sourceUrl": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "cooling water pumps",
+      "excerpt": "Equipment on the shop floor includes cooling water pumps.",
+      "sourceUrl": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "roller tables",
+      "excerpt": "Equipment on the shop floor includes roller tables.",
+      "sourceUrl": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "scale_employees",
+      "value": 120,
+      "excerpt": "The site employs about 120 people.",
+      "sourceUrl": "https://directory.example/da6132c9349df5ab826fb51e/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    }
+  ]
+}

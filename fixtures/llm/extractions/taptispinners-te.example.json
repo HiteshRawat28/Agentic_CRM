@@ -1,0 +1,68 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Surat, Gujarat",
+      "excerpt": "Tapti Spinners Pvt Ltd operates a manufacturing plant at Surat, Gujarat.",
+      "sourceUrl": "https://www.taptispinners-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "cotton and blended yarn spinning",
+      "excerpt": "The plant carries out cotton and blended yarn spinning.",
+      "sourceUrl": "https://www.taptispinners-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "spinning",
+      "excerpt": "Its production classification is spinning.",
+      "sourceUrl": "https://www.taptispinners-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "ring frame motors",
+      "excerpt": "Equipment on the shop floor includes ring frame motors.",
+      "sourceUrl": "https://www.taptispinners-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "humidification fans",
+      "excerpt": "Equipment on the shop floor includes humidification fans.",
+      "sourceUrl": "https://www.taptispinners-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://www.taptispinners-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://www.taptispinners-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 120,
+      "excerpt": "The site employs about 120 people.",
+      "sourceUrl": "https://www.taptispinners-te.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

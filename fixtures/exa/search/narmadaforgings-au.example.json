@@ -1,0 +1,22 @@
+{
+  "requestId": "b55e00927f284149d619b735",
+  "results": [
+    {
+      "id": "https://www.narmadaforgings-au.example/plant",
+      "title": "Narmada Forgings Pvt Ltd - Plant",
+      "url": "https://www.narmadaforgings-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Narmada Forgings Pvt Ltd operates a manufacturing plant at Hanoi, Vietnam. The plant carries out closed die forging and heat treatment. Its production classification is forging casting. Equipment on the shop floor includes forging presses. Equipment on the shop floor includes furnace blowers. Equipment on the shop floor includes air compressors. Production runs continuously in three shifts. The site employs about 2200 people. The company is hiring engineers to reduce unplanned breakdowns.",
+      "highlights": [
+        "Narmada Forgings Pvt Ltd operates a manufacturing plant at Hanoi, Vietnam."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

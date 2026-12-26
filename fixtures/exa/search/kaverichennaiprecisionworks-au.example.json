@@ -1,0 +1,22 @@
+{
+  "requestId": "04d080993d2a280fabed00af",
+  "results": [
+    {
+      "id": "https://www.kaverichennaiprecisionworks-au.example/plant",
+      "title": "Kaveri Chennai Precision Works Pvt Ltd - Plant",
+      "url": "https://www.kaverichennaiprecisionworks-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Kaveri Chennai Precision Works Pvt Ltd operates a manufacturing plant at Chennai, Tamil Nadu. The plant carries out precision CNC machining. Its production classification is cnc machining. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes coolant pumps. The site employs about 120 people.",
+      "highlights": [
+        "Kaveri Chennai Precision Works Pvt Ltd operates a manufacturing plant at Chennai, Tamil Nadu."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

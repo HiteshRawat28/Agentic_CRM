@@ -1,0 +1,22 @@
+{
+  "requestId": "86bb6c6c8fc3af2312843000",
+  "results": [
+    {
+      "id": "https://www.kutchspinners-te.example/plant",
+      "title": "Kutch Spinners Pvt Ltd - Plant",
+      "url": "https://www.kutchspinners-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Kutch Spinners Pvt Ltd operates a manufacturing plant at Pune, Maharashtra. The plant carries out cotton and blended yarn spinning. Its production classification is spinning. Equipment on the shop floor includes ring frame motors. Equipment on the shop floor includes humidification fans. Equipment on the shop floor includes air compressors. Production runs continuously in three shifts. The site employs about 480 people.",
+      "highlights": [
+        "Kutch Spinners Pvt Ltd operates a manufacturing plant at Pune, Maharashtra."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

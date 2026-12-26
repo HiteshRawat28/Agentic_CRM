@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "ddba91b9e2b074f7961979e2",
+    "first_name": "Divya",
+    "last_name": "Fixturkar",
+    "name": "Divya Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "divya.fixturkar2@sutlejforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "15bdb66d793194e51aafcc2c",
+    "employment_history": [
+      {
+        "organization_id": "15bdb66d793194e51aafcc2c",
+        "organization_name": "Sutlej Forgings Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

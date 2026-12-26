@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "fc1e2fe1ffe6b99a5e53769b",
+    "first_name": "Rohan",
+    "last_name": "Demoraj",
+    "name": "Rohan Demoraj",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "rohan.demoraj0@vindhyabhilwaraprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "76b9942c3c1663f6d631f894",
+    "employment_history": [
+      {
+        "organization_id": "76b9942c3c1663f6d631f894",
+        "organization_name": "Vindhya Bhilwara Processors Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

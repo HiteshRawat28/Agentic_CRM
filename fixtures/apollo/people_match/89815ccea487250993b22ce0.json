@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "89815ccea487250993b22ce0",
+    "first_name": "Sanjay",
+    "last_name": "Mockar",
+    "name": "Sanjay Mockar",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "sanjay.mockar2@nilgirispinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "83e6e2678a496e6a89a39b5a",
+    "employment_history": [
+      {
+        "organization_id": "83e6e2678a496e6a89a39b5a",
+        "organization_name": "Nilgiri Spinners Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

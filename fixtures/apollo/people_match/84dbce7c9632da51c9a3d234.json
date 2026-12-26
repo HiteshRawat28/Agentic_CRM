@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "84dbce7c9632da51c9a3d234",
+    "first_name": "Meera",
+    "last_name": "Sampleton",
+    "name": "Meera Sampleton",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "meera.sampleton1@satpurafabricators-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "a6fc61d0a1e3255704caa0c8",
+    "employment_history": [
+      {
+        "organization_id": "a6fc61d0a1e3255704caa0c8",
+        "organization_name": "Satpura Fabricators Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

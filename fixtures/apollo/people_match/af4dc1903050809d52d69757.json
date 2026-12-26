@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "af4dc1903050809d52d69757",
+    "first_name": "Imran",
+    "last_name": "Demoraj",
+    "name": "Imran Demoraj",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "imran.demoraj2@konkanraipurpressings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "249cbc10963511cbe00c7ac5",
+    "employment_history": [
+      {
+        "organization_id": "249cbc10963511cbe00c7ac5",
+        "organization_name": "Konkan Raipur Pressings Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

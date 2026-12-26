@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "614b023dbf64fdddf0a6b683",
+    "name": "Deccan Coimbatore Ispat Pvt Ltd",
+    "primary_domain": "deccancoimbatoreispat-st.example",
+    "website_url": "http://www.deccancoimbatoreispat-st.example",
+    "industry": "steel",
+    "keywords": [
+      "integrated steel"
+    ],
+    "estimated_num_employees": 260,
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "raw_address": "Coimbatore, Tamil Nadu, India",
+    "short_description": "Fictional steel company."
+  }
+}

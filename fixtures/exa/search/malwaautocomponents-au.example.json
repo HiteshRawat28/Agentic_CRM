@@ -1,0 +1,22 @@
+{
+  "requestId": "859e52187bd917be49799a64",
+  "results": [
+    {
+      "id": "https://www.malwaautocomponents-au.example/plant",
+      "title": "Malwa Auto Components Pvt Ltd - Plant",
+      "url": "https://www.malwaautocomponents-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Malwa Auto Components Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab. The plant carries out machining and assembly of components. Its production classification is auto components. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes hydraulic power units. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes conveyors. The site employs about 120 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Malwa Auto Components Pvt Ltd operates a manufacturing plant at Ludhiana, Punjab."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

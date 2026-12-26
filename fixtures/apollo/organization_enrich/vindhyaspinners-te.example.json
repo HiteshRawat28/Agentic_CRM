@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "5f4d6114846d09007df6f41a",
+    "name": "Vindhya Spinners Pvt Ltd",
+    "primary_domain": "vindhyaspinners-te.example",
+    "website_url": "http://www.vindhyaspinners-te.example",
+    "industry": "textile",
+    "keywords": [
+      "spinning"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "raw_address": "Coimbatore, Tamil Nadu, India",
+    "short_description": "Fictional textile company."
+  }
+}

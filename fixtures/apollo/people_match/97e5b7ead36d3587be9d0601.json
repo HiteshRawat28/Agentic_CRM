@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "97e5b7ead36d3587be9d0601",
+    "first_name": "Asha",
+    "last_name": "Fixturkar",
+    "name": "Asha Fixturkar",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "asha.fixturkar2@sutlejprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "a45ede12f0e2695680ef59f6",
+    "employment_history": [
+      {
+        "organization_id": "a45ede12f0e2695680ef59f6",
+        "organization_name": "Sutlej Processors Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

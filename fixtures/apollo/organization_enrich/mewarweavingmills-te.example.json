@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "820a2e7fbdbce25303c811e2",
+    "name": "Mewar Weaving Mills Pvt Ltd",
+    "primary_domain": "mewarweavingmills-te.example",
+    "website_url": "http://www.mewarweavingmills-te.example",
+    "industry": "textile",
+    "keywords": [
+      "weaving"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Nashik, Maharashtra, India",
+    "short_description": "Fictional textile company."
+  }
+}

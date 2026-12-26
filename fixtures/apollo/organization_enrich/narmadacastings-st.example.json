@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "e72cfb0b85a3bf9420a7f562",
+    "name": "Narmada Castings Pvt Ltd",
+    "primary_domain": "narmadacastings-st.example",
+    "website_url": "http://www.narmadacastings-st.example",
+    "industry": "steel",
+    "keywords": [
+      "foundry casting"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Hanoi",
+    "state": "Hanoi",
+    "country": "Vietnam",
+    "raw_address": "Hanoi, Hanoi, Vietnam",
+    "short_description": "Fictional steel company."
+  }
+}

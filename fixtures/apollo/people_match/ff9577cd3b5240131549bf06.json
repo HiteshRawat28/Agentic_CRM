@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "ff9577cd3b5240131549bf06",
+    "first_name": "Ritu",
+    "last_name": "Sampleton",
+    "name": "Ritu Sampleton",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "ritu.sampleton1@narmadacastings-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "e72cfb0b85a3bf9420a7f562",
+    "employment_history": [
+      {
+        "organization_id": "e72cfb0b85a3bf9420a7f562",
+        "organization_name": "Narmada Castings Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

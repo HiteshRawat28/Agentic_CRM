@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "fd50c909a8a19b74c99d3606",
+    "first_name": "Sanjay",
+    "last_name": "Placeholder",
+    "name": "Sanjay Placeholder",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.placeholder2@narmadacastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "e72cfb0b85a3bf9420a7f562",
+    "employment_history": [
+      {
+        "organization_id": "e72cfb0b85a3bf9420a7f562",
+        "organization_name": "Narmada Castings Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

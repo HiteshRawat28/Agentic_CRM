@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "45aad0da5e3721b02076ec8a",
+    "name": "Narmada Forgings Pvt Ltd",
+    "primary_domain": "narmadaforgings-au.example",
+    "website_url": "http://www.narmadaforgings-au.example",
+    "industry": "automobile",
+    "keywords": [
+      "forging casting"
+    ],
+    "estimated_num_employees": 2200,
+    "city": "Hanoi",
+    "state": "Hanoi",
+    "country": "Vietnam",
+    "raw_address": "Hanoi, Hanoi, Vietnam",
+    "short_description": "Fictional automobile company."
+  }
+}

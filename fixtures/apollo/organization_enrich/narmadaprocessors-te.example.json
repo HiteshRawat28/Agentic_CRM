@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "ed233eca4c76b4095c3e3f37",
+    "name": "Narmada Processors Pvt Ltd",
+    "primary_domain": "narmadaprocessors-te.example",
+    "website_url": "http://www.narmadaprocessors-te.example",
+    "industry": "textile",
+    "keywords": [
+      "processing dyeing"
+    ],
+    "estimated_num_employees": 480,
+    "city": "Hanoi",
+    "state": "Hanoi",
+    "country": "Vietnam",
+    "raw_address": "Hanoi, Hanoi, Vietnam",
+    "short_description": "Fictional textile company."
+  }
+}

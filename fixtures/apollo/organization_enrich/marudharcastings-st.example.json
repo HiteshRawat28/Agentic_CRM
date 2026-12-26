@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "13b367d6ccbcdeac28a43ad8",
+    "name": "Marudhar Castings Pvt Ltd",
+    "primary_domain": "marudharcastings-st.example",
+    "website_url": "http://www.marudharcastings-st.example",
+    "industry": "steel",
+    "keywords": [
+      "foundry casting"
+    ],
+    "estimated_num_employees": 480,
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Mumbai, Maharashtra, India",
+    "short_description": "Fictional steel company."
+  }
+}

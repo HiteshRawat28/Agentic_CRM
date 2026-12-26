@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Hanoi, Vietnam",
+      "excerpt": "Narmada Forgings Pvt Ltd operates a manufacturing plant at Hanoi, Vietnam.",
+      "sourceUrl": "https://www.narmadaforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "closed die forging and heat treatment",
+      "excerpt": "The plant carries out closed die forging and heat treatment.",
+      "sourceUrl": "https://www.narmadaforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "forging_casting",
+      "excerpt": "Its production classification is forging casting.",
+      "sourceUrl": "https://www.narmadaforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "forging presses",
+      "excerpt": "Equipment on the shop floor includes forging presses.",
+      "sourceUrl": "https://www.narmadaforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "furnace blowers",
+      "excerpt": "Equipment on the shop floor includes furnace blowers.",
+      "sourceUrl": "https://www.narmadaforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://www.narmadaforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://www.narmadaforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 2200,
+      "excerpt": "The site employs about 2200 people.",
+      "sourceUrl": "https://www.narmadaforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "maintenance_signal",
+      "value": "unplanned breakdowns",
+      "excerpt": "The company is hiring engineers to reduce unplanned breakdowns.",
+      "sourceUrl": "https://www.narmadaforgings-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f560c1a4054dc4e51501b0cf",
+    "first_name": "Divya",
+    "last_name": "Sampleton",
+    "name": "Divya Sampleton",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "divya.sampleton3@taptispinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "03eecd85e56192df8a0b13d0",
+    "employment_history": [
+      {
+        "organization_id": "03eecd85e56192df8a0b13d0",
+        "organization_name": "Tapti Spinners Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

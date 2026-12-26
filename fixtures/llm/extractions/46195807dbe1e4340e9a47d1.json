@@ -1,0 +1,68 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Surat, Gujarat",
+      "excerpt": "Konkan Weaving Mills Pvt Ltd operates a manufacturing plant at Surat, Gujarat.",
+      "sourceUrl": "https://directory.example/46195807dbe1e4340e9a47d1/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "fabric weaving",
+      "excerpt": "The plant carries out fabric weaving.",
+      "sourceUrl": "https://directory.example/46195807dbe1e4340e9a47d1/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "sub_industry",
+      "value": "weaving",
+      "excerpt": "Its production classification is weaving.",
+      "sourceUrl": "https://directory.example/46195807dbe1e4340e9a47d1/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "air jet looms",
+      "excerpt": "Equipment on the shop floor includes air jet looms.",
+      "sourceUrl": "https://directory.example/46195807dbe1e4340e9a47d1/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://directory.example/46195807dbe1e4340e9a47d1/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "asset_class",
+      "value": "warping machines",
+      "excerpt": "Equipment on the shop floor includes warping machines.",
+      "sourceUrl": "https://directory.example/46195807dbe1e4340e9a47d1/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "continuous_operation",
+      "value": true,
+      "excerpt": "Production runs continuously in three shifts.",
+      "sourceUrl": "https://directory.example/46195807dbe1e4340e9a47d1/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    },
+    {
+      "field": "scale_employees",
+      "value": 120,
+      "excerpt": "The site employs about 120 people.",
+      "sourceUrl": "https://directory.example/46195807dbe1e4340e9a47d1/plant",
+      "directness": "direct",
+      "sourceType": "other"
+    }
+  ]
+}

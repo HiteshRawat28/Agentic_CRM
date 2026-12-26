@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "6131954912af2f99224338e1",
+    "name": "Godavari Processors Pvt Ltd",
+    "primary_domain": "godavariprocessors-te.example",
+    "website_url": "http://www.godavariprocessors-te.example",
+    "industry": "textile",
+    "keywords": [
+      "processing dyeing"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Osaka",
+    "state": "Osaka",
+    "country": "Japan",
+    "raw_address": "Osaka, Osaka, Japan",
+    "short_description": "Fictional textile company."
+  }
+}

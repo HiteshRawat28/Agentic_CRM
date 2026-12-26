@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "8ac239a90011e0bc249246d9",
+    "first_name": "Arjun",
+    "last_name": "Sampleton",
+    "name": "Arjun Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "arjun.sampleton0@nilgirinashikforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "7de0df565983588af3ef03b3",
+    "employment_history": [
+      {
+        "organization_id": "7de0df565983588af3ef03b3",
+        "organization_name": "Nilgiri Nashik Forgings Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

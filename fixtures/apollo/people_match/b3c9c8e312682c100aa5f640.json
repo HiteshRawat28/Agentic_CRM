@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "b3c9c8e312682c100aa5f640",
+    "first_name": "Rohan",
+    "last_name": "Sampleton",
+    "name": "Rohan Sampleton",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "rohan.sampleton1@godavaripressings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "ccb1404647c6c9975a6c761f",
+    "employment_history": [
+      {
+        "organization_id": "ccb1404647c6c9975a6c761f",
+        "organization_name": "Godavari Pressings Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

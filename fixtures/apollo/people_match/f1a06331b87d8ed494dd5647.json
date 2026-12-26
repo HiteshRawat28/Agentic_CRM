@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "f1a06331b87d8ed494dd5647",
+    "first_name": "Kiran",
+    "last_name": "Fixturkar",
+    "name": "Kiran Fixturkar",
+    "title": "Plant Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "kiran.fixturkar0@vindhyacoimbatorecastings-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "e651e9930c95c756571c78d7",
+    "employment_history": [
+      {
+        "organization_id": "e651e9930c95c756571c78d7",
+        "organization_name": "Vindhya Coimbatore Castings Pvt Ltd",
+        "title": "Plant Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "e2be9b28fba8a5e33af54640",
+    "first_name": "Ritu",
+    "last_name": "Sampleton",
+    "name": "Ritu Sampleton",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "ritu.sampleton0@aravaliautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "0014875c54f67e33790a856e",
+    "employment_history": [
+      {
+        "organization_id": "0014875c54f67e33790a856e",
+        "organization_name": "Aravali Auto Components Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

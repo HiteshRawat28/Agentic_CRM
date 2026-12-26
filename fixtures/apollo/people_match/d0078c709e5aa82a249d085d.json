@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "d0078c709e5aa82a249d085d",
+    "first_name": "Arjun",
+    "last_name": "Testwala",
+    "name": "Arjun Testwala",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "arjun.testwala1@mewarpressings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "196725b853eaadfc62eb4cd9",
+    "employment_history": [
+      {
+        "organization_id": "196725b853eaadfc62eb4cd9",
+        "organization_name": "Mewar Pressings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

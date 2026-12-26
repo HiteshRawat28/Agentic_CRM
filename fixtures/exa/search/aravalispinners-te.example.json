@@ -1,0 +1,22 @@
+{
+  "requestId": "411490c374bb57cc7fddb28a",
+  "results": [
+    {
+      "id": "https://www.aravalispinners-te.example/plant",
+      "title": "Aravali Spinners Pvt Ltd - Plant",
+      "url": "https://www.aravalispinners-te.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Aravali Spinners Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra. The plant carries out cotton and blended yarn spinning. Its production classification is spinning. Equipment on the shop floor includes ring frame motors. Equipment on the shop floor includes humidification fans. Equipment on the shop floor includes air compressors. Production runs continuously in three shifts. The site employs about 45 people.",
+      "highlights": [
+        "Aravali Spinners Pvt Ltd operates a manufacturing plant at Nashik, Maharashtra."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

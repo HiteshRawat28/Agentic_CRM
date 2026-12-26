@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "3954ce14514375503b5ef0c9",
+    "first_name": "Vikram",
+    "last_name": "Demoraj",
+    "name": "Vikram Demoraj",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "vikram.demoraj2@malwaspinners-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "2b618f91d0e385fc0bc3d4e0",
+    "employment_history": [
+      {
+        "organization_id": "2b618f91d0e385fc0bc3d4e0",
+        "organization_name": "Malwa Spinners Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

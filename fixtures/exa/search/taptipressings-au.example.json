@@ -1,0 +1,22 @@
+{
+  "requestId": "4ae70dc98c315afa63203b01",
+  "results": [
+    {
+      "id": "https://www.taptipressings-au.example/plant",
+      "title": "Tapti Pressings Pvt Ltd - Plant",
+      "url": "https://www.taptipressings-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Tapti Pressings Pvt Ltd operates a manufacturing plant at Bhilwara, Rajasthan. The plant carries out sheet metal stamping and welding. Its production classification is stamping fabrication. Equipment on the shop floor includes mechanical presses. Equipment on the shop floor includes robotic weld cells. Equipment on the shop floor includes air compressors. The site employs about 2200 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Tapti Pressings Pvt Ltd operates a manufacturing plant at Bhilwara, Rajasthan."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

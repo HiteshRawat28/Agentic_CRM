@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "fb218100929f5d53f71778f8",
+    "name": "Marudhar Bhilwara Rolling Mills Pvt Ltd",
+    "primary_domain": "marudharbhilwararollingmills-st.example",
+    "website_url": "http://www.marudharbhilwararollingmills-st.example",
+    "industry": "steel",
+    "keywords": [
+      "rolling mill"
+    ],
+    "estimated_num_employees": 480,
+    "city": "Bhilwara",
+    "state": "Rajasthan",
+    "country": "India",
+    "raw_address": "Bhilwara, Rajasthan, India",
+    "short_description": "Fictional steel company."
+  }
+}

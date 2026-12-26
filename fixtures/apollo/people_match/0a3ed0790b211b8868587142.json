@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "0a3ed0790b211b8868587142",
+    "first_name": "Imran",
+    "last_name": "Placeholder",
+    "name": "Imran Placeholder",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "imran.placeholder2@godavariprocessors-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "6131954912af2f99224338e1",
+    "employment_history": [
+      {
+        "organization_id": "6131954912af2f99224338e1",
+        "organization_name": "Godavari Processors Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

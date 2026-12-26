@@ -1,0 +1,22 @@
+{
+  "requestId": "6d3fc5d1b501335142ce2461",
+  "results": [
+    {
+      "id": "https://www.coromandelprecisionworks-au.example/plant",
+      "title": "Coromandel Precision Works Pvt Ltd - Plant",
+      "url": "https://www.coromandelprecisionworks-au.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Coromandel Precision Works Pvt Ltd operates a manufacturing plant at Gurugram, Haryana. The plant carries out precision CNC machining. Its production classification is cnc machining. Equipment on the shop floor includes CNC spindles. Equipment on the shop floor includes coolant pumps. The site employs about 120 people.",
+      "highlights": [
+        "Coromandel Precision Works Pvt Ltd operates a manufacturing plant at Gurugram, Haryana."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "1370cd6107badf4d29f9a31c",
+    "first_name": "Sanjay",
+    "last_name": "Demoraj",
+    "name": "Sanjay Demoraj",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "sanjay.demoraj2@deccanahmedabadspinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "720ebe48f48e57534f3dc93b",
+    "employment_history": [
+      {
+        "organization_id": "720ebe48f48e57534f3dc93b",
+        "organization_name": "Deccan Ahmedabad Spinners Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "887b684af81399466b5f8c96",
+    "name": "Satpura Raipur Castings Pvt Ltd",
+    "primary_domain": "satpuraraipurcastings-st.example",
+    "website_url": "http://www.satpuraraipurcastings-st.example",
+    "industry": "steel",
+    "keywords": [
+      "foundry casting"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "country": "India",
+    "raw_address": "Raipur, Chhattisgarh, India",
+    "short_description": "Fictional steel company."
+  }
+}

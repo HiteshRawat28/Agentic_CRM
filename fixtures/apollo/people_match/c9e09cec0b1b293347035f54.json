@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "c9e09cec0b1b293347035f54",
+    "first_name": "Asha",
+    "last_name": "Testwala",
+    "name": "Asha Testwala",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "asha.testwala1@nilgiriispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "88c79646be391740492d719d",
+    "employment_history": [
+      {
+        "organization_id": "88c79646be391740492d719d",
+        "organization_name": "Nilgiri Ispat Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

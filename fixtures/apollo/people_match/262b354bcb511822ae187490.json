@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "262b354bcb511822ae187490",
+    "first_name": "Meera",
+    "last_name": "Sampleton",
+    "name": "Meera Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "meera.sampleton1@kaverigurugramweavingmills-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "4d7f17ae5c48502e8d82b798",
+    "employment_history": [
+      {
+        "organization_id": "4d7f17ae5c48502e8d82b798",
+        "organization_name": "Kaveri Gurugram Weaving Mills Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "b433b2a8c7a97fa3f552b481",
+    "name": "Vindhya Ispat Pvt Ltd",
+    "primary_domain": "vindhyaispat-st.example",
+    "website_url": "http://www.vindhyaispat-st.example",
+    "industry": "steel",
+    "keywords": [
+      "integrated steel"
+    ],
+    "estimated_num_employees": 120,
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "country": "India",
+    "raw_address": "Nashik, Maharashtra, India",
+    "short_description": "Fictional steel company."
+  }
+}

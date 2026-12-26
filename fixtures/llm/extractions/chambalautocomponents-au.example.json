@@ -1,0 +1,84 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Chennai, Tamil Nadu",
+      "excerpt": "Chambal Auto Components Pvt Ltd operates a manufacturing plant at Chennai, Tamil Nadu.",
+      "sourceUrl": "https://www.chambalautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "machining and assembly of components",
+      "excerpt": "The plant carries out machining and assembly of components.",
+      "sourceUrl": "https://www.chambalautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "auto_components",
+      "excerpt": "Its production classification is auto components.",
+      "sourceUrl": "https://www.chambalautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "CNC spindles",
+      "excerpt": "Equipment on the shop floor includes CNC spindles.",
+      "sourceUrl": "https://www.chambalautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "hydraulic power units",
+      "excerpt": "Equipment on the shop floor includes hydraulic power units.",
+      "sourceUrl": "https://www.chambalautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://www.chambalautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "conveyors",
+      "excerpt": "Equipment on the shop floor includes conveyors.",
+      "sourceUrl": "https://www.chambalautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 45,
+      "excerpt": "The site employs about 45 people.",
+      "sourceUrl": "https://www.chambalautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "monitoring_system",
+      "value": "PLC/SCADA",
+      "excerpt": "Line status is monitored through a PLC and SCADA system.",
+      "sourceUrl": "https://www.chambalautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "maintenance_signal",
+      "value": "unplanned breakdowns",
+      "excerpt": "The company is hiring engineers to reduce unplanned breakdowns.",
+      "sourceUrl": "https://www.chambalautocomponents-au.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "5f01802fbbf99050fec4f8b4",
+    "first_name": "Arjun",
+    "last_name": "Mockar",
+    "name": "Arjun Mockar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "arjun.mockar3@nilgirinashikforgings-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "7de0df565983588af3ef03b3",
+    "employment_history": [
+      {
+        "organization_id": "7de0df565983588af3ef03b3",
+        "organization_name": "Nilgiri Nashik Forgings Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

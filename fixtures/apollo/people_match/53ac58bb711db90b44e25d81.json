@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "53ac58bb711db90b44e25d81",
+    "first_name": "Ritu",
+    "last_name": "Mockar",
+    "name": "Ritu Mockar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "ritu.mockar0@taptipressings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "c2a4af9ba0261cf22b9faff5",
+    "employment_history": [
+      {
+        "organization_id": "c2a4af9ba0261cf22b9faff5",
+        "organization_name": "Tapti Pressings Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

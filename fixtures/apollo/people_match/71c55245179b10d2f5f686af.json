@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "71c55245179b10d2f5f686af",
+    "first_name": "Neha",
+    "last_name": "Fixturkar",
+    "name": "Neha Fixturkar",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "neha.fixturkar1@satpuracoimbatoreprecisionworks-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "06245e9d8d74f2b7fbed2407",
+    "employment_history": [
+      {
+        "organization_id": "06245e9d8d74f2b7fbed2407",
+        "organization_name": "Satpura Coimbatore Precision Works Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

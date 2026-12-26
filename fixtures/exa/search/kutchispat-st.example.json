@@ -1,0 +1,22 @@
+{
+  "requestId": "54e66836754b35775a4de0ea",
+  "results": [
+    {
+      "id": "https://www.kutchispat-st.example/plant",
+      "title": "Kutch Ispat Pvt Ltd - Plant",
+      "url": "https://www.kutchispat-st.example/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Kutch Ispat Pvt Ltd operates a manufacturing plant at Jamshedpur, Jharkhand. The plant carries out ironmaking, steelmaking and hot rolling. Its production classification is integrated steel. Equipment on the shop floor includes blast furnace blowers. Equipment on the shop floor includes rolling mill drives. Equipment on the shop floor includes cooling water pumps. Equipment on the shop floor includes gearboxes. Production runs continuously in three shifts. The site employs about 480 people. Line status is monitored through a PLC and SCADA system.",
+      "highlights": [
+        "Kutch Ispat Pvt Ltd operates a manufacturing plant at Jamshedpur, Jharkhand."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

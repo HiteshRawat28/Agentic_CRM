@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "9c49ff2c10b092e2ba8789cc",
+    "first_name": "Vikram",
+    "last_name": "Placeholder",
+    "name": "Vikram Placeholder",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "vikram.placeholder0@nilgirijaipurcastings-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "6508af130a2e04583b499a9c",
+    "employment_history": [
+      {
+        "organization_id": "6508af130a2e04583b499a9c",
+        "organization_name": "Nilgiri Jaipur Castings Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

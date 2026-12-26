@@ -1,0 +1,22 @@
+{
+  "requestId": "d8f21a305b4d06e58094d2f1",
+  "results": [
+    {
+      "id": "https://directory.example/46195807dbe1e4340e9a47d1/plant",
+      "title": "Konkan Weaving Mills Pvt Ltd - Plant",
+      "url": "https://directory.example/46195807dbe1e4340e9a47d1/plant",
+      "publishedDate": null,
+      "author": null,
+      "text": "Konkan Weaving Mills Pvt Ltd operates a manufacturing plant at Surat, Gujarat. The plant carries out fabric weaving. Its production classification is weaving. Equipment on the shop floor includes air jet looms. Equipment on the shop floor includes air compressors. Equipment on the shop floor includes warping machines. Production runs continuously in three shifts. The site employs about 120 people.",
+      "highlights": [
+        "Konkan Weaving Mills Pvt Ltd operates a manufacturing plant at Surat, Gujarat."
+      ],
+      "highlightScores": [
+        0.5
+      ]
+    }
+  ],
+  "costDollars": {
+    "total": 0.0
+  }
+}

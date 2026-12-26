@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "5d74a6a438c258bf3b13f355",
+    "first_name": "Kiran",
+    "last_name": "Sampleton",
+    "name": "Kiran Sampleton",
+    "title": "Reliability Engineer Lead",
+    "seniority": "manager",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "kiran.sampleton0@sutlejprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "a45ede12f0e2695680ef59f6",
+    "employment_history": [
+      {
+        "organization_id": "a45ede12f0e2695680ef59f6",
+        "organization_name": "Sutlej Processors Pvt Ltd",
+        "title": "Reliability Engineer Lead",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

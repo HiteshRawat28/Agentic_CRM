@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "3d5c120cce7b58bbeb282745",
+    "first_name": "Sanjay",
+    "last_name": "Sampleton",
+    "name": "Sanjay Sampleton",
+    "title": "Maintenance Head",
+    "seniority": "head",
+    "departments": [
+      "engineering_technical"
+    ],
+    "email": "sanjay.sampleton1@sahyadriautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "5490a99c949676b455be680f",
+    "employment_history": [
+      {
+        "organization_id": "5490a99c949676b455be680f",
+        "organization_name": "Sahyadri Auto Components Pvt Ltd",
+        "title": "Maintenance Head",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "8b984c930d5de249baa2a027",
+    "first_name": "Rohan",
+    "last_name": "Placeholder",
+    "name": "Rohan Placeholder",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "rohan.placeholder0@malwaspinners-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "2b618f91d0e385fc0bc3d4e0",
+    "employment_history": [
+      {
+        "organization_id": "2b618f91d0e385fc0bc3d4e0",
+        "organization_name": "Malwa Spinners Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

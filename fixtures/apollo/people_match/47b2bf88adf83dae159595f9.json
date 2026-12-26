@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "47b2bf88adf83dae159595f9",
+    "first_name": "Sanjay",
+    "last_name": "Sampleton",
+    "name": "Sanjay Sampleton",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "sanjay.sampleton2@satpurajamshedpurprocessors-te.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "4de6db178924cd4b92d5dfda",
+    "employment_history": [
+      {
+        "organization_id": "4de6db178924cd4b92d5dfda",
+        "organization_name": "Satpura Jamshedpur Processors Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "35d310c728cde4e56d8ac2de",
+    "first_name": "Farah",
+    "last_name": "Sampleton",
+    "name": "Farah Sampleton",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "farah.sampleton2@malwaautocomponents-au.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "d1285048db7b052fa4b2ee53",
+    "employment_history": [
+      {
+        "organization_id": "d1285048db7b052fa4b2ee53",
+        "organization_name": "Malwa Auto Components Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

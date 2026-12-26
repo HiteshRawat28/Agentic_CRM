@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "ac893c092cc1d082162d4fd3",
+    "name": "Narmada Surat Weaving Mills Pvt Ltd",
+    "primary_domain": "narmadasuratweavingmills-te.example",
+    "website_url": "http://www.narmadasuratweavingmills-te.example",
+    "industry": "textile",
+    "keywords": [
+      "weaving"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Surat",
+    "state": "Gujarat",
+    "country": "India",
+    "raw_address": "Surat, Gujarat, India",
+    "short_description": "Fictional textile company."
+  }
+}

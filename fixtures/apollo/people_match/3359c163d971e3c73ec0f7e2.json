@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "3359c163d971e3c73ec0f7e2",
+    "first_name": "Meera",
+    "last_name": "Testwala",
+    "name": "Meera Testwala",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "meera.testwala0@narmadaforgings-au.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "45aad0da5e3721b02076ec8a",
+    "employment_history": [
+      {
+        "organization_id": "45aad0da5e3721b02076ec8a",
+        "organization_name": "Narmada Forgings Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

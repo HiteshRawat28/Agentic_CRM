@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "7614d70fa8131cf192693878",
+    "first_name": "Divya",
+    "last_name": "Sampleton",
+    "name": "Divya Sampleton",
+    "title": "Operations Director",
+    "seniority": "director",
+    "departments": [
+      "operations"
+    ],
+    "email": "divya.sampleton0@doabrollingmills-st.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "e8d4993a9a5b8ecb428c7bf0",
+    "employment_history": [
+      {
+        "organization_id": "e8d4993a9a5b8ecb428c7bf0",
+        "organization_name": "Doab Rolling Mills Pvt Ltd",
+        "title": "Operations Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

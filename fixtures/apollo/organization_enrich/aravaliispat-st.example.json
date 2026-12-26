@@ -1,0 +1,18 @@
+{
+  "organization": {
+    "id": "36ff9566ed19c3ecaf61e78b",
+    "name": "Aravali Ispat Pvt Ltd",
+    "primary_domain": "aravaliispat-st.example",
+    "website_url": "http://www.aravaliispat-st.example",
+    "industry": "steel",
+    "keywords": [
+      "integrated steel"
+    ],
+    "estimated_num_employees": 45,
+    "city": "Bhilwara",
+    "state": "Rajasthan",
+    "country": "India",
+    "raw_address": "Bhilwara, Rajasthan, India",
+    "short_description": "Fictional steel company."
+  }
+}

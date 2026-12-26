@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "e04db308c17fe0c1fb2c63fb",
+    "first_name": "Farah",
+    "last_name": "Sampleton",
+    "name": "Farah Sampleton",
+    "title": "Procurement Manager",
+    "seniority": "manager",
+    "departments": [
+      "operations"
+    ],
+    "email": "farah.sampleton1@mewarweavingmills-te.example",
+    "email_status": "unverified",
+    "linkedin_url": null,
+    "organization_id": "820a2e7fbdbce25303c811e2",
+    "employment_history": [
+      {
+        "organization_id": "820a2e7fbdbce25303c811e2",
+        "organization_name": "Mewar Weaving Mills Pvt Ltd",
+        "title": "Procurement Manager",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

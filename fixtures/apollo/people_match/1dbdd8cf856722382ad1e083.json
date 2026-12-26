@@ -1,0 +1,27 @@
+{
+  "person": {
+    "id": "1dbdd8cf856722382ad1e083",
+    "first_name": "Vikram",
+    "last_name": "Placeholder",
+    "name": "Vikram Placeholder",
+    "title": "Managing Director",
+    "seniority": "c_suite",
+    "departments": [
+      "c_suite"
+    ],
+    "email": "vikram.placeholder0@vindhyaispat-st.example",
+    "email_status": "verified",
+    "linkedin_url": null,
+    "organization_id": "b433b2a8c7a97fa3f552b481",
+    "employment_history": [
+      {
+        "organization_id": "b433b2a8c7a97fa3f552b481",
+        "organization_name": "Vindhya Ispat Pvt Ltd",
+        "title": "Managing Director",
+        "current": true,
+        "start_date": "2022-01-01",
+        "end_date": null
+      }
+    ]
+  }
+}

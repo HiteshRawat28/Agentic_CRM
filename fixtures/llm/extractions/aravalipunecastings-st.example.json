@@ -1,0 +1,60 @@
+{
+  "claims": [
+    {
+      "field": "facility_location",
+      "value": "Pune, Maharashtra",
+      "excerpt": "Aravali Pune Castings Pvt Ltd operates a manufacturing plant at Pune, Maharashtra.",
+      "sourceUrl": "https://www.aravalipunecastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "manufacturing_activity",
+      "value": "melting, moulding and casting",
+      "excerpt": "The plant carries out melting, moulding and casting.",
+      "sourceUrl": "https://www.aravalipunecastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "sub_industry",
+      "value": "foundry_casting",
+      "excerpt": "Its production classification is foundry casting.",
+      "sourceUrl": "https://www.aravalipunecastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "induction furnaces",
+      "excerpt": "Equipment on the shop floor includes induction furnaces.",
+      "sourceUrl": "https://www.aravalipunecastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "air compressors",
+      "excerpt": "Equipment on the shop floor includes air compressors.",
+      "sourceUrl": "https://www.aravalipunecastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "asset_class",
+      "value": "dust extraction fans",
+      "excerpt": "Equipment on the shop floor includes dust extraction fans.",
+      "sourceUrl": "https://www.aravalipunecastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    },
+    {
+      "field": "scale_employees",
+      "value": 120,
+      "excerpt": "The site employs about 120 people.",
+      "sourceUrl": "https://www.aravalipunecastings-st.example/plant",
+      "directness": "direct",
+      "sourceType": "official_website"
+    }
+  ]
+}
