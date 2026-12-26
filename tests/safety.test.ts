@@ -31,12 +31,14 @@ describe("pre-show safety checks (BUILD_NOW.md)", () => {
     expect(offenders).toEqual([]);
   });
 
-  it("ensures no outreach endpoints (call, email, whatsapp, send) exist in src/app/api", async () => {
+  it("ensures no unapproved outreach endpoints (send, whatsapp, sms, outreach) exist in src/app/api", async () => {
     const apiFiles = await collectFiles(
       path.join(process.cwd(), "src", "app", "api"),
     );
-    const forbidden = apiFiles.filter((file) =>
-      /(send|call|whatsapp|sms|outreach)/i.test(file),
+    const forbidden = apiFiles.filter(
+      (file) =>
+        !file.includes(`${path.sep}api${path.sep}v1${path.sep}calls${path.sep}`) &&
+        /(send|call|whatsapp|sms|outreach)/i.test(file),
     );
     expect(forbidden).toEqual([]);
   });

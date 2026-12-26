@@ -10,6 +10,7 @@ import {
   FileSpreadsheet,
   LayoutDashboard,
   LogOut,
+  PhoneCall,
   Search,
 } from "lucide-react";
 
@@ -20,6 +21,7 @@ const NAV_ITEMS = [
   { href: "/leads", label: "Leads", icon: Building2 },
   { href: "/review", label: "Review Queue", icon: ClipboardCheck },
   { href: "/imports", label: "CSV Import", icon: FileSpreadsheet },
+  { href: "/calls", label: "Calls (Demo)", icon: PhoneCall },
 ] as const;
 
 export function PortalNav({
