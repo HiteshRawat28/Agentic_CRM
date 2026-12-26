@@ -32,7 +32,7 @@ This is the logical schema. Implement it in Drizzle with versioned migrations.
 
 **campaign_accounts:** campaign_id FK, account_id FK, source_record_id?, match_state (`new|linked|possible_duplicate`), outcome?
 
-**discovery_jobs:** campaign_id FK, account_id? FK, job_type, provider?, idempotency_key, status (`pending|queued|running|retrying|succeeded|failed|cancelled`), attempts default 0, error_kind?, error_message?, started_at?, finished_at?
+**discovery_jobs:** campaign_id FK, account_id? FK, job_type, provider?, idempotency_key, payload jsonb?, status (`pending|queued|running|retrying|succeeded|failed|cancelled`), attempts default 0, max_attempts default 5, next_run_at?, locked_at?, locked_by?, error_kind?, error_message?, started_at?, finished_at?
 
 **imports:** campaign_id FK, filename, column_mapping jsonb, status, total_rows, accepted_rows, rejected_rows, error_report jsonb?
 
@@ -42,7 +42,7 @@ For CSV and manual rows, external_id is a hash of the normalized row.
 **provider_usage:** provider, operation, campaign_id?, job_id?, units?, request_id?, outcome, duration_ms
 
 ## Evidence and qualification
-**evidence:** account_id?, facility_id?, contact_id?, field, value jsonb, source_type (`official_website|government|association|b2b_provider|news|first_party|manual|other`), source_url?, page_title?, excerpt?, directness (`direct|inferred`), confidence (`high|medium|low`), review_status (`unreviewed|accepted|rejected|conflicting|stale`), observed_at?, retrieved_at, source_record_id?, extraction_meta jsonb?, reviewed_by?, reviewed_at?
+**evidence:** account_id?, facility_id?, contact_id?, field, value jsonb, source_type (`official_website|government|association|b2b_provider|news|first_party|manual|other`), source_url?, page_title?, excerpt?, directness (`direct|inferred`), confidence (`high|medium|low`), review_status (`unreviewed|accepted|rejected|conflicting|stale`), review_reason?, observed_at?, retrieved_at, source_record_id?, extraction_meta jsonb?, reviewed_by?, reviewed_at?
 
 **rule_sets:** version (unique), config jsonb, is_active
 
@@ -51,7 +51,7 @@ For CSV and manual rows, external_id is a hash of the normalized row.
 **lead_assessments:** lead_id FK, contact_id?, facility_id?, dimension (`company_fit|buying_intent|contact_relevance|data_confidence|pdm_suitability`), status, score? numeric, coverage? numeric, factor_breakdown jsonb?, reason_codes text[], evidence_ids uuid[], missing text[], rule_set_version, assessed_at (append only)
 
 ## Review and safety
-**possible_duplicates:** entity_type (`account|contact`), record_a_id, record_b_id, signals jsonb, similarity?, status (`open|merged|rejected`), reviewed_by?, reviewed_at?
+**possible_duplicates:** entity_type (`account|contact`), record_a_id, record_b_id, signals jsonb, similarity?, status (`open|merged|rejected`), review_reason?, reviewed_by?, reviewed_at?
 
 **merge_events:** entity_type, survivor_id, merged_id, moved jsonb (every changed row and its old value), performed_by?, reverted_at?
 

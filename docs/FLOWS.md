@@ -106,15 +106,15 @@ Weights are a [PROPOSED] starting point, stored in `rule_sets.config`, not valid
 ```mermaid
 flowchart LR
   I[Item in queue] --> T{Type}
-  T -->|duplicate| M[Merge or keep separate]
-  T -->|evidence| E[Accept or reject]
+  T -->|duplicate| M[Merge or keep separate with reason]
+  T -->|evidence| E[Accept or reject with reason]
   T -->|qualification| O[Override with a required reason]
   M --> R[Reassess]
   E --> R
   O --> A[Audit]
   R --> A
 ```
-An override is kept across automatic reassessment until removed. New conflicting evidence reopens the item.
+Every review decision (duplicate resolution, evidence accept/reject, qualification override) requires a reason and is written to `audit_events`. An override is kept across automatic reassessment until removed. New conflicting evidence reopens the item.
 
 ## 8. CSV import
 Upload, map columns, preview with row errors, confirm, process in the background, download the error report. Valid rows continue when others fail. Re-uploading the same rows creates nothing new.

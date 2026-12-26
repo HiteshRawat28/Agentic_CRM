@@ -1,6 +1,6 @@
 # API Specification (Problem 1)
 
-Base path `/api/v1`. JSON with camelCase fields. Timestamps are ISO 8601 UTC. Request and response schemas live in `packages/shared` (Zod), and OpenAPI is generated from the API.
+Base path `/api/v1`. JSON with camelCase fields. Timestamps are ISO 8601 UTC. Request and response schemas use Zod (`src/lib/schemas` in the Fast Build single Next.js app; `packages/shared` and generated OpenAPI are deferred — see `docs/decisions/0001-fast-build-baseline.md`).
 
 ## Conventions
 - Auth: session cookie. State-changing requests send `X-CSRF-Token`.
@@ -26,6 +26,7 @@ Roles: A admin, M manager, S sales rep.
 | GET, POST /campaigns | List, create | read all; write A M |
 | GET, PATCH /campaigns/:id | Detail and progress; edit draft | read all; write A M |
 | POST /campaigns/:id/start, /cancel | Run control | A M |
+| POST /campaigns/:id/process | Process a small batch of pending jobs (`FOR UPDATE SKIP LOCKED`, Fast Build) | A M |
 | GET /campaigns/:id/jobs, /accounts | Jobs, results | all |
 | POST /jobs/:id/retry | Retry a failed job | A M |
 | POST /campaigns/:id/imports | Upload CSV, get preview | A M |
@@ -78,7 +79,7 @@ There are no send, call or message endpoints.
   "qualificationStatus": "qualified", "priority": "B", "provisional": true,
   "assessments": {
     "companyFit": { "status": "qualified", "reasonCodes": ["ICP_MATCH"],
-      "evidenceIds": ["uuid"], "missing": ["product_compatibility"], "ruleSetVersion": "v0" },
+      "evidenceIds": ["uuid"], "missing": [], "ruleSetVersion": "v0" },
     "buyingIntent": { "status": "not_observed", "reasonCodes": [] },
     "dataConfidence": { "status": "high", "reasonCodes": ["OFFICIAL_SOURCE"] } },
   "contacts": [{ "id": "uuid", "jobTitle": "Maintenance Head", "relevance": "high",
