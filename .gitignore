@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Env files (keep example committed)
+.env
+.env.*
+!.env.example
+
+# Testing & coverage
+coverage/
+playwright-report/
+test-results/
+
+# Misc
+*.tsbuildinfo
+*.log
+.DS_Store
+.vercel/
+
+# Python cache
+__pycache__/
+*.pyc

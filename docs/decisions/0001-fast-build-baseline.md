@@ -30,6 +30,10 @@
 4. **Every review decision requires a reason:** Duplicate merge/reject, evidence accept/reject, and qualification overrides all require a non-empty reason stored on the record and written to `audit_events`.
 5. **Job leasing fields:** `discovery_jobs` adds `payload`, `max_attempts`, `next_run_at`, `locked_at`, and `locked_by` to support `FOR UPDATE SKIP LOCKED` batch processing and retry backoff without Redis.
 
-## Major Library Versions (updated as packages are installed)
-- Runtime: Node 24 (`pnpm`)
-- Framework/DB/Validation: recorded after Milestone 1 scaffold (`package.json` + `pnpm-lock.yaml`).
+## Major Library Versions
+- Runtime / Package manager: Node `24.22.1`, `pnpm@12.31.0`
+- Framework: `next@16.5.3`, `react@19.3.1`, `react-dom@19.3.1`
+- Database: `drizzle-orm@0.45.4`, `drizzle-kit@0.31.11`, `pg@8.23.1`
+- Validation: `zod@4.6.7`
+- Styling & icons: `tailwindcss@4.3.5`, `lucide-react@1.96.0`
+- Tooling & tests: `typescript@5.9.3` (pinned below 6.1 for `eslint-config-next@16.5.3`), `eslint@9.39.5`, `vitest@5.1.2`, `tsx@4.23.16`
