@@ -72,6 +72,22 @@ export interface LeadDetailData {
     reviewReason: string | null;
     retrievedAt: string;
   }>;
+  contacts: Array<{
+    id: string;
+    fullName: string;
+    jobTitle: string | null;
+    department: string | null;
+    seniority: string | null;
+    employmentStatus: string;
+    email: string | null;
+    emailStatus: string;
+    relevance: string;
+    facilityId: string | null;
+    facilityName: string | null;
+    verificationProvider: string | null;
+    verifiedAt: string | null;
+    linkedinUrl: string | null;
+  }>;
 }
 
 const FIT_BADGE: Record<string, string> = {
@@ -79,6 +95,45 @@ const FIT_BADGE: Record<string, string> = {
   needs_review: "bg-amber-50 text-amber-800 border-amber-200",
   not_fit: "bg-rose-50 text-rose-700 border-rose-200",
   incomplete: "bg-slate-100 text-slate-600 border-slate-200",
+};
+
+const RELEVANCE_BADGE: Record<string, string> = {
+  high: "bg-emerald-50 text-emerald-700 border-emerald-200",
+  medium: "bg-blue-50 text-blue-700 border-blue-200",
+  contextual: "bg-slate-100 text-slate-700 border-slate-200",
+  unknown: "bg-slate-50 text-slate-600 border-slate-200",
+};
+
+// Honest email status badges: accept_all and unknown never show as verified.
+const EMAIL_STATUS_DISPLAY: Record<string, { label: string; cls: string }> = {
+  valid: {
+    label: "Valid",
+    cls: "bg-emerald-50 text-emerald-700 border-emerald-200",
+  },
+  accept_all: {
+    label: "Accept-all (unconfirmed)",
+    cls: "bg-amber-50 text-amber-800 border-amber-200",
+  },
+  unknown: {
+    label: "Unknown (unverified)",
+    cls: "bg-slate-100 text-slate-600 border-slate-200",
+  },
+  invalid: {
+    label: "Invalid",
+    cls: "bg-rose-50 text-rose-700 border-rose-200",
+  },
+  webmail: {
+    label: "Webmail",
+    cls: "bg-amber-50 text-amber-800 border-amber-200",
+  },
+  disposable: {
+    label: "Disposable",
+    cls: "bg-rose-50 text-rose-700 border-rose-200",
+  },
+  unverified: {
+    label: "Unverified",
+    cls: "bg-slate-50 text-slate-600 border-slate-200",
+  },
 };
 
 export function LeadDetailClient({
@@ -90,6 +145,7 @@ export function LeadDetailClient({
 }) {
   const [detail, setDetail] = useState<LeadDetailData>(initialDetail);
   const [reassessing, setReassessing] = useState(false);
+  const [verifyingId, setVerifyingId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   async function handleReassess() {
@@ -107,12 +163,51 @@ export function LeadDetailClient({
       if (!res.ok || !body?.data) {
         setError(body?.error?.message ?? "Could not reassess lead.");
       } else {
-        setDetail(body.data);
+        setDetail((prev) => ({
+          ...body.data!,
+          contacts: body.data!.contacts ?? prev.contacts,
+        }));
       }
     } catch {
       setError("Network error while reassessing.");
     } finally {
       setReassessing(false);
+    }
+  }
+
+  async function handleVerifyContact(contactId: string) {
+    setVerifyingId(contactId);
+    setError(null);
+    try {
+      const res = await fetch(`/api/v1/contacts/${contactId}/verify`, {
+        method: "POST",
+        headers: { "X-CSRF-Token": csrfToken },
+      });
+      const body = (await res.json().catch(() => null)) as {
+        data?: { emailStatus: string; provider: string; checkedAt: string };
+        error?: { message?: string };
+      } | null;
+      if (!res.ok || !body?.data) {
+        setError(body?.error?.message ?? "Could not verify email.");
+      } else {
+        setDetail((prev) => ({
+          ...prev,
+          contacts: prev.contacts.map((c) =>
+            c.id === contactId
+              ? {
+                  ...c,
+                  emailStatus: body.data!.emailStatus,
+                  verificationProvider: body.data!.provider,
+                  verifiedAt: body.data!.checkedAt,
+                }
+              : c,
+          ),
+        }));
+      }
+    } catch {
+      setError("Network error while verifying email.");
+    } finally {
+      setVerifyingId(null);
     }
   }
 
@@ -187,8 +282,9 @@ export function LeadDetailClient({
 
       <div className="rounded-lg border border-blue-200 bg-blue-50 px-4 py-2.5 text-xs text-blue-900">
         Assessment is provisional (rule set {fit?.ruleSetVersion ?? "v0"}).
-        Real predictive-maintenance compatibility needs a site survey. Decision-maker
-        contacts and email verification arrive in Milestone 4.
+        Real predictive-maintenance compatibility needs a site survey. Contact
+        email statuses come from verification (<code>mock_hunter</code>), not
+        Apollo. No outreach is performed.
       </div>
 
       <div className="grid gap-4 md:grid-cols-3">
@@ -301,6 +397,102 @@ export function LeadDetailClient({
             </table>
           </div>
         ) : null}
+      </section>
+
+      <section className="space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-base font-semibold text-slate-900">
+            Decision-Makers &amp; Email Status ({detail.contacts.length})
+          </h2>
+          <span className="text-xs text-slate-500">
+            Verified via mock_hunter (Apollo email_status ignored)
+          </span>
+        </div>
+        {effectiveStatus === "not_fit" || effectiveStatus === "incomplete" ? (
+          <div className="rounded-xl border border-dashed border-slate-300 bg-white px-6 py-6 text-center text-sm text-slate-600">
+            Contact discovery is skipped for{" "}
+            <strong className="font-medium text-slate-800">
+              {effectiveStatus.replaceAll("_", " ")}
+            </strong>{" "}
+            companies.
+          </div>
+        ) : detail.contacts.length === 0 ? (
+          <div className="rounded-xl border border-dashed border-slate-300 bg-white px-6 py-6 text-center text-sm text-slate-600">
+            No contacts found yet. Click <strong>Find Contacts</strong> on the
+            campaign page to search decision-makers and verify emails.
+          </div>
+        ) : (
+          <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-xs">
+            <table className="min-w-full divide-y divide-slate-200 text-left text-xs">
+              <thead className="bg-slate-50 font-medium uppercase text-slate-500">
+                <tr>
+                  <th className="px-3 py-2">Person / Role</th>
+                  <th className="px-3 py-2">Relevance</th>
+                  <th className="px-3 py-2">Email</th>
+                  <th className="px-3 py-2">Verification Status</th>
+                  <th className="px-3 py-2" />
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {detail.contacts.map((c) => {
+                  const statusInfo =
+                    EMAIL_STATUS_DISPLAY[c.emailStatus] ??
+                    EMAIL_STATUS_DISPLAY.unknown!;
+                  return (
+                    <tr key={c.id}>
+                      <td className="px-3 py-2.5">
+                        <div className="font-medium text-slate-900">
+                          {c.fullName}
+                        </div>
+                        <div className="text-slate-600">
+                          {c.jobTitle ?? "Unknown role"}
+                          {c.facilityName ? ` · ${c.facilityName}` : ""}
+                        </div>
+                      </td>
+                      <td className="px-3 py-2.5">
+                        <span
+                          className={`inline-flex rounded-full border px-2 py-0.5 font-medium ${
+                            RELEVANCE_BADGE[c.relevance] ??
+                            RELEVANCE_BADGE.unknown
+                          }`}
+                        >
+                          {c.relevance}
+                        </span>
+                      </td>
+                      <td className="px-3 py-2.5 font-mono text-slate-700">
+                        {c.email ?? "—"}
+                      </td>
+                      <td className="px-3 py-2.5">
+                        <span
+                          className={`inline-flex rounded-full border px-2 py-0.5 font-medium ${statusInfo.cls}`}
+                        >
+                          {statusInfo.label}
+                        </span>
+                        {c.verificationProvider ? (
+                          <div className="mt-0.5 text-[11px] text-slate-500">
+                            {c.verificationProvider}
+                          </div>
+                        ) : null}
+                      </td>
+                      <td className="px-3 py-2.5 text-right">
+                        {c.email ? (
+                          <button
+                            type="button"
+                            disabled={verifyingId === c.id}
+                            onClick={() => handleVerifyContact(c.id)}
+                            className="rounded border border-slate-300 bg-white px-2 py-1 text-[11px] font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-60"
+                          >
+                            {verifyingId === c.id ? "Checking..." : "Re-verify"}
+                          </button>
+                        ) : null}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        )}
       </section>
 
       <section className="space-y-3">

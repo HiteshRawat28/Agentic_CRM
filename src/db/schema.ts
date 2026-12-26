@@ -650,3 +650,114 @@ export const leadAssessments = pgTable(
     ),
   ],
 );
+
+export const contacts = pgTable(
+  "contacts",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    fullName: text("full_name").notNull(),
+    normalizedName: text("normalized_name").notNull(),
+    email: text("email"),
+    phoneE164: text("phone_e164"),
+    phoneRaw: text("phone_raw"),
+    linkedinUrl: text("linkedin_url"),
+    emailStatus: text("email_status").notNull().default("unverified"),
+    phoneStatus: text("phone_status").notNull().default("unverified"),
+    mergedIntoId: uuid("merged_into_id"),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("contacts_email_idx").on(table.email),
+    index("contacts_phone_e164_idx").on(table.phoneE164),
+    check(
+      "contacts_email_status_check",
+      sql`${table.emailStatus} IN ('unverified', 'valid', 'invalid', 'accept_all', 'webmail', 'disposable', 'unknown')`,
+    ),
+    check(
+      "contacts_phone_status_check",
+      sql`${table.phoneStatus} IN ('unverified', 'valid', 'invalid', 'unknown')`,
+    ),
+  ],
+);
+
+export const accountContacts = pgTable(
+  "account_contacts",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    contactId: uuid("contact_id")
+      .notNull()
+      .references(() => contacts.id, { onDelete: "cascade" }),
+    facilityId: uuid("facility_id").references(() => facilities.id, {
+      onDelete: "set null",
+    }),
+    jobTitle: text("job_title"),
+    department: text("department"),
+    seniority: text("seniority"),
+    employmentStatus: text("employment_status").notNull().default("unknown"),
+    observedAt: timestamp("observed_at", { withTimezone: true }).notNull(),
+    startDate: text("start_date"),
+    endDate: text("end_date"),
+    sourceRecordId: uuid("source_record_id").references(() => sourceRecords.id, {
+      onDelete: "set null",
+    }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("account_contacts_unique_idx").on(
+      table.accountId,
+      table.contactId,
+      table.facilityId,
+      table.jobTitle,
+    ),
+    index("account_contacts_account_idx").on(table.accountId),
+    check(
+      "account_contacts_employment_status_check",
+      sql`${table.employmentStatus} IN ('current', 'former', 'unknown')`,
+    ),
+  ],
+);
+
+export const contactVerifications = pgTable(
+  "contact_verifications",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    contactId: uuid("contact_id")
+      .notNull()
+      .references(() => contacts.id, { onDelete: "cascade" }),
+    channel: text("channel").notNull(),
+    valueChecked: text("value_checked").notNull(),
+    provider: text("provider").notNull(),
+    result: text("result").notNull(),
+    rawStatus: text("raw_status"),
+    checkedAt: timestamp("checked_at", { withTimezone: true }).notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("contact_verifications_contact_idx").on(
+      table.contactId,
+      table.checkedAt,
+    ),
+    check(
+      "contact_verifications_channel_check",
+      sql`${table.channel} IN ('email', 'phone')`,
+    ),
+  ],
+);

@@ -1,4 +1,5 @@
 import { parseCampaignId, requireSession } from "@/lib/campaigns-api";
+import { getContactsService } from "@/lib/contacts-api";
 import { jsonData, jsonError } from "@/lib/http";
 import { getResearchService, handleLeadRouteError } from "@/lib/research-api";
 
@@ -18,8 +19,11 @@ export async function GET(
   }
 
   try {
-    const detail = await getResearchService().getLeadDetail(leadId);
-    return jsonData(detail);
+    const [detail, contacts] = await Promise.all([
+      getResearchService().getLeadDetail(leadId),
+      getContactsService().listContactsForLead(leadId),
+    ]);
+    return jsonData({ ...detail, contacts });
   } catch (error) {
     return handleLeadRouteError(error);
   }

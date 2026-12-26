@@ -6,12 +6,14 @@ import {
   campaignAccounts,
   discoveryCampaigns,
   discoveryJobs,
+  leads,
   possibleDuplicates,
   providerUsage,
   sourceRecords,
 } from "@/db/schema";
 import type { CreateCampaignInput } from "@/lib/schemas/campaigns";
 import type { AuditService } from "../audit/service";
+import type { ContactsService } from "../contacts/service";
 import {
   buildAdvisoryLockKeys,
   decideAccountMatch,
@@ -132,8 +134,9 @@ export function createCampaignService(deps: {
   audit: AuditService;
   provider: CompanyDiscoveryProvider;
   research?: ResearchService;
+  contacts?: ContactsService;
 }) {
-  const { db, audit, provider, research } = deps;
+  const { db, audit, provider, research, contacts } = deps;
 
   async function getCampaignSummary(campaignId: string): Promise<CampaignSummary> {
     const rows = await db
@@ -840,6 +843,120 @@ export function createCampaignService(deps: {
       return;
     }
 
+    if (
+      contacts &&
+      job.payload?.domain &&
+      (res.status === "qualified" || res.status === "needs_review")
+    ) {
+      await db
+        .insert(discoveryJobs)
+        .values({
+          campaignId: campaign.id,
+          accountId: job.account_id,
+          jobType: "find_contacts",
+          provider: "mock_apollo_contacts",
+          idempotencyKey: `find_contacts:${campaign.id}:${job.account_id}:mock_apollo_contacts:1`,
+          payload: { domain: job.payload.domain },
+          status: "queued",
+        })
+        .onConflictDoNothing();
+    }
+
+    await db
+      .update(discoveryJobs)
+      .set({
+        status: "succeeded",
+        lockedAt: null,
+        lockedBy: null,
+        errorKind: null,
+        errorMessage: null,
+        finishedAt: new Date(),
+        updatedAt: new Date(),
+      })
+      .where(eq(discoveryJobs.id, job.id));
+  }
+
+  async function handleFindContactsJob(
+    job: ClaimedJobRow,
+    campaign: typeof discoveryCampaigns.$inferSelect,
+  ): Promise<void> {
+    if (!contacts || !job.account_id) {
+      await db
+        .update(discoveryJobs)
+        .set({
+          status: contacts ? "succeeded" : "failed",
+          errorKind: contacts ? null : "invalid_state",
+          errorMessage: contacts ? null : "Contacts service is not configured",
+          lockedAt: null,
+          lockedBy: null,
+          finishedAt: new Date(),
+          updatedAt: new Date(),
+        })
+        .where(eq(discoveryJobs.id, job.id));
+      return;
+    }
+
+    const reserved = await reserveProviderCall(campaign.id);
+    if (!reserved) {
+      await db
+        .update(discoveryCampaigns)
+        .set({ stopReason: "budget_exhausted", updatedAt: new Date() })
+        .where(eq(discoveryCampaigns.id, campaign.id));
+      await db
+        .update(discoveryJobs)
+        .set({
+          status: "cancelled",
+          errorKind: "quota",
+          errorMessage: "Campaign provider call budget exhausted",
+          lockedAt: null,
+          lockedBy: null,
+          finishedAt: new Date(),
+          updatedAt: new Date(),
+        })
+        .where(eq(discoveryJobs.id, job.id));
+      return;
+    }
+
+    const startMs = Date.now();
+    const res = await contacts.discoverAndVerifyForAccount({
+      accountId: job.account_id,
+      campaignId: campaign.id,
+      maxContactsPerAccount: campaign.maxContactsPerAccount,
+    });
+    const durationMs = Date.now() - startMs;
+
+    await db.insert(providerUsage).values({
+      provider: "mock_apollo_contacts",
+      operation: "find_and_verify_contacts",
+      campaignId: campaign.id,
+      jobId: job.id,
+      units: res.skipped ? 0 : 1,
+      requestId: null,
+      outcome: res.ok ? (res.skipped ? "skipped" : "ok") : (res.errorKind ?? "upstream"),
+      durationMs,
+    });
+
+    if (!res.ok) {
+      const kind = res.errorKind ?? "upstream";
+      const canRetry = RETRYABLE_ERRORS.has(kind) && job.attempts < job.max_attempts;
+      await db
+        .update(discoveryJobs)
+        .set({
+          status: canRetry ? "retrying" : "failed",
+          nextRunAt: canRetry
+            ? new Date(Date.now() + computeBackoffMs(job.attempts, res.retryAfterMs))
+            : null,
+          errorKind: kind,
+          errorMessage: res.errorMessage ?? kind,
+          lockedAt: null,
+          lockedBy: null,
+          finishedAt: canRetry ? null : new Date(),
+          updatedAt: new Date(),
+        })
+        .where(eq(discoveryJobs.id, job.id));
+      return;
+    }
+
     await db
       .update(discoveryJobs)
       .set({
@@ -1105,6 +1222,8 @@ export function createCampaignService(deps: {
           await handleEnrichJob(job, campaign);
         } else if (job.job_type === "research_company") {
           await handleResearchJob(job, campaign);
+        } else if (job.job_type === "find_contacts") {
+          await handleFindContactsJob(job, campaign);
         } else {
           await db
             .update(discoveryJobs)
@@ -1134,6 +1253,87 @@ export function createCampaignService(deps: {
         processed: claimed.length,
         remaining,
       };
+    },
+
+    async queueContactsForCampaign(
+      campaignId: string,
+      userId: string,
+    ): Promise<CampaignSummary> {
+      if (!contacts) {
+        throw new CampaignError(
+          "INVALID_STATE",
+          "Contacts service is not configured",
+        );
+      }
+
+      const [campaign] = await db
+        .select()
+        .from(discoveryCampaigns)
+        .where(eq(discoveryCampaigns.id, campaignId))
+        .limit(1);
+      if (!campaign) {
+        throw new CampaignError("NOT_FOUND", "Campaign not found");
+      }
+
+      // Only enqueue contact discovery for qualified or needs_review companies with a domain.
+      const eligible = await db
+        .select({
+          accountId: accounts.id,
+          domain: accounts.domain,
+          status: leads.qualificationStatus,
+          overrideStatus: leads.overrideStatus,
+        })
+        .from(campaignAccounts)
+        .innerJoin(accounts, eq(campaignAccounts.accountId, accounts.id))
+        .innerJoin(leads, eq(leads.accountId, accounts.id))
+        .where(eq(campaignAccounts.campaignId, campaignId));
+
+      const filtered = eligible.filter((row) => {
+        const eff = row.overrideStatus ?? row.status;
+        return Boolean(row.domain) && (eff === "qualified" || eff === "needs_review");
+      });
+
+      if (filtered.length > 0) {
+        const jobsToQueue = filtered.map((row) => ({
+          campaignId,
+          accountId: row.accountId,
+          jobType: "find_contacts",
+          provider: "mock_apollo_contacts",
+          idempotencyKey: `find_contacts:${campaignId}:${row.accountId}:mock_apollo_contacts:1`,
+          payload: { domain: row.domain },
+          status: "queued" as const,
+        }));
+
+        await db.transaction(async (tx) => {
+          const inserted = await tx
+            .insert(discoveryJobs)
+            .values(jobsToQueue)
+            .onConflictDoNothing()
+            .returning({ id: discoveryJobs.id });
+
+          if (inserted.length > 0) {
+            await tx
+              .update(discoveryCampaigns)
+              .set({
+                status: "queued",
+                finishedAt: null,
+                updatedAt: new Date(),
+              })
+              .where(eq(discoveryCampaigns.id, campaignId));
+          }
+        });
+
+        await audit.record({
+          actorType: "user",
+          actorId: userId,
+          action: "campaign.contacts_queued",
+          entityType: "discovery_campaign",
+          entityId: campaignId,
+          changes: { eligibleAccounts: filtered.length },
+        });
+      }
+
+      return getCampaignSummary(campaignId);
     },
 
     async queueResearchForCampaign(

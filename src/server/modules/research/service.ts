@@ -349,6 +349,7 @@ export function createResearchService(deps: {
       errorMessage?: string;
       retryAfterMs?: number;
       leadId?: string;
+      status?: string;
     }> {
       const [account] = await db
         .select()
@@ -626,7 +627,7 @@ export function createResearchService(deps: {
         true,
       );
 
-      return { ok: true, leadId: assessed.leadId };
+      return { ok: true, leadId: assessed.leadId, status: assessed.status };
     },
 
     async reassessLead(leadId: string, userId: string) {

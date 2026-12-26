@@ -207,6 +207,26 @@ export function CampaignDetailClient({
     void runProcessingLoop();
   }
 
+  async function handleQueueContacts() {
+    setError(null);
+    const res = await fetch(`/api/v1/campaigns/${campaign.id}/contacts`, {
+      method: "POST",
+      headers: { "X-CSRF-Token": csrfToken },
+    });
+    const body = (await res.json().catch(() => null)) as {
+      data?: CampaignSummary;
+      error?: { message?: string };
+    } | null;
+
+    if (!res.ok || !body?.data) {
+      setError(body?.error?.message ?? "Failed to queue contact jobs.");
+      return;
+    }
+
+    setCampaign(body.data);
+    void runProcessingLoop();
+  }
+
   const remaining = openJobCount(campaign);
   const canStart = campaign.status === "draft";
   const canResume =
@@ -265,6 +285,10 @@ export function CampaignDetailClient({
             +{" "}
             <code className="rounded bg-slate-100 px-1 py-0.5 text-xs">
               mock_llm
+            </code>{" "}
+            +{" "}
+            <code className="rounded bg-slate-100 px-1 py-0.5 text-xs">
+              mock_hunter
             </code>
             {campaign.stopReason ? ` · Stop reason: ${campaign.stopReason}` : ""}
           </p>
@@ -292,14 +316,24 @@ export function CampaignDetailClient({
             </button>
           ) : null}
           {canQueueResearch ? (
-            <button
-              type="button"
-              onClick={handleQueueResearch}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-blue-200 bg-blue-50 px-3.5 py-2 text-sm font-medium text-blue-800 hover:bg-blue-100"
-            >
-              <Play className="h-4 w-4" aria-hidden="true" />
-              <span>Run Research &amp; Qualify</span>
-            </button>
+            <>
+              <button
+                type="button"
+                onClick={handleQueueResearch}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-blue-200 bg-blue-50 px-3.5 py-2 text-sm font-medium text-blue-800 hover:bg-blue-100"
+              >
+                <Play className="h-4 w-4" aria-hidden="true" />
+                <span>Run Research &amp; Qualify</span>
+              </button>
+              <button
+                type="button"
+                onClick={handleQueueContacts}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+              >
+                <Play className="h-4 w-4" aria-hidden="true" />
+                <span>Find Contacts</span>
+              </button>
+            </>
           ) : null}
           {canCancel ? (
             <button

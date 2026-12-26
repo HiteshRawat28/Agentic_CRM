@@ -5,6 +5,7 @@ import {
 } from "@/components/lead-detail-client";
 import { getCurrentSession } from "@/lib/auth-session";
 import { parseCampaignId } from "@/lib/campaigns-api";
+import { getContactsService } from "@/lib/contacts-api";
 import { getResearchService } from "@/lib/research-api";
 import { LeadError } from "@/server/modules/research/service";
 
@@ -23,8 +24,12 @@ export default async function LeadDetailPage({
   if (!leadId) notFound();
 
   let detail;
+  let contacts;
   try {
-    detail = await getResearchService().getLeadDetail(leadId);
+    [detail, contacts] = await Promise.all([
+      getResearchService().getLeadDetail(leadId),
+      getContactsService().listContactsForLead(leadId),
+    ]);
   } catch (error) {
     if (error instanceof LeadError && error.code === "NOT_FOUND") {
       notFound();
@@ -34,7 +39,7 @@ export default async function LeadDetailPage({
 
   return (
     <LeadDetailClient
-      initialDetail={detail as unknown as LeadDetailData}
+      initialDetail={{ ...detail, contacts } as unknown as LeadDetailData}
       csrfToken={session.csrfToken}
     />
   );

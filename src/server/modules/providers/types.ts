@@ -126,3 +126,55 @@ export interface LlmProvider {
     ctx?: WebResearchContext,
   ): Promise<Outcome<LlmExtractionResult>>;
 }
+
+export interface ContactSearchHit {
+  externalId: string;
+  firstName: string;
+  lastNameObfuscated: string | null;
+  title: string | null;
+}
+
+export interface RawContact {
+  provider: string;
+  externalId: string;
+  fullName: string;
+  title: string | null;
+  department: string | null;
+  seniority: string | null;
+  email: string | null;
+  linkedinUrl: string | null;
+  employmentStatus: "current" | "former" | "unknown";
+  startDate: string | null;
+  endDate: string | null;
+  rawPayload: Record<string, unknown>;
+}
+
+export interface ContactDiscoveryProvider {
+  readonly name: string;
+  searchContacts(
+    domain: string,
+    limit: number,
+  ): Promise<Outcome<ContactSearchHit[]>>;
+  enrichContact(personId: string): Promise<Outcome<RawContact | null>>;
+}
+
+export type EmailVerificationStatus =
+  | "valid"
+  | "invalid"
+  | "accept_all"
+  | "webmail"
+  | "disposable"
+  | "unknown";
+
+export interface EmailVerificationResult {
+  email: string;
+  status: EmailVerificationStatus;
+  rawStatus: string;
+  score: number | null;
+  provider: string;
+}
+
+export interface EmailVerificationProvider {
+  readonly name: string;
+  verifyEmail(email: string): Promise<Outcome<EmailVerificationResult>>;
+}
