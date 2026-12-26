@@ -1,6 +1,6 @@
 # Progress
 
-**Current milestone:** 5 (complete & verified against Neon; ready to push for Vercel deploy)
+**Current milestone:** 6 (complete & verified against Neon; ready to push for Vercel deploy)
 **Live link:** https://agentic-crm-nu.vercel.app/login
 
 ## Done
@@ -11,25 +11,37 @@
 - **Milestone 3** (`bd88798`, `15d2144`):
   - `facilities`, `evidence`, `facility_assets`, `rule_sets` (`v0`), `leads`, `lead_assessments`; Mock Exa + LLM with excerpt check; qualification & suitability engine; **90/90 `ground_truth.json` match**; `/plants`, `/leads`, `/leads/[id]`, **Run Research & Qualify**; `files.zip` in `.gitignore`.
 - **Milestone 4** (`55ed209`):
-  - `contacts`, `account_contacts`, `contact_verifications`; Mock Apollo contacts (ignoring Apollo `email_status`) + Mock Hunter verifier (`_at_` keys); fit-status gating (`not_fit`/`incomplete` skipped); honest email status badges + **Re-verify** button on `/leads/[id]` + **Find Contacts** on `/campaigns/[id]`.
-- **Milestone 5** (local commit below; no DB migration needed):
-  - Added Zod schemas (`src/lib/schemas/review.ts`) enforcing a required trimmed reason (≥ 3 chars) on every review decision.
-  - Added pure `src/server/modules/review/service.ts` (no Next.js imports) + `src/lib/review-api.ts`:
-    - Lists conflicting `evidence`, `needs_review` `leads`, and open `possible_duplicates`.
-    - `PATCH /api/v1/evidence/:id` (accept/reject with required reason → audit + automatic lead reassessment).
-    - `POST /api/v1/duplicates/:id/reject` (keep separate with required reason → audit; merge/unmerge intentionally skipped per `BUILD_NOW.md`).
-    - `PUT, DELETE /api/v1/leads/:id/override` (set/remove qualification override with required reason → audit; override persists across reassessment).
-    - `GET /api/v1/review-items`.
-  - Built `/review` UI (`src/components/review-client.tsx`) with 3 sections (Conflicting Evidence, Qualification Reviews & Overrides, Possible Duplicates), required reason inputs, live refresh, and links to `/leads/[id]`. No unfinished Merge/Unmerge buttons shown.
+  - `contacts`, `account_contacts`, `contact_verifications`; Mock Apollo contacts (ignoring Apollo `email_status`) + Mock Hunter verifier (`_at_` keys); fit-status gating (`not_fit`/`incomplete` skipped); honest email status badges + **Re-verify** on `/leads/[id]` + **Find Contacts** on `/campaigns/[id]`.
+- **Milestone 5** (`3f1cbad`):
+  - Review queue (`/review`) with required reason on every decision (`PATCH /evidence/:id` → reassess, `POST /duplicates/:id/reject`, `PUT/DELETE /leads/:id/override` persisting across reassessment, all audited).
+- **Milestone 6** (local commit below):
+  - Added Drizzle migration `src/db/migrations/0004_moaning_senator_kelly.sql` (`imports` table with `raw_csv` for stateless serverless preview→confirm, dropped after processing). Applied to Neon.
+  - Added pure CSV modules (no Next.js imports):
+    - `src/server/modules/imports/csv.ts`: RFC-4180 parser, formula prefix escaping (`= + - @ \t \r`), 5 MB / 5,000 row limits, column mapper, row validator.
+    - `src/server/modules/imports/service.ts`: preview, idempotent confirm using `FLOWS.md` §4 dedup + sorted advisory locks + normalized-row-hash `source_records`, formula-escaped CSV report export.
+  - Added API routes (session-protected; state changes require `X-CSRF-Token`):
+    - `POST /api/v1/campaigns/:id/imports` (multipart or JSON upload → preview)
+    - `POST /api/v1/imports/:id/confirm` (requires `Idempotency-Key`)
+    - `GET /api/v1/imports/:id` (JSON report or `?download=errors` formula-escaped CSV)
+  - Built `/imports` UI (`src/components/imports-client.tsx`) with file upload, preview with rejected rows, confirm, row-by-row outcome table, downloadable report CSV, and import history.
   - Verified:
-    - `pnpm typecheck`, `pnpm lint`, `pnpm test` (8 files, 31/31 including 90/90 `ground_truth.json`), `pnpm build` — all green.
-    - Neon integration check: `conflictingEvidenceCount: 2`, `leadsNeedsReviewCount: 1`, `openDuplicatesCount: 2`, short reason rejected, override persisted across `reassessLead()`, override cleared cleanly, and `audit_events` recorded all 3 actions.
+    - `pnpm typecheck`, `pnpm lint`, `pnpm test` (9 files, 33/33 including 90/90 `ground_truth.json`), `pnpm build` — all green.
+    - **Neon integration test on `fixtures/csv/leads_import.csv` (19/19 rows match `DATA_CONTRACT.md`):**
+      - Rows 1–12: `linked`
+      - Row 13: `linked` (`exact_repeat_csv_row`)
+      - Row 14: `linked` (same domain, legal-suffix & case variant)
+      - Row 15: `possible_duplicate` (`similar_name_missing_domain`)
+      - Row 16: `possible_duplicate` (`same_domain_different_name`)
+      - Row 17: `rejected` (`company name missing`)
+      - Row 18: `rejected` (`invalid email`)
+      - Row 19: `linked` (`formulaEscaped: true`)
+      - Re-upload: **`0` new accounts, `0` new possible duplicates**. Cleaned up synthetic test rows (`90` accounts remain intact).
 
 ## In progress
-- Push Milestone 3 + 4 + 5 commits to `origin/main` so Vercel auto-deploys (git push requires user credentials in this environment).
+- Push Milestones 3–6 commits to `origin/main` so Vercel auto-deploys (git push requires user credentials in this environment).
 
 ## Next step
-- Milestone 6: CSV import (`imports` table, `POST /api/v1/campaigns/:id/imports`, `POST /api/v1/imports/:id/confirm`, duplicate handling matching `DATA_CONTRACT.md` rows 1–19, formula escaping on export).
+- Milestone 7: Dashboard counts (`/api/v1/dashboard/lead-intelligence` + `/dashboard`) and clear empty/error states across all views.
 
 ## Known problems
 - GitHub HTTPS push prompts for credentials in this non-interactive shell; user must run `git push`.

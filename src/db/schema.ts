@@ -761,3 +761,34 @@ export const contactVerifications = pgTable(
     ),
   ],
 );
+
+export const imports = pgTable(
+  "imports",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    campaignId: uuid("campaign_id")
+      .notNull()
+      .references(() => discoveryCampaigns.id, { onDelete: "cascade" }),
+    filename: text("filename").notNull(),
+    columnMapping: jsonb("column_mapping").$type<Record<string, string>>().notNull(),
+    status: text("status").notNull().default("preview"),
+    totalRows: integer("total_rows").notNull().default(0),
+    acceptedRows: integer("accepted_rows").notNull().default(0),
+    rejectedRows: integer("rejected_rows").notNull().default(0),
+    errorReport: jsonb("error_report").$type<Record<string, unknown>>(),
+    rawCsv: text("raw_csv"),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("imports_campaign_idx").on(table.campaignId),
+    check(
+      "imports_status_check",
+      sql`${table.status} IN ('preview', 'processing', 'completed', 'failed')`,
+    ),
+  ],
+);
