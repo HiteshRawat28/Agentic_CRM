@@ -13,4 +13,4 @@
 - Do not rewrite working code or change the stack without asking.
 - Never commit secrets. Never edit `fixtures/ground_truth.json` to make a test pass.
 - The app must never read `ground_truth.json`; only tests may.
-- Do not build features from `docs/ROADMAP.md` unless asked.
+- Do not build features from `docs/ROADMAP.md` unless asked. Exception: the browser-only Problem 2 voice-call demo on `/calls` (Gemini Live `gemini-3.8-live` with server-minted ephemeral tokens, no local services, no audio stored, no real phone calls placed) is approved per `docs/decisions/0003-gemini-live-browser-voice-demo.md`.
