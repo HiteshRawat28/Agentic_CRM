@@ -35,7 +35,6 @@
 
 ## Known problems
 - GitHub HTTPS push prompts for credentials in this non-interactive shell; user must run `git push`.
-- Untracked `files.zip` in repo root (left untouched).
 - Vercel (`iad1`) ↔ Neon (`ap-southeast-1`) cross-region latency makes unbatched campaign processing slow (optimization plan documented in chat).
 - `pg` emits a minor SSL mode deprecation warning (`sslmode=verify-full` recommended in Neon URL).
 - `vitest.config.ts` emits a benign Vite ESM config warning.
