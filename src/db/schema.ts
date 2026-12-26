@@ -3,7 +3,9 @@ import {
   boolean,
   check,
   index,
+  integer,
   jsonb,
+  numeric,
   pgTable,
   text,
   timestamp,
@@ -86,6 +88,315 @@ export const auditEvents = pgTable(
     check(
       "audit_events_actor_type_check",
       sql`${table.actorType} IN ('user', 'system', 'agent')`,
+    ),
+  ],
+);
+
+export const accounts = pgTable(
+  "accounts",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    legalName: text("legal_name"),
+    displayName: text("display_name").notNull(),
+    normalizedName: text("normalized_name").notNull(),
+    domain: text("domain"),
+    cin: text("cin"),
+    industry: text("industry").notNull().default("unknown"),
+    subIndustry: text("sub_industry"),
+    sourceIndustryCode: text("source_industry_code"),
+    hqCountry: text("hq_country"),
+    hqState: text("hq_state"),
+    hqCity: text("hq_city"),
+    operatingStatus: text("operating_status").notNull().default("unknown"),
+    ownerId: uuid("owner_id").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    mergedIntoId: uuid("merged_into_id"),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("accounts_cin_unique_idx")
+      .on(table.cin)
+      .where(sql`${table.cin} IS NOT NULL AND ${table.mergedIntoId} IS NULL`),
+    index("accounts_domain_idx").on(table.domain),
+    index("accounts_normalized_name_trgm_idx").using(
+      "gin",
+      table.normalizedName.op("gin_trgm_ops"),
+    ),
+    check(
+      "accounts_industry_check",
+      sql`${table.industry} IN ('steel', 'automobile', 'textile', 'other', 'unknown')`,
+    ),
+    check(
+      "accounts_operating_status_check",
+      sql`${table.operatingStatus} IN ('active', 'inactive', 'unknown')`,
+    ),
+  ],
+);
+
+export const discoveryCampaigns = pgTable(
+  "discovery_campaigns",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    name: text("name").notNull(),
+    country: text("country").notNull().default("IN"),
+    industry: text("industry").notNull(),
+    subIndustries: text("sub_industries")
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
+    states: text("states")
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
+    cities: text("cities")
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
+    keywords: text("keywords")
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
+    employeeMin: integer("employee_min"),
+    employeeMax: integer("employee_max"),
+    contactTitles: text("contact_titles")
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
+    enrichContacts: boolean("enrich_contacts").notNull().default(false),
+    sources: text("sources")
+      .array()
+      .notNull()
+      .default(sql`ARRAY['mock']::text[]`),
+    maxCompanies: integer("max_companies").notNull().default(50),
+    maxContactsPerAccount: integer("max_contacts_per_account")
+      .notNull()
+      .default(5),
+    maxProviderCalls: integer("max_provider_calls").notNull().default(200),
+    providerCallsUsed: integer("provider_calls_used").notNull().default(0),
+    status: text("status").notNull().default("draft"),
+    stopReason: text("stop_reason"),
+    createdBy: uuid("created_by")
+      .notNull()
+      .references(() => users.id),
+    startedAt: timestamp("started_at", { withTimezone: true }),
+    finishedAt: timestamp("finished_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("discovery_campaigns_status_idx").on(table.status),
+    check(
+      "discovery_campaigns_industry_check",
+      sql`${table.industry} IN ('steel', 'automobile', 'textile')`,
+    ),
+    check(
+      "discovery_campaigns_status_check",
+      sql`${table.status} IN ('draft', 'queued', 'running', 'completed', 'completed_with_errors', 'failed', 'cancelled')`,
+    ),
+    check("discovery_campaigns_max_companies_check", sql`${table.maxCompanies} > 0`),
+    check(
+      "discovery_campaigns_max_calls_check",
+      sql`${table.maxProviderCalls} > 0`,
+    ),
+  ],
+);
+
+export const sourceRecords = pgTable(
+  "source_records",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    provider: text("provider").notNull(),
+    recordType: text("record_type").notNull(),
+    externalId: text("external_id").notNull(),
+    payloadHash: text("payload_hash").notNull(),
+    payload: jsonb("payload").$type<Record<string, unknown>>(),
+    normalized: jsonb("normalized").$type<Record<string, unknown>>().notNull(),
+    sourceUrl: text("source_url"),
+    retrievedAt: timestamp("retrieved_at", { withTimezone: true }).notNull(),
+    campaignId: uuid("campaign_id").references(() => discoveryCampaigns.id, {
+      onDelete: "set null",
+    }),
+    accountId: uuid("account_id").references(() => accounts.id, {
+      onDelete: "set null",
+    }),
+    contactId: uuid("contact_id"),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("source_records_dedup_idx").on(
+      table.provider,
+      table.recordType,
+      table.externalId,
+      table.payloadHash,
+    ),
+    index("source_records_provider_ext_idx").on(
+      table.provider,
+      table.recordType,
+      table.externalId,
+    ),
+    index("source_records_account_idx").on(table.accountId),
+    check(
+      "source_records_record_type_check",
+      sql`${table.recordType} IN ('company', 'contact', 'page')`,
+    ),
+  ],
+);
+
+export const campaignAccounts = pgTable(
+  "campaign_accounts",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    campaignId: uuid("campaign_id")
+      .notNull()
+      .references(() => discoveryCampaigns.id, { onDelete: "cascade" }),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    sourceRecordId: uuid("source_record_id").references(() => sourceRecords.id, {
+      onDelete: "set null",
+    }),
+    matchState: text("match_state").notNull(),
+    outcome: text("outcome"),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("campaign_accounts_unique_idx").on(
+      table.campaignId,
+      table.accountId,
+    ),
+    check(
+      "campaign_accounts_match_state_check",
+      sql`${table.matchState} IN ('new', 'linked', 'possible_duplicate')`,
+    ),
+  ],
+);
+
+export const discoveryJobs = pgTable(
+  "discovery_jobs",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    campaignId: uuid("campaign_id")
+      .notNull()
+      .references(() => discoveryCampaigns.id, { onDelete: "cascade" }),
+    accountId: uuid("account_id").references(() => accounts.id, {
+      onDelete: "set null",
+    }),
+    jobType: text("job_type").notNull(),
+    provider: text("provider"),
+    idempotencyKey: text("idempotency_key").notNull(),
+    payload: jsonb("payload").$type<Record<string, unknown>>(),
+    status: text("status").notNull().default("pending"),
+    attempts: integer("attempts").notNull().default(0),
+    maxAttempts: integer("max_attempts").notNull().default(5),
+    nextRunAt: timestamp("next_run_at", { withTimezone: true }),
+    lockedAt: timestamp("locked_at", { withTimezone: true }),
+    lockedBy: text("locked_by"),
+    errorKind: text("error_kind"),
+    errorMessage: text("error_message"),
+    startedAt: timestamp("started_at", { withTimezone: true }),
+    finishedAt: timestamp("finished_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("discovery_jobs_idempotency_idx").on(table.idempotencyKey),
+    index("discovery_jobs_claim_idx").on(
+      table.campaignId,
+      table.status,
+      table.nextRunAt,
+    ),
+    check(
+      "discovery_jobs_status_check",
+      sql`${table.status} IN ('pending', 'queued', 'running', 'retrying', 'succeeded', 'failed', 'cancelled')`,
+    ),
+  ],
+);
+
+export const providerUsage = pgTable(
+  "provider_usage",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    provider: text("provider").notNull(),
+    operation: text("operation").notNull(),
+    campaignId: uuid("campaign_id").references(() => discoveryCampaigns.id, {
+      onDelete: "set null",
+    }),
+    jobId: uuid("job_id").references(() => discoveryJobs.id, {
+      onDelete: "set null",
+    }),
+    units: integer("units"),
+    requestId: text("request_id"),
+    outcome: text("outcome").notNull(),
+    durationMs: integer("duration_ms").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [index("provider_usage_campaign_idx").on(table.campaignId)],
+);
+
+export const possibleDuplicates = pgTable(
+  "possible_duplicates",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    entityType: text("entity_type").notNull(),
+    recordAId: uuid("record_a_id").notNull(),
+    recordBId: uuid("record_b_id").notNull(),
+    signals: jsonb("signals").$type<Record<string, unknown>>().notNull(),
+    similarity: numeric("similarity"),
+    status: text("status").notNull().default("open"),
+    reviewReason: text("review_reason"),
+    reviewedBy: uuid("reviewed_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("possible_duplicates_pair_idx").on(
+      table.entityType,
+      sql`LEAST(${table.recordAId}, ${table.recordBId})`,
+      sql`GREATEST(${table.recordAId}, ${table.recordBId})`,
+    ),
+    check(
+      "possible_duplicates_entity_type_check",
+      sql`${table.entityType} IN ('account', 'contact')`,
+    ),
+    check(
+      "possible_duplicates_status_check",
+      sql`${table.status} IN ('open', 'merged', 'rejected')`,
     ),
   ],
 );

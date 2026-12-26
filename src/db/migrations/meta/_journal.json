@@ -8,6 +8,13 @@
       "when": 1798276456574,
       "tag": "0000_luxuriant_shard",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798277957957,
+      "tag": "0001_slow_blink",
+      "breakpoints": true
     }
   ]
 }
