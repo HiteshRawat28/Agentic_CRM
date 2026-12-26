@@ -1,42 +1,44 @@
 # Progress
 
-**Current milestone:** 2 (complete & verified against Neon; ready to push for Vercel deploy)
+**Current milestone:** 3 (complete & verified against Neon + 90/90 `ground_truth.json`; ready to push for Vercel deploy)
 **Live link:** https://agentic-crm-nu.vercel.app/login
 
 ## Done
 - **Milestone 1** (`9a14c13`, `8637a89`, `09e427e`, `a49ef53`):
-  - Docs, mock fixtures, decision log (`docs/decisions/0001-fast-build-baseline.md`), Next.js 16 + Drizzle + Zod 4 + Tailwind 4 + Vitest 5 scaffold, `users`/`sessions`/`audit_events` migration & seed, constant-time env-var login, CSRF protection, `/health`, `/ready`, empty portal shell with fictional-data banner, deployed and verified live on Vercel + Neon.
-- **Milestone 2** (local commit below):
-  - Added Drizzle migration `src/db/migrations/0001_slow_blink.sql` with `CREATE EXTENSION IF NOT EXISTS pg_trgm;` and tables: `accounts`, `discovery_campaigns`, `campaign_accounts`, `discovery_jobs`, `source_records`, `provider_usage`, `possible_duplicates`. Applied to Neon.
-  - Added pure business modules (no Next.js imports):
-    - `src/server/modules/dedup/normalize.ts`: name/domain/CIN/place/industry normalization, sorted advisory lock keys, trigram similarity, and `FLOWS.md` §4 matching rules.
-    - `src/server/modules/providers/types.ts` and `src/server/modules/providers/mock-apollo.ts`: Zod-validated mock Apollo adapter reading `fixtures/apollo/organization_search` and `organization_enrich` (missing files return empty; no-domain orgs skipped safely; path-traversal guarded).
-    - `src/server/modules/campaigns/service.ts`: campaign create/start/cancel/list, `FOR UPDATE SKIP LOCKED` batch processing with stale-lock recovery, atomic provider call budget reservation, sorted `pg_advisory_xact_lock`, exact `source_records` lookup so re-running the same campaign links all orgs (including no-domain orgs) with 0 duplicates, and exponential retry backoff for transient errors.
-  - Added Zod schemas (`src/lib/schemas/campaigns.ts`) and authenticated, CSRF-protected routes:
-    - `GET, POST /api/v1/campaigns`
-    - `GET /api/v1/campaigns/:id`
-    - `POST /api/v1/campaigns/:id/start` (`202`, requires `Idempotency-Key`)
-    - `POST /api/v1/campaigns/:id/process` (batch processing)
-    - `POST /api/v1/campaigns/:id/cancel`
-    - `GET /api/v1/campaigns/:id/jobs`, `GET /api/v1/campaigns/:id/accounts`
-  - Built `/campaigns` (create & run form + campaign history) and `/campaigns/[id]` (auto-polling progress loop, Start/Resume/Cancel controls, job & result counts, discovered companies table showing match state and HQ location labelled separately from plant location).
-  - Local checks green: `pnpm typecheck`, `pnpm lint`, `pnpm test` (5 files, 23/23), `pnpm build`.
-  - Live Neon integration check passed (cleaned up after running):
-    - Campaign 1 (`steel`, concurrent double `processCampaignBatch` calls): `completed`, 30 discovered, 30 new, 29 enriched (1 no-domain skipped), 0 possible duplicates, 31/31 jobs succeeded, 31 calls.
-    - Campaign 2 (`steel` re-run): `completed`, 30 discovered, 0 new, 30 linked, 0 possible duplicates, `addedBySecondRun: 0`.
+  - Docs, mock fixtures, decision log, Next.js 16 + Drizzle + Zod 4 + Tailwind 4 + Vitest 5 scaffold, `users`/`sessions`/`audit_events`, env-var demo login, CSRF, `/health`, `/ready`, empty shell, verified live on Vercel + Neon.
+- **Milestone 2** (`5107cf8`):
+  - `pg_trgm` + `accounts`, `discovery_campaigns`, `campaign_accounts`, `discovery_jobs`, `source_records`, `provider_usage`, `possible_duplicates`, Mock Apollo adapter, `FOR UPDATE SKIP LOCKED` batch processing, normalization & dedup, `/campaigns` + `/campaigns/[id]`, verified live on Vercel + Neon (`0 new · 30 linked` on repeat run).
+- **Milestone 3** (local commit below):
+  - Added Drizzle migration `src/db/migrations/0002_mute_black_queen.sql` (`facilities`, `evidence`, `facility_assets`, `rule_sets`, `leads`, `lead_assessments`). Applied to Neon and seeded active `rule_sets` `v0` (verified idempotent on double seed).
+  - Implemented pure business modules (no Next.js imports):
+    - `src/server/modules/providers/mock-exa.ts` & `mock-llm.ts`: Zod-validated mock Exa + LLM extraction with verbatim excerpt verification (`validateClaimExcerpt`) and domain-based `sourceType` derivation.
+    - `src/server/modules/qualification/rules.ts`: `FLOWS.md` §5 qualification rules (categorical fit status, intent, confidence, priority A–D) and §6 per-plant `pdm_suitability` scoring (`score`, `rangeMax`, `coverage`, `band`; excludes `not_fit`, `incomplete`, and conflicting items). No `product_compatibility`.
+    - `src/server/modules/research/service.ts`: persists Exa `source_records`, deduped `evidence` (with conflict detection), `facilities`, `facility_assets`, `leads` (preserving human overrides), and append-only `lead_assessments`. Fixed Drizzle UUID array serialization (`or`/`inArray` and `sql.join`).
+  - Integrated `research_company` jobs into `src/server/modules/campaigns/service.ts` (bulk-insert queued jobs per search page + `queueResearchForCampaign` backfill for existing campaigns).
+  - Added API routes:
+    - `POST /api/v1/campaigns/:id/research`
+    - `GET /api/v1/plants`
+    - `GET /api/v1/facilities/:id/assessment`
+    - `GET /api/v1/leads`, `GET /api/v1/leads/:id`, `POST /api/v1/leads/:id/reassess`
+  - Built UI: `/plants` (ranked table with score/range/coverage/band, filters, site-survey disclaimer), `/leads` (status/priority/intent/confidence/plant-vs-HQ table with filters), `/leads/[id]` (dimension cards, factor breakdown, verbatim evidence table, Reassess button), and **Run Research & Qualify** button on `/campaigns/[id]`.
+  - Verified:
+    - `tests/ground-truth.test.ts`: **90/90** mock companies match `fixtures/ground_truth.json` for fit status and suitability score/coverage/band; every excerpt validated verbatim; fabricated excerpt rejected.
+    - `pnpm typecheck`, `pnpm lint`, `pnpm test` (6 files, 25/25), `pnpm build` — all green.
+    - Live Neon integration check on 3 steel examples (`Aravali Ispat`, `Vindhya Ispat`, `Deccan Steel Traders`): persisted cleanly, re-run added 0 duplicates (`facilities: 2, evidence: 22, assets: 8, leads: 3`), ranked plants excluded `not_fit` & conflicting records.
 
 ## In progress
-- Push Milestone 2 commit to `origin/main` so Vercel auto-deploys (git push requires user credentials in this environment).
+- Push Milestone 3 commit to `origin/main` so Vercel auto-deploys (git push requires user credentials in this environment).
 
 ## Next step
-- Milestone 3: `facilities`, `facility_assets`, `evidence`, `rule_sets`, `leads`, `lead_assessments`; mock Exa search & LLM extraction adapters with excerpt check; qualification rules and per-plant `pdm_suitability` scoring; ranked plant list & lead detail UI.
+- Optional performance pass before/during Milestone 4: set Vercel region `sin1` in `vercel.json` + batch remaining SQL queries in `campaigns/service.ts`.
+- Milestone 4: decision-makers (`contacts`, `account_contacts`, `contact_verifications`) and email verification status.
 
 ## Known problems
 - GitHub HTTPS push prompts for credentials in this non-interactive shell; user must run `git push`.
-- Login rate limiter is in-memory per serverless instance.
+- Untracked `files.zip` in repo root (left untouched).
+- Vercel (`iad1`) ↔ Neon (`ap-southeast-1`) cross-region latency makes unbatched campaign processing slow (optimization plan documented in chat).
 - `pg` emits a minor SSL mode deprecation warning (`sslmode=verify-full` recommended in Neon URL).
-- `vitest.config.ts` emits a benign Vite ESM config warning (rename to `.mts` later if desired).
-- Campaign processing from India to Neon over the public internet took ~50s per 30-company campaign; Vercel (`iad1`) co-located with Neon will be significantly faster per batch.
+- `vitest.config.ts` emits a benign Vite ESM config warning.
 
 ## How to run and test
 ```bash

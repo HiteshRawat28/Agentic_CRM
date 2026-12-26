@@ -27,6 +27,7 @@ import type {
   ProviderErrorKind,
   RawCompany,
 } from "../providers/types";
+import type { ResearchService } from "../research/service";
 
 const RETRYABLE_ERRORS = new Set<ProviderErrorKind>([
   "rate_limited",
@@ -130,8 +131,9 @@ export function createCampaignService(deps: {
   db: Database;
   audit: AuditService;
   provider: CompanyDiscoveryProvider;
+  research?: ResearchService;
 }) {
-  const { db, audit, provider } = deps;
+  const { db, audit, provider, research } = deps;
 
   async function getCampaignSummary(campaignId: string): Promise<CampaignSummary> {
     const rows = await db
@@ -552,6 +554,7 @@ export function createCampaignService(deps: {
       return;
     }
 
+    const jobsToQueue: Array<typeof discoveryJobs.$inferInsert> = [];
     let hitLimit = false;
     for (const raw of outcome.data.items) {
       const saved = await saveOrLinkCompany(
@@ -565,35 +568,43 @@ export function createCampaignService(deps: {
       }
 
       if (saved.domain) {
-        const enrichKey = `enrich_company:${campaign.id}:${saved.domain}:${provider.name}:1`;
-        await db
-          .insert(discoveryJobs)
-          .values({
-            campaignId: campaign.id,
-            accountId: saved.accountId,
-            jobType: "enrich_company",
-            provider: provider.name,
-            idempotencyKey: enrichKey,
-            payload: { domain: saved.domain },
-            status: "queued",
-          })
-          .onConflictDoNothing();
+        jobsToQueue.push({
+          campaignId: campaign.id,
+          accountId: saved.accountId,
+          jobType: "enrich_company",
+          provider: provider.name,
+          idempotencyKey: `enrich_company:${campaign.id}:${saved.domain}:${provider.name}:1`,
+          payload: { domain: saved.domain },
+          status: "queued",
+        });
+      }
+
+      if (research) {
+        jobsToQueue.push({
+          campaignId: campaign.id,
+          accountId: saved.accountId,
+          jobType: "research_company",
+          provider: "mock_exa",
+          idempotencyKey: `research_company:${campaign.id}:${saved.accountId}:mock_exa:1`,
+          payload: { domain: saved.domain },
+          status: "queued",
+        });
       }
     }
 
     if (outcome.data.nextCursor && !hitLimit) {
-      const nextKey = `discover_companies:${campaign.id}:all:${provider.name}:${outcome.data.nextCursor}`;
-      await db
-        .insert(discoveryJobs)
-        .values({
-          campaignId: campaign.id,
-          jobType: "discover_companies",
-          provider: provider.name,
-          idempotencyKey: nextKey,
-          payload: { cursor: outcome.data.nextCursor },
-          status: "queued",
-        })
-        .onConflictDoNothing();
+      jobsToQueue.push({
+        campaignId: campaign.id,
+        jobType: "discover_companies",
+        provider: provider.name,
+        idempotencyKey: `discover_companies:${campaign.id}:all:${provider.name}:${outcome.data.nextCursor}`,
+        payload: { cursor: outcome.data.nextCursor },
+        status: "queued",
+      });
+    }
+
+    if (jobsToQueue.length > 0) {
+      await db.insert(discoveryJobs).values(jobsToQueue).onConflictDoNothing();
     }
 
     await db
@@ -733,6 +744,100 @@ export function createCampaignService(deps: {
           })
           .where(eq(accounts.id, job.account_id!));
       });
+    }
+
+    await db
+      .update(discoveryJobs)
+      .set({
+        status: "succeeded",
+        lockedAt: null,
+        lockedBy: null,
+        errorKind: null,
+        errorMessage: null,
+        finishedAt: new Date(),
+        updatedAt: new Date(),
+      })
+      .where(eq(discoveryJobs.id, job.id));
+  }
+
+  async function handleResearchJob(
+    job: ClaimedJobRow,
+    campaign: typeof discoveryCampaigns.$inferSelect,
+  ): Promise<void> {
+    if (!research || !job.account_id) {
+      await db
+        .update(discoveryJobs)
+        .set({
+          status: research ? "succeeded" : "failed",
+          errorKind: research ? null : "invalid_state",
+          errorMessage: research ? null : "Research service is not configured",
+          lockedAt: null,
+          lockedBy: null,
+          finishedAt: new Date(),
+          updatedAt: new Date(),
+        })
+        .where(eq(discoveryJobs.id, job.id));
+      return;
+    }
+
+    const reserved = await reserveProviderCall(campaign.id);
+    if (!reserved) {
+      await db
+        .update(discoveryCampaigns)
+        .set({ stopReason: "budget_exhausted", updatedAt: new Date() })
+        .where(eq(discoveryCampaigns.id, campaign.id));
+      await db
+        .update(discoveryJobs)
+        .set({
+          status: "cancelled",
+          errorKind: "quota",
+          errorMessage: "Campaign provider call budget exhausted",
+          lockedAt: null,
+          lockedBy: null,
+          finishedAt: new Date(),
+          updatedAt: new Date(),
+        })
+        .where(eq(discoveryJobs.id, job.id));
+      return;
+    }
+
+    const startMs = Date.now();
+    const res = await research.researchAccount({
+      accountId: job.account_id,
+      campaignId: campaign.id,
+    });
+    const durationMs = Date.now() - startMs;
+
+    await db.insert(providerUsage).values({
+      provider: "mock_exa",
+      operation: "research_and_extract",
+      campaignId: campaign.id,
+      jobId: job.id,
+      units: 1,
+      requestId: null,
+      outcome: res.ok ? "ok" : (res.errorKind ?? "upstream"),
+      durationMs,
+    });
+
+    if (!res.ok) {
+      const kind = res.errorKind ?? "upstream";
+      const canRetry = RETRYABLE_ERRORS.has(kind) && job.attempts < job.max_attempts;
+      await db
+        .update(discoveryJobs)
+        .set({
+          status: canRetry ? "retrying" : "failed",
+          nextRunAt: canRetry
+            ? new Date(Date.now() + computeBackoffMs(job.attempts, res.retryAfterMs))
+            : null,
+          errorKind: kind,
+          errorMessage: res.errorMessage ?? kind,
+          lockedAt: null,
+          lockedBy: null,
+          finishedAt: canRetry ? null : new Date(),
+          updatedAt: new Date(),
+        })
+        .where(eq(discoveryJobs.id, job.id));
+      return;
     }
 
     await db
@@ -998,6 +1103,8 @@ export function createCampaignService(deps: {
           await handleDiscoverJob(job, campaign);
         } else if (job.job_type === "enrich_company") {
           await handleEnrichJob(job, campaign);
+        } else if (job.job_type === "research_company") {
+          await handleResearchJob(job, campaign);
         } else {
           await db
             .update(discoveryJobs)
@@ -1027,6 +1134,78 @@ export function createCampaignService(deps: {
         processed: claimed.length,
         remaining,
       };
+    },
+
+    async queueResearchForCampaign(
+      campaignId: string,
+      userId: string,
+    ): Promise<CampaignSummary> {
+      if (!research) {
+        throw new CampaignError(
+          "INVALID_STATE",
+          "Research service is not configured",
+        );
+      }
+
+      const [campaign] = await db
+        .select()
+        .from(discoveryCampaigns)
+        .where(eq(discoveryCampaigns.id, campaignId))
+        .limit(1);
+      if (!campaign) {
+        throw new CampaignError("NOT_FOUND", "Campaign not found");
+      }
+
+      const linked = await db
+        .select({
+          accountId: accounts.id,
+          domain: accounts.domain,
+        })
+        .from(campaignAccounts)
+        .innerJoin(accounts, eq(campaignAccounts.accountId, accounts.id))
+        .where(eq(campaignAccounts.campaignId, campaignId));
+
+      if (linked.length > 0) {
+        const jobsToQueue = linked.map((row) => ({
+          campaignId,
+          accountId: row.accountId,
+          jobType: "research_company",
+          provider: "mock_exa",
+          idempotencyKey: `research_company:${campaignId}:${row.accountId}:mock_exa:1`,
+          payload: { domain: row.domain },
+          status: "queued" as const,
+        }));
+
+        await db.transaction(async (tx) => {
+          const inserted = await tx
+            .insert(discoveryJobs)
+            .values(jobsToQueue)
+            .onConflictDoNothing()
+            .returning({ id: discoveryJobs.id });
+
+          if (inserted.length > 0) {
+            await tx
+              .update(discoveryCampaigns)
+              .set({
+                status: "queued",
+                finishedAt: null,
+                updatedAt: new Date(),
+              })
+              .where(eq(discoveryCampaigns.id, campaignId));
+          }
+        });
+
+        await audit.record({
+          actorType: "user",
+          actorId: userId,
+          action: "campaign.research_queued",
+          entityType: "discovery_campaign",
+          entityId: campaignId,
+          changes: { accountsCount: linked.length },
+        });
+      }
+
+      return getCampaignSummary(campaignId);
     },
 
     async listCampaignJobs(campaignId: string) {

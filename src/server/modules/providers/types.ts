@@ -59,3 +59,70 @@ export interface CompanyDiscoveryProvider {
   ): Promise<Outcome<Page<RawCompany>>>;
   enrichCompany(ref: CompanyRef): Promise<Outcome<RawCompany | null>>;
 }
+
+export interface WebPage {
+  id: string;
+  url: string;
+  title: string;
+  publishedDate: string | null;
+  text: string;
+  highlights: string[];
+}
+
+export interface WebResearchContext {
+  domain?: string | null;
+  providerId?: string | null;
+}
+
+export interface WebResearchProvider {
+  readonly name: string;
+  search(
+    query: string,
+    limit: number,
+    ctx?: WebResearchContext,
+  ): Promise<Outcome<WebPage[]>>;
+}
+
+export type ClaimField =
+  | "facility_location"
+  | "manufacturing_activity"
+  | "sub_industry"
+  | "asset_class"
+  | "continuous_operation"
+  | "scale_employees"
+  | "monitoring_system"
+  | "maintenance_signal";
+
+export type EvidenceSourceType =
+  | "official_website"
+  | "government"
+  | "association"
+  | "b2b_provider"
+  | "news"
+  | "first_party"
+  | "manual"
+  | "other";
+
+export interface ExtractedClaim {
+  field: ClaimField;
+  value: string | number | boolean;
+  excerpt: string;
+  sourceUrl: string;
+  directness: "direct" | "inferred";
+  sourceType: EvidenceSourceType;
+}
+
+export interface LlmExtractionResult {
+  claims: ExtractedClaim[];
+  model: string;
+  promptVersion: string;
+  schemaVersion: string;
+}
+
+export interface LlmProvider {
+  readonly name: string;
+  extractClaims(
+    pages: WebPage[],
+    ctx?: WebResearchContext,
+  ): Promise<Outcome<LlmExtractionResult>>;
+}

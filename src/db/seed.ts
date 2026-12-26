@@ -1,8 +1,9 @@
 import "dotenv/config";
 import { eq } from "drizzle-orm";
 import { getDb, getPool } from "./index";
-import { users } from "./schema";
+import { ruleSets, users } from "./schema";
 import { envSchema } from "../lib/env";
+import { DEFAULT_RULE_SET_V0 } from "../server/modules/qualification/rules";
 
 const DEMO_PASSWORD_SENTINEL = "!env-auth";
 
@@ -53,6 +54,24 @@ async function seed() {
       isActive: true,
     });
     console.log(`Seeded demo admin user (${demoEmail}).`);
+  }
+
+  // Seed rule_sets v0 idempotently.
+  const existingRuleSet = await db
+    .select({ id: ruleSets.id })
+    .from(ruleSets)
+    .where(eq(ruleSets.version, DEFAULT_RULE_SET_V0.version))
+    .limit(1);
+
+  if (existingRuleSet.length === 0) {
+    await db.insert(ruleSets).values({
+      version: DEFAULT_RULE_SET_V0.version,
+      config: DEFAULT_RULE_SET_V0 as unknown as Record<string, unknown>,
+      isActive: true,
+    });
+    console.log(`Seeded active rule_set ${DEFAULT_RULE_SET_V0.version}.`);
+  } else {
+    console.log(`rule_set ${DEFAULT_RULE_SET_V0.version} already exists.`);
   }
 }
 

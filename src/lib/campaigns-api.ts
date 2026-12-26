@@ -12,6 +12,7 @@ import {
   createCampaignService,
 } from "@/server/modules/campaigns/service";
 import { MockApolloProvider } from "@/server/modules/providers/mock-apollo";
+import { getResearchService } from "./research-api";
 
 const uuidSchema = z.uuid();
 
@@ -21,6 +22,7 @@ export function getCampaignService() {
     db,
     audit: createAuditService(createAuditRepository(db)),
     provider: new MockApolloProvider(),
+    research: getResearchService(),
   });
 }
 

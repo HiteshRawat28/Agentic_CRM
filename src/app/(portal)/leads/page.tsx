@@ -1,22 +1,26 @@
-import { Building2 } from "lucide-react";
-import { EmptyState } from "@/components/empty-state";
+import { redirect } from "next/navigation";
+import { LeadsClient } from "@/components/leads-client";
+import { getCurrentSession } from "@/lib/auth-session";
+import { getResearchService } from "@/lib/research-api";
 
-export default function LeadsPage() {
+export const dynamic = "force-dynamic";
+
+export default async function LeadsPage() {
+  const session = await getCurrentSession();
+  if (!session) redirect("/login");
+
+  const leads = await getResearchService().listLeads({});
+
   return (
     <div className="space-y-6">
       <header>
         <h1 className="text-2xl font-semibold text-slate-900">Leads</h1>
         <p className="mt-1 text-sm text-slate-600">
-          Qualified, needs-review, incomplete, and not-fit companies with
-          separate intent, confidence, and decision-maker views.
+          Company fit stays a status (not a score). Buying intent, data
+          confidence, and plant suitability are tracked separately.
         </p>
       </header>
-      <EmptyState
-        icon={Building2}
-        title="No leads saved yet"
-        description="Company fit status, reason codes, evidence excerpts, and decision-maker contacts will appear here once discovery and qualification run."
-        milestone="Milestone 3 & Milestone 4"
-      />
+      <LeadsClient initialLeads={leads} />
     </div>
   );
 }

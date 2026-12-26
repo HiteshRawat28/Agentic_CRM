@@ -15,6 +15,13 @@
       "when": 1798277957957,
       "tag": "0001_slow_blink",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798280729387,
+      "tag": "0002_mute_black_queen",
+      "breakpoints": true
     }
   ]
 }

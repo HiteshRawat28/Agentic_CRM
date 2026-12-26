@@ -400,3 +400,253 @@ export const possibleDuplicates = pgTable(
     ),
   ],
 );
+
+export const facilities = pgTable(
+  "facilities",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    name: text("name"),
+    address: text("address"),
+    city: text("city"),
+    state: text("state"),
+    country: text("country").notNull().default("IN"),
+    activity: text("activity"),
+    status: text("status").notNull().default("unknown"),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("facilities_account_idx").on(table.accountId),
+    index("facilities_state_city_idx").on(table.state, table.city),
+    check(
+      "facilities_status_check",
+      sql`${table.status} IN ('operating', 'planned', 'closed', 'unknown')`,
+    ),
+  ],
+);
+
+export const evidence = pgTable(
+  "evidence",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id").references(() => accounts.id, {
+      onDelete: "cascade",
+    }),
+    facilityId: uuid("facility_id").references(() => facilities.id, {
+      onDelete: "cascade",
+    }),
+    contactId: uuid("contact_id"),
+    field: text("field").notNull(),
+    value: jsonb("value").$type<unknown>().notNull(),
+    sourceType: text("source_type").notNull(),
+    sourceUrl: text("source_url"),
+    pageTitle: text("page_title"),
+    excerpt: text("excerpt"),
+    directness: text("directness").notNull(),
+    confidence: text("confidence").notNull(),
+    reviewStatus: text("review_status").notNull().default("unreviewed"),
+    reviewReason: text("review_reason"),
+    observedAt: timestamp("observed_at", { withTimezone: true }),
+    retrievedAt: timestamp("retrieved_at", { withTimezone: true }).notNull(),
+    sourceRecordId: uuid("source_record_id").references(() => sourceRecords.id, {
+      onDelete: "set null",
+    }),
+    extractionMeta: jsonb("extraction_meta").$type<Record<string, unknown>>(),
+    reviewedBy: uuid("reviewed_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("evidence_account_idx").on(table.accountId),
+    index("evidence_facility_idx").on(table.facilityId),
+    index("evidence_field_idx").on(table.field),
+    check(
+      "evidence_exactly_one_target_check",
+      sql`num_nonnulls(${table.accountId}, ${table.facilityId}, ${table.contactId}) = 1`,
+    ),
+    check(
+      "evidence_source_type_check",
+      sql`${table.sourceType} IN ('official_website', 'government', 'association', 'b2b_provider', 'news', 'first_party', 'manual', 'other')`,
+    ),
+    check(
+      "evidence_directness_check",
+      sql`${table.directness} IN ('direct', 'inferred')`,
+    ),
+    check(
+      "evidence_confidence_check",
+      sql`${table.confidence} IN ('high', 'medium', 'low')`,
+    ),
+    check(
+      "evidence_review_status_check",
+      sql`${table.reviewStatus} IN ('unreviewed', 'accepted', 'rejected', 'conflicting', 'stale')`,
+    ),
+  ],
+);
+
+export const facilityAssets = pgTable(
+  "facility_assets",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    facilityId: uuid("facility_id")
+      .notNull()
+      .references(() => facilities.id, { onDelete: "cascade" }),
+    assetClass: text("asset_class").notNull(),
+    quantity: integer("quantity"),
+    evidenceId: uuid("evidence_id").references(() => evidence.id, {
+      onDelete: "set null",
+    }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("facility_assets_unique_idx").on(
+      table.facilityId,
+      table.assetClass,
+    ),
+  ],
+);
+
+export const ruleSets = pgTable(
+  "rule_sets",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    version: text("version").notNull(),
+    config: jsonb("config").$type<Record<string, unknown>>().notNull(),
+    isActive: boolean("is_active").notNull().default(false),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("rule_sets_version_idx").on(table.version),
+    uniqueIndex("rule_sets_active_idx")
+      .on(table.isActive)
+      .where(sql`${table.isActive} = true`),
+  ],
+);
+
+export const leads = pgTable(
+  "leads",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    primaryContactId: uuid("primary_contact_id"),
+    facilityId: uuid("facility_id").references(() => facilities.id, {
+      onDelete: "set null",
+    }),
+    campaignId: uuid("campaign_id").references(() => discoveryCampaigns.id, {
+      onDelete: "set null",
+    }),
+    ownerId: uuid("owner_id").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    qualificationStatus: text("qualification_status").notNull(),
+    priority: text("priority").notNull(),
+    overrideStatus: text("override_status"),
+    overrideReason: text("override_reason"),
+    overrideBy: uuid("override_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("leads_account_idx").on(table.accountId),
+    index("leads_status_priority_idx").on(
+      table.qualificationStatus,
+      table.priority,
+    ),
+    check(
+      "leads_qualification_status_check",
+      sql`${table.qualificationStatus} IN ('qualified', 'needs_review', 'not_fit', 'incomplete')`,
+    ),
+    check("leads_priority_check", sql`${table.priority} IN ('A', 'B', 'C', 'D')`),
+    check(
+      "leads_override_status_check",
+      sql`${table.overrideStatus} IS NULL OR ${table.overrideStatus} IN ('qualified', 'needs_review', 'not_fit', 'incomplete')`,
+    ),
+  ],
+);
+
+export const leadAssessments = pgTable(
+  "lead_assessments",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    leadId: uuid("lead_id")
+      .notNull()
+      .references(() => leads.id, { onDelete: "cascade" }),
+    contactId: uuid("contact_id"),
+    facilityId: uuid("facility_id").references(() => facilities.id, {
+      onDelete: "cascade",
+    }),
+    dimension: text("dimension").notNull(),
+    status: text("status").notNull(),
+    score: numeric("score"),
+    coverage: numeric("coverage"),
+    factorBreakdown: jsonb("factor_breakdown").$type<Array<Record<string, unknown>>>(),
+    reasonCodes: text("reason_codes")
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
+    evidenceIds: uuid("evidence_ids")
+      .array()
+      .notNull()
+      .default(sql`'{}'::uuid[]`),
+    missing: text("missing")
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
+    ruleSetVersion: text("rule_set_version").notNull(),
+    assessedAt: timestamp("assessed_at", { withTimezone: true }).notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("lead_assessments_dim_score_idx").on(
+      table.dimension,
+      table.score,
+      table.assessedAt,
+    ),
+    index("lead_assessments_lead_dim_idx").on(
+      table.leadId,
+      table.dimension,
+      table.assessedAt,
+    ),
+    index("lead_assessments_facility_idx").on(table.facilityId),
+    check(
+      "lead_assessments_dimension_check",
+      sql`${table.dimension} IN ('company_fit', 'buying_intent', 'contact_relevance', 'data_confidence', 'pdm_suitability')`,
+    ),
+  ],
+);
