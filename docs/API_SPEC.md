@@ -128,3 +128,16 @@ Authenticated unless noted; CSRF required on authenticated writes. Zero real ema
 - `GET /api/v1/demos` — bookings, sample hosts, and next-7-day IST sample slots.
 - `POST /api/v1/demos` — book slot (`409 CONFLICT` on concurrent double-booking), queues `demo_prep` reminder.
 - `POST /api/v1/demos/:id/action` — `reschedule` (single transaction), `cancel` (cancels reminder), `complete`, or `missed` (auto-creates follow-up task).
+
+## Problem 5: Quotes to Renewal Endpoints (M4)
+- `GET /api/v1/catalogue` — sample catalogue products (`is_sample: true`).
+- `GET/POST /api/v1/quotes` — list quotes; create quote v1 (unit prices strictly computed from catalogue; over-limit discount sets `pending_discount_approval`).
+- `GET /api/v1/quotes/:id` — quote & immutable version history.
+- `POST /api/v1/quotes/:id/revise` — create new immutable version (`currentVersion + 1`), invalidating older versions for acceptance.
+- `POST /api/v1/quotes/:id/discount-review` — approve/reject over-limit discount.
+- `POST /api/v1/quotes/:id/buyer-link` — mint expiring `/q/:token` link (blocked while discount approval is pending).
+- `GET /api/v1/quotes/:id/pdf` — stream on-request PDF 1.4 generated from stored quote version.
+- `GET/POST /api/v1/public/quotes/:token` — **public**, rate-limited buyer review (`accepted|rejected|changes_requested`; blocks outdated/expired/unapproved versions).
+- `GET/POST /api/v1/orders` — list and create separate `buyer_pos` (`kind='buyer_po'`) and `sales_orders` (`kind='sales_order'`).
+- `POST /api/v1/orders/:id/payments` — idempotent mock payment updating `paid_paise` and `payment_status` (`unpaid|partially_paid|paid`).
+- `POST /api/v1/orders/:id/handoff` — hand off to delivery and idempotently create expansion (+90d) and renewal (+330d) tasks.

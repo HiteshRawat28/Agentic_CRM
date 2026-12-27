@@ -1429,6 +1429,261 @@ export const taskDeliveries = pgTable(
   ],
 );
 
+// === Problem 5: Quotes, POs, Sales Orders, Mock Payments & Renewals (M4) ===
+
+export const catalogueProducts = pgTable(
+  "catalogue_products",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    sku: text("sku").notNull().unique("catalogue_products_sku_unique"),
+    name: text("name").notNull(),
+    description: text("description"),
+    unitLabel: text("unit_label").notNull().default("unit"),
+    unitPricePaise: bigint("unit_price_paise", { mode: "number" }).notNull(),
+    maxDiscountPct: integer("max_discount_pct").notNull().default(10),
+    taxRatePct: integer("tax_rate_pct").notNull().default(18),
+    isSample: boolean("is_sample").notNull().default(true),
+    isActive: boolean("is_active").notNull().default(true),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    check("catalogue_price_check", sql`${table.unitPricePaise} >= 0`),
+    check(
+      "catalogue_discount_check",
+      sql`${table.maxDiscountPct} >= 0 AND ${table.maxDiscountPct} <= 100`,
+    ),
+  ],
+);
+
+export const quotes = pgTable(
+  "quotes",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    opportunityId: uuid("opportunity_id").references(() => opportunities.id, {
+      onDelete: "set null",
+    }),
+    quoteNumber: text("quote_number").notNull().unique("quotes_number_unique"),
+    currentVersion: integer("current_version").notNull().default(1),
+    status: text("status").notNull().default("draft"),
+    createdBy: uuid("created_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("quotes_account_idx").on(table.accountId),
+    check(
+      "quotes_status_check",
+      sql`${table.status} IN ('draft', 'pending_discount_approval', 'sent_mock', 'changes_requested', 'accepted', 'rejected', 'expired')`,
+    ),
+  ],
+);
+
+export interface QuoteLineSnapshot {
+  sku: string;
+  name: string;
+  quantity: number;
+  unitPricePaise: number;
+  discountPct: number;
+  maxDiscountPct: number;
+  taxRatePct: number;
+  lineSubtotalPaise: number;
+  lineDiscountPaise: number;
+  lineTaxPaise: number;
+  lineTotalPaise: number;
+}
+
+export const quoteVersions = pgTable(
+  "quote_versions",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    quoteId: uuid("quote_id")
+      .notNull()
+      .references(() => quotes.id, { onDelete: "cascade" }),
+    versionNumber: integer("version_number").notNull(),
+    lineItems: jsonb("line_items").$type<QuoteLineSnapshot[]>().notNull(),
+    subtotalPaise: bigint("subtotal_paise", { mode: "number" }).notNull(),
+    discountPaise: bigint("discount_paise", { mode: "number" }).notNull(),
+    taxPaise: bigint("tax_paise", { mode: "number" }).notNull(),
+    totalPaise: bigint("total_paise", { mode: "number" }).notNull(),
+    maxDiscountPctApplied: integer("max_discount_pct_applied").notNull().default(0),
+    requiresDiscountApproval: boolean("requires_discount_approval")
+      .notNull()
+      .default(false),
+    discountApprovalStatus: text("discount_approval_status")
+      .notNull()
+      .default("not_required"),
+    discountApprovedBy: uuid("discount_approved_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    discountApprovedAt: timestamp("discount_approved_at", { withTimezone: true }),
+    validUntil: timestamp("valid_until", { withTimezone: true }).notNull(),
+    buyerTokenHash: text("buyer_token_hash"),
+    buyerDecision: text("buyer_decision"),
+    buyerDecisionNote: text("buyer_decision_note"),
+    buyerDecidedAt: timestamp("buyer_decided_at", { withTimezone: true }),
+    notes: text("notes"),
+    isSample: boolean("is_sample").notNull().default(true),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("quote_versions_quote_ver_idx").on(
+      table.quoteId,
+      table.versionNumber,
+    ),
+    uniqueIndex("quote_versions_token_idx")
+      .on(table.buyerTokenHash)
+      .where(sql`${table.buyerTokenHash} IS NOT NULL`),
+    check(
+      "quote_versions_discount_approval_check",
+      sql`${table.discountApprovalStatus} IN ('not_required', 'pending_approval', 'approved', 'rejected')`,
+    ),
+    check(
+      "quote_versions_buyer_decision_check",
+      sql`${table.buyerDecision} IS NULL OR ${table.buyerDecision} IN ('accepted', 'rejected', 'changes_requested')`,
+    ),
+  ],
+);
+
+export const buyerPos = pgTable(
+  "buyer_pos",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    quoteId: uuid("quote_id")
+      .notNull()
+      .references(() => quotes.id, { onDelete: "cascade" }),
+    quoteVersionId: uuid("quote_version_id")
+      .notNull()
+      .references(() => quoteVersions.id, { onDelete: "restrict" }),
+    poNumber: text("po_number").notNull(),
+    amountPaise: bigint("amount_paise", { mode: "number" }).notNull(),
+    status: text("status").notNull().default("received"),
+    notes: text("notes"),
+    receivedAt: timestamp("received_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("buyer_pos_account_idx").on(table.accountId),
+    check("buyer_pos_amount_check", sql`${table.amountPaise} >= 0`),
+    check(
+      "buyer_pos_status_check",
+      sql`${table.status} IN ('received', 'verified', 'rejected')`,
+    ),
+  ],
+);
+
+export const salesOrders = pgTable(
+  "sales_orders",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    opportunityId: uuid("opportunity_id").references(() => opportunities.id, {
+      onDelete: "set null",
+    }),
+    quoteId: uuid("quote_id")
+      .notNull()
+      .references(() => quotes.id, { onDelete: "restrict" }),
+    quoteVersionId: uuid("quote_version_id")
+      .notNull()
+      .references(() => quoteVersions.id, { onDelete: "restrict" }),
+    buyerPoId: uuid("buyer_po_id").references(() => buyerPos.id, {
+      onDelete: "set null",
+    }),
+    orderNumber: text("order_number").notNull().unique("sales_orders_number_unique"),
+    totalPaise: bigint("total_paise", { mode: "number" }).notNull(),
+    paidPaise: bigint("paid_paise", { mode: "number" }).notNull().default(0),
+    paymentStatus: text("payment_status").notNull().default("unpaid"),
+    deliveryStatus: text("delivery_status").notNull().default("pending_handoff"),
+    handedOffAt: timestamp("handed_off_at", { withTimezone: true }),
+    renewalDueAt: timestamp("renewal_due_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("sales_orders_account_idx").on(table.accountId),
+    check(
+      "sales_orders_payment_status_check",
+      sql`${table.paymentStatus} IN ('unpaid', 'partially_paid', 'paid')`,
+    ),
+    check(
+      "sales_orders_delivery_status_check",
+      sql`${table.deliveryStatus} IN ('pending_handoff', 'handed_off', 'live')`,
+    ),
+  ],
+);
+
+export const payments = pgTable(
+  "payments",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    salesOrderId: uuid("sales_order_id")
+      .notNull()
+      .references(() => salesOrders.id, { onDelete: "cascade" }),
+    amountPaise: bigint("amount_paise", { mode: "number" }).notNull(),
+    method: text("method").notNull().default("mock_neft"),
+    status: text("status").notNull().default("mock_succeeded"),
+    reference: text("reference").notNull(),
+    idempotencyKey: text("idempotency_key").notNull().unique("payments_idem_unique"),
+    isMock: boolean("is_mock").notNull().default(true),
+    paidAt: timestamp("paid_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("payments_order_idx").on(table.salesOrderId),
+    check("payments_amount_check", sql`${table.amountPaise} > 0`),
+    check(
+      "payments_method_check",
+      sql`${table.method} IN ('mock_neft', 'mock_upi', 'mock_card')`,
+    ),
+    check(
+      "payments_status_check",
+      sql`${table.status} IN ('mock_succeeded', 'mock_failed')`,
+    ),
+  ],
+);
+
+
 
 
 

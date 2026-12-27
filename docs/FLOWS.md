@@ -160,3 +160,11 @@ sequenceDiagram
 - **Stop condition:** opt-out (from voice `recordOptOut`, inbox opt-out detection, or task run check) cancels all pending/queued follow-up/callback/reminder/demo-prep/renewal/expansion tasks for that account.
 - **Atomic demo booking:** partial unique index on `(host_key, slot_start_utc) WHERE status = 'booked'` prevents double-booking under race conditions.
 - **Missed demo:** marking a demo `missed` idempotently creates a `follow_up` task due +2 h.
+
+## 13. Problem 5: Quotes to Renewal (M4)
+- **Server-only pricing:** caller/LLM-supplied prices are stripped by Zod; totals are calculated deterministically in integer paise from `catalogue_products`.
+- **Over-limit discount gate:** any line exceeding `max_discount_pct` moves the quote to `pending_discount_approval`, creates an `approval` task, and blocks sharing or ordering until approved.
+- **Immutable versions & buyer review:** revising creates a new `quote_versions` row and bumps `current_version`. Public `/q/[token]` refuses to accept outdated or expired versions (`409`).
+- **Separate PO & Sales Order:** `buyer_pos` and `sales_orders` are distinct records.
+- **Mock & partial payments:** `recordMockPayment` is idempotent and accurately sets `unpaid` / `partially_paid` / `paid`.
+- **Delivery handoff:** sets `delivery_status='handed_off'` and idempotently schedules expansion (+90 d) and renewal (+330 d) tasks.

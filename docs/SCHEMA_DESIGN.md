@@ -113,3 +113,11 @@ conversations, messages, calls, tasks, meetings, opportunities, quotes, orders, 
 ## Problem 4: Follow-ups & Mock Calendar Demos (M3 — `0008_living_strong_guy.sql`)
 - `demo_bookings`: `account_id`, `opportunity_id`, `contact_id`, `host_key`, `host_name`, `slot_start_utc`, `slot_end_utc`, `status` (`booked|rescheduled|cancelled|completed|missed`), `meeting_title`, `mock_meeting_url`, `rescheduled_from_id`, `notes`, `follow_up_task_id`. **Partial unique index** `(host_key, slot_start_utc) WHERE status = 'booked'` prevents double-booking atomically.
 - `task_deliveries`: `task_id`, `idempotency_key` (inline UNIQUE), `channel`, `status` (`mock_sent|cancelled_opt_out|blocked_policy|completed`), `detail`. Guarantees running the task processor twice sends at most once.
+
+## Problem 5: Quotes, POs, Orders, Payments & Renewals (M4 — `0009_complex_fabian_cortez.sql`)
+- `catalogue_products`: `sku` (UNIQUE), `name`, `unit_price_paise` (bigint), `max_discount_pct`, `tax_rate_pct`, `is_sample`.
+- `quotes`: `quote_number` (UNIQUE), `account_id`, `opportunity_id`, `current_version`, `status`.
+- `quote_versions`: immutable snapshots (`version_number`, `line_items` jsonb, `subtotal_paise`, `discount_paise`, `tax_paise`, `total_paise`, `requires_discount_approval`, `discount_approval_status`, `valid_until`, hashed `buyer_token_hash`, `buyer_decision`).
+- `buyer_pos`: separate record for customer purchase orders (`po_number`, `quote_id`, `quote_version_id`, `amount_paise`, `status`).
+- `sales_orders`: separate internal order record (`order_number` UNIQUE, `quote_version_id`, optional `buyer_po_id`, `total_paise`, `paid_paise`, `payment_status`, `delivery_status`, `renewal_due_at`).
+- `payments`: mock payment ledger (`idempotency_key` UNIQUE, `amount_paise`, `method`, `status`, `reference`, `is_mock`).

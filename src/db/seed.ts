@@ -2,6 +2,7 @@ import "dotenv/config";
 import { eq } from "drizzle-orm";
 import { getDb, getPool } from "./index";
 import {
+  catalogueProducts,
   pipelineStages,
   policySettings,
   ruleSets,
@@ -15,6 +16,7 @@ import {
 } from "../server/modules/calls/config";
 import { DEFAULT_PIPELINE_STAGES } from "../server/modules/core/service";
 import { POLICY_DEFAULT_KEY } from "../server/modules/policy/service";
+import { SAMPLE_CATALOGUE_PRODUCTS } from "../server/modules/quotes/pricing";
 import { DEFAULT_RULE_SET_V0 } from "../server/modules/qualification/rules";
 
 const DEMO_PASSWORD_SENTINEL = "!env-auth";
@@ -139,6 +141,22 @@ async function seed() {
     insertedStages > 0
       ? `Seeded ${insertedStages} sample pipeline_stages.`
       : "pipeline_stages already seeded.",
+  );
+
+  // Seed sample catalogue_products idempotently.
+  let insertedProducts = 0;
+  for (const prod of SAMPLE_CATALOGUE_PRODUCTS) {
+    const res = await db
+      .insert(catalogueProducts)
+      .values(prod)
+      .onConflictDoNothing({ target: catalogueProducts.sku })
+      .returning({ id: catalogueProducts.id });
+    insertedProducts += res.length;
+  }
+  console.log(
+    insertedProducts > 0
+      ? `Seeded ${insertedProducts} sample catalogue_products.`
+      : "catalogue_products already seeded.",
   );
 }
 
