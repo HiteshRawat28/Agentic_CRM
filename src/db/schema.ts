@@ -1220,4 +1220,137 @@ export const tasks = pgTable(
   ],
 );
 
+// === Problem 3: Conversations & Inbox (M2) ===
+
+export const conversations = pgTable(
+  "conversations",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id").references(() => accounts.id, {
+      onDelete: "cascade",
+    }),
+    contactId: uuid("contact_id").references(() => contacts.id, {
+      onDelete: "set null",
+    }),
+    opportunityId: uuid("opportunity_id").references(() => opportunities.id, {
+      onDelete: "set null",
+    }),
+    channel: text("channel").notNull(),
+    status: text("status").notNull().default("open"),
+    subject: text("subject"),
+    externalThreadId: text("external_thread_id"),
+    participantName: text("participant_name"),
+    participantAddress: text("participant_address"),
+    lastCustomerMessageAt: timestamp("last_customer_message_at", {
+      withTimezone: true,
+    }),
+    lastMessageAt: timestamp("last_message_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    aiSummary: text("ai_summary"),
+    aiObjections: text("ai_objections")
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
+    aiDraftReply: text("ai_draft_reply"),
+    aiProviderUsed: text("ai_provider_used"),
+    escalationReason: text("escalation_reason"),
+    publicTokenHash: text("public_token_hash"),
+    publicTokenExpiresAt: timestamp("public_token_expires_at", {
+      withTimezone: true,
+    }),
+    isMock: boolean("is_mock").notNull().default(true),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("conversations_account_idx").on(table.accountId),
+    index("conversations_status_idx").on(table.status),
+    index("conversations_channel_idx").on(table.channel),
+    index("conversations_last_msg_idx").on(table.lastMessageAt),
+    uniqueIndex("conversations_public_token_idx")
+      .on(table.publicTokenHash)
+      .where(sql`${table.publicTokenHash} IS NOT NULL`),
+    check(
+      "conversations_channel_check",
+      sql`${table.channel} IN ('email', 'whatsapp', 'web_chat')`,
+    ),
+    check(
+      "conversations_status_check",
+      sql`${table.status} IN ('open', 'pending_approval', 'escalated', 'closed', 'opted_out')`,
+    ),
+  ],
+);
+
+export const messages = pgTable(
+  "messages",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    conversationId: uuid("conversation_id")
+      .notNull()
+      .references(() => conversations.id, { onDelete: "cascade" }),
+    direction: text("direction").notNull(),
+    channel: text("channel").notNull(),
+    messageKind: text("message_kind").notNull().default("free_form"),
+    senderType: text("sender_type").notNull(),
+    senderName: text("sender_name"),
+    body: text("body").notNull(),
+    approvalStatus: text("approval_status").notNull().default("not_required"),
+    approvedBy: uuid("approved_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    approvedAt: timestamp("approved_at", { withTimezone: true }),
+    deliveryStatus: text("delivery_status").notNull().default("received"),
+    provider: text("provider").notNull(),
+    externalMessageId: text("external_message_id"),
+    idempotencyKey: text("idempotency_key"),
+    isMock: boolean("is_mock").notNull().default(true),
+    metadata: jsonb("metadata").$type<Record<string, unknown>>(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("messages_conversation_created_idx").on(
+      table.conversationId,
+      table.createdAt,
+    ),
+    uniqueIndex("messages_idempotency_idx")
+      .on(table.idempotencyKey)
+      .where(sql`${table.idempotencyKey} IS NOT NULL`),
+    check(
+      "messages_direction_check",
+      sql`${table.direction} IN ('inbound', 'outbound', 'internal')`,
+    ),
+    check(
+      "messages_channel_check",
+      sql`${table.channel} IN ('email', 'whatsapp', 'web_chat', 'internal')`,
+    ),
+    check(
+      "messages_kind_check",
+      sql`${table.messageKind} IN ('free_form', 'template', 'note')`,
+    ),
+    check(
+      "messages_sender_check",
+      sql`${table.senderType} IN ('customer', 'agent', 'user', 'system')`,
+    ),
+    check(
+      "messages_approval_check",
+      sql`${table.approvalStatus} IN ('not_required', 'pending_approval', 'approved', 'rejected')`,
+    ),
+    check(
+      "messages_delivery_check",
+      sql`${table.deliveryStatus} IN ('draft', 'queued', 'mock_sent', 'received', 'blocked', 'delivered')`,
+    ),
+  ],
+);
+
+
 

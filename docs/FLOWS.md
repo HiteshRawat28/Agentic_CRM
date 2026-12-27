@@ -145,3 +145,11 @@ sequenceDiagram
 - **Stage transitions (`src/server/modules/core/service.ts`):** creating a deal and moving stages each write the `opportunities` update, `opportunity_stage_history` row, and `activities` row inside **one PostgreSQL transaction**. Only transitions listed in `pipeline_stages.allowed_next_keys` are permitted, and every transition requires a reason.
 - **Unified timeline:** merges stored `activities` with existing `voice_calls` (linking to `/calls/[id]` while never exposing phone transcript text).
 - **Task queue:** `tasks` rows are claimed atomically via `FOR UPDATE SKIP LOCKED` (no Redis/BullMQ).
+
+## 11. Problem 3: Conversations, Guardrails & Copilot Gate (M2)
+- **Idempotent inbound ingestion:** duplicate `idempotencyKey` events return `{ duplicate: true }` and create no extra message.
+- **Opt-out detection:** inbound opt-out phrases insert into `voice_opt_outs` (`channel='all'`) and mark the conversation `opted_out`.
+- **Unsupported product escalation:** questions on price, discount, accuracy/SLA, machine/PLC compatibility, or timelines mark the conversation `escalated` and create an `approval` task.
+- **24-hour WhatsApp rule:** free-form outbound WhatsApp replies are rejected (`409`) if `now - last_customer_message_at > 24h`; approved templates bypass the free-form window.
+- **Copilot mode:** unapproved outbound replies save as `pending_approval` (`delivery_status='draft'`) without calling mock adapters. Policy and 24h window are re-checked again at approval time.
+- **Public web chat:** `/chat/[token]` uses a SHA-256 hashed, 72h expiring token with sliding-window rate limiting and exposes zero internal notes or CRM records.

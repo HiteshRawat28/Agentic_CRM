@@ -110,3 +110,15 @@ All endpoints require session auth; state-changing endpoints require `X-CSRF-Tok
 - `POST /api/v1/accounts/:id/activities` — add internal note or manual timeline activity.
 - `GET /api/v1/tasks`, `POST /api/v1/tasks` — list and create Postgres-queued tasks.
 - `POST /api/v1/tasks/:id/status` — mark task `completed` or `cancelled`.
+
+## Problem 3: Conversations Endpoints (M2)
+Authenticated unless noted; CSRF required on authenticated writes. Zero real emails or WhatsApp messages are sent (`mock_email`, `mock_whatsapp` only).
+- `GET /api/v1/conversations?channel=&status=&q=` — search & filter inbox.
+- `POST /api/v1/conversations` — create a conversation.
+- `GET /api/v1/conversations/:id` — conversation thread, AI draft fields, and `whatsappWindowOpen`.
+- `POST /api/v1/conversations/:id/inbound` — idempotent inbound ingestion (dedups on `idempotencyKey`, detects opt-out, escalates unsupported product questions).
+- `POST /api/v1/conversations/:id/reply` — internal note or outbound mock reply (re-checks shared policy, 24h WhatsApp rule, Copilot draft gate, idempotencyKey).
+- `POST /api/v1/conversations/:id/draft` — generate AI summary, objections, and reply draft (`CONVERSATION_LLM_MODE=mock|gemini`; never silently falls back).
+- `POST /api/v1/conversations/:id/messages/:msgId/review` — approve (re-checks policy & 24h window) or reject pending Copilot draft.
+- `POST /api/v1/conversations/:id/chat-link` — mint expiring public web-chat token (stores SHA-256 hash only).
+- `GET /api/v1/public/chat/:token`, `POST /api/v1/public/chat/:token` — **public**, rate-limited (20 req/60 s), max 2000 chars, exposes only that chat's public messages (zero internal notes or CRM data).
