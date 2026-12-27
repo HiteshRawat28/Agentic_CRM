@@ -4,7 +4,9 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
 import {
+  Briefcase,
   Building2,
+  CheckSquare,
   ClipboardCheck,
   Factory,
   FileSpreadsheet,
@@ -12,6 +14,7 @@ import {
   LogOut,
   PhoneCall,
   Search,
+  ShieldCheck,
 } from "lucide-react";
 
 const NAV_ITEMS = [
@@ -19,9 +22,12 @@ const NAV_ITEMS = [
   { href: "/campaigns", label: "Campaigns", icon: Search },
   { href: "/plants", label: "Ranked Plants", icon: Factory },
   { href: "/leads", label: "Leads", icon: Building2 },
+  { href: "/opportunities", label: "Deals", icon: Briefcase },
+  { href: "/tasks", label: "Tasks", icon: CheckSquare },
   { href: "/review", label: "Review Queue", icon: ClipboardCheck },
   { href: "/imports", label: "CSV Import", icon: FileSpreadsheet },
   { href: "/calls", label: "Calls (Demo)", icon: PhoneCall },
+  { href: "/settings", label: "Policy", icon: ShieldCheck },
 ] as const;
 
 export function PortalNav({

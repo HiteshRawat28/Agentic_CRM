@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import {
   LeadDetailClient,
@@ -38,9 +39,25 @@ export default async function LeadDetailPage({
   }
 
   return (
-    <LeadDetailClient
-      initialDetail={{ ...detail, contacts } as unknown as LeadDetailData}
-      csrfToken={session.csrfToken}
-    />
+    <div className="space-y-4">
+      <div className="flex flex-wrap items-center justify-end gap-2 text-xs">
+        <Link
+          href={`/accounts/${detail.account.id}`}
+          className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 font-medium text-slate-700 hover:bg-slate-50"
+        >
+          Account Timeline
+        </Link>
+        <Link
+          href="/opportunities"
+          className="rounded-lg bg-blue-700 px-3 py-1.5 font-medium text-white hover:bg-blue-800"
+        >
+          Create Deal
+        </Link>
+      </div>
+      <LeadDetailClient
+        initialDetail={{ ...detail, contacts } as unknown as LeadDetailData}
+        csrfToken={session.csrfToken}
+      />
+    </div>
   );
 }

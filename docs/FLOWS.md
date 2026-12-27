@@ -135,3 +135,13 @@ sequenceDiagram
     W->>DB: job = failed with error kind, existing records unchanged
   end
 ```
+
+## 10. Problems 3–6 Shared Core: Policy, Deals & Timeline (M1)
+- **Shared outbound policy (`src/server/modules/policy/service.ts`):** re-checked before every outbound action across voice, messaging, follow-ups, and quotes.
+  1. `internal_note` is always allowed.
+  2. Active opt-out (`voice_opt_outs`) always blocks (`opt_out_active`).
+  3. Outside `Asia/Kolkata` business hours blocks outbound call/email/WhatsApp (`outside_business_hours`).
+  4. `copilot` mode blocks unapproved customer-facing actions (`copilot_approval_required`).
+- **Stage transitions (`src/server/modules/core/service.ts`):** creating a deal and moving stages each write the `opportunities` update, `opportunity_stage_history` row, and `activities` row inside **one PostgreSQL transaction**. Only transitions listed in `pipeline_stages.allowed_next_keys` are permitted, and every transition requires a reason.
+- **Unified timeline:** merges stored `activities` with existing `voice_calls` (linking to `/calls/[id]` while never exposing phone transcript text).
+- **Task queue:** `tasks` rows are claimed atomically via `FOR UPDATE SKIP LOCKED` (no Redis/BullMQ).

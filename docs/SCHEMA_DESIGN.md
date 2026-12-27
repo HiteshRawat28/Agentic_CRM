@@ -97,3 +97,11 @@ erDiagram
 
 ## Deferred
 conversations, messages, calls, tasks, meetings, opportunities, quotes, orders, payments.
+
+## Problems 3–6 Shared Core (M1 — `0006_early_kree.sql`)
+- `policy_settings`: singleton (`key='default'`), `mode` (`autonomous|copilot`), `business_hours_start`, `business_hours_end`, `business_days` (int[]), `timezone` (`Asia/Kolkata`), `require_approval_for_external`, `updated_by`.
+- `pipeline_stages`: `key` (UNIQUE inline), `name`, `position`, `probability` (0–100), `is_won`, `is_lost`, `allowed_next_keys` (text[]), `is_sample` (default `true`, labelled `"sample, not approved by OSWAR Teck"`).
+- `opportunities`: `account_id`, `lead_id`, `facility_id`, `primary_contact_id`, `owner_id`, `title`, `stage_key` FK → `pipeline_stages.key`, `amount_paise` (bigint, integer paise), `currency` (`INR`), `region`, `expected_close_date`, `next_action`, `next_action_due_at`, `lost_reason`, `last_activity_at`, `is_sample`.
+- `opportunity_stage_history`: append-only stage transition log (`from_stage_key`, `to_stage_key`, `reason`, `changed_by`, `changed_by_type`).
+- `activities`: unified account/deal timeline (`type`, `direction`, `summary`, `body`, `metadata`, `actor_type`, `occurred_at`). Existing `voice_calls` are merged dynamically on timeline read without duplicating records or exposing phone transcript text.
+- `tasks`: PostgreSQL task queue claimed via `FOR UPDATE SKIP LOCKED` (`task_type`, `status`, `due_at`, `idempotency_key` partial unique, `attempts`, `max_attempts`, `locked_at`, `locked_by`, `last_error`, `completed_at`).

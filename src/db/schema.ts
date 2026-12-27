@@ -1,5 +1,6 @@
 import { sql } from "drizzle-orm";
 import {
+  bigint,
   boolean,
   check,
   index,
@@ -959,4 +960,264 @@ export const voiceOptOuts = pgTable(
     ),
   ],
 );
+
+// === Problems 3-6 Shared Core (M1) ===
+
+export const policySettings = pgTable(
+  "policy_settings",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    key: text("key").notNull(),
+    mode: text("mode").notNull().default("autonomous"),
+    businessHoursStart: text("business_hours_start").notNull().default("09:00"),
+    businessHoursEnd: text("business_hours_end").notNull().default("18:00"),
+    businessDays: integer("business_days")
+      .array()
+      .notNull()
+      .default(sql`ARRAY[1,2,3,4,5,6]::integer[]`),
+    timezone: text("timezone").notNull().default("Asia/Kolkata"),
+    requireApprovalForExternal: boolean("require_approval_for_external")
+      .notNull()
+      .default(false),
+    updatedBy: uuid("updated_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("policy_settings_key_idx").on(table.key),
+    check(
+      "policy_settings_mode_check",
+      sql`${table.mode} IN ('autonomous', 'copilot')`,
+    ),
+  ],
+);
+
+export const pipelineStages = pgTable(
+  "pipeline_stages",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    key: text("key").notNull().unique("pipeline_stages_key_unique"),
+    name: text("name").notNull(),
+    position: integer("position").notNull(),
+    probability: integer("probability").notNull().default(0),
+    isWon: boolean("is_won").notNull().default(false),
+    isLost: boolean("is_lost").notNull().default(false),
+    allowedNextKeys: text("allowed_next_keys")
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
+    isSample: boolean("is_sample").notNull().default(true),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("pipeline_stages_position_idx").on(table.position),
+    check(
+      "pipeline_stages_probability_check",
+      sql`${table.probability} >= 0 AND ${table.probability} <= 100`,
+    ),
+  ],
+);
+
+export const opportunities = pgTable(
+  "opportunities",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    leadId: uuid("lead_id").references(() => leads.id, {
+      onDelete: "set null",
+    }),
+    facilityId: uuid("facility_id").references(() => facilities.id, {
+      onDelete: "set null",
+    }),
+    primaryContactId: uuid("primary_contact_id").references(() => contacts.id, {
+      onDelete: "set null",
+    }),
+    ownerId: uuid("owner_id").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    title: text("title").notNull(),
+    stageKey: text("stage_key")
+      .notNull()
+      .references(() => pipelineStages.key),
+    amountPaise: bigint("amount_paise", { mode: "number" }).notNull().default(0),
+    currency: text("currency").notNull().default("INR"),
+    region: text("region"),
+    expectedCloseDate: text("expected_close_date"),
+    nextAction: text("next_action"),
+    nextActionDueAt: timestamp("next_action_due_at", { withTimezone: true }),
+    lostReason: text("lost_reason"),
+    lastActivityAt: timestamp("last_activity_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    isSample: boolean("is_sample").notNull().default(true),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("opportunities_account_idx").on(table.accountId),
+    index("opportunities_stage_idx").on(table.stageKey),
+    index("opportunities_owner_idx").on(table.ownerId),
+    index("opportunities_lead_idx").on(table.leadId),
+    check("opportunities_amount_check", sql`${table.amountPaise} >= 0`),
+  ],
+);
+
+export const opportunityStageHistory = pgTable(
+  "opportunity_stage_history",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    opportunityId: uuid("opportunity_id")
+      .notNull()
+      .references(() => opportunities.id, { onDelete: "cascade" }),
+    fromStageKey: text("from_stage_key"),
+    toStageKey: text("to_stage_key").notNull(),
+    reason: text("reason").notNull(),
+    changedBy: uuid("changed_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    changedByType: text("changed_by_type").notNull().default("user"),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("opportunity_stage_history_opp_idx").on(
+      table.opportunityId,
+      table.createdAt,
+    ),
+    check(
+      "opportunity_stage_history_actor_check",
+      sql`${table.changedByType} IN ('user', 'system', 'agent')`,
+    ),
+  ],
+);
+
+export const activities = pgTable(
+  "activities",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    opportunityId: uuid("opportunity_id").references(() => opportunities.id, {
+      onDelete: "set null",
+    }),
+    contactId: uuid("contact_id").references(() => contacts.id, {
+      onDelete: "set null",
+    }),
+    type: text("type").notNull(),
+    direction: text("direction"),
+    summary: text("summary").notNull(),
+    body: text("body"),
+    metadata: jsonb("metadata").$type<Record<string, unknown>>(),
+    actorType: text("actor_type").notNull().default("user"),
+    actorId: uuid("actor_id"),
+    occurredAt: timestamp("occurred_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("activities_account_occurred_idx").on(
+      table.accountId,
+      table.occurredAt,
+    ),
+    index("activities_opportunity_idx").on(table.opportunityId),
+    check(
+      "activities_type_check",
+      sql`${table.type} IN ('note', 'call', 'email', 'whatsapp', 'web_chat', 'task', 'stage_change', 'demo', 'quote', 'order', 'payment', 'system')`,
+    ),
+    check(
+      "activities_direction_check",
+      sql`${table.direction} IS NULL OR ${table.direction} IN ('inbound', 'outbound', 'internal')`,
+    ),
+    check(
+      "activities_actor_type_check",
+      sql`${table.actorType} IN ('user', 'system', 'agent')`,
+    ),
+  ],
+);
+
+export const tasks = pgTable(
+  "tasks",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id").references(() => accounts.id, {
+      onDelete: "cascade",
+    }),
+    opportunityId: uuid("opportunity_id").references(() => opportunities.id, {
+      onDelete: "set null",
+    }),
+    contactId: uuid("contact_id").references(() => contacts.id, {
+      onDelete: "set null",
+    }),
+    taskType: text("task_type").notNull().default("follow_up"),
+    title: text("title").notNull(),
+    description: text("description"),
+    status: text("status").notNull().default("pending"),
+    dueAt: timestamp("due_at", { withTimezone: true }).notNull(),
+    assigneeId: uuid("assignee_id").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    idempotencyKey: text("idempotency_key"),
+    payload: jsonb("payload").$type<Record<string, unknown>>(),
+    attempts: integer("attempts").notNull().default(0),
+    maxAttempts: integer("max_attempts").notNull().default(3),
+    lockedAt: timestamp("locked_at", { withTimezone: true }),
+    lockedBy: text("locked_by"),
+    lastError: text("last_error"),
+    completedAt: timestamp("completed_at", { withTimezone: true }),
+    createdBy: uuid("created_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("tasks_idempotency_idx")
+      .on(table.idempotencyKey)
+      .where(sql`${table.idempotencyKey} IS NOT NULL`),
+    index("tasks_claim_idx").on(table.status, table.dueAt),
+    index("tasks_account_idx").on(table.accountId),
+    index("tasks_opportunity_idx").on(table.opportunityId),
+    check(
+      "tasks_type_check",
+      sql`${table.taskType} IN ('follow_up', 'callback', 'reminder', 'demo_prep', 'renewal', 'expansion', 'approval', 'other')`,
+    ),
+    check(
+      "tasks_status_check",
+      sql`${table.status} IN ('pending', 'queued', 'running', 'completed', 'cancelled', 'failed')`,
+    ),
+  ],
+);
+
 

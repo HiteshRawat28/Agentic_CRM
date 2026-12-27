@@ -98,3 +98,15 @@ There are no send, call or message endpoints.
 ## CSV columns
 Required: `company_name`. Optional: `website, cin, industry, sub_industry, city, state, facility_name, facility_address, contact_name, job_title, email, phone, source_note, source_url`.
 CSV values are unverified evidence until corroborated or accepted by a person.
+
+## Problems 3–6 Shared Core Endpoints (M1)
+All endpoints require session auth; state-changing endpoints require `X-CSRF-Token`.
+- `GET /api/v1/policy`, `PUT /api/v1/policy` — read/update shared Autonomous/Copilot mode and `Asia/Kolkata` business hours.
+- `GET /api/v1/pipeline-stages` — list ordered sample pipeline stages with `allowedNextKeys`.
+- `GET /api/v1/opportunities`, `POST /api/v1/opportunities` — list deals; create deal from `leadId` or `accountId` (money stored as integer `amountPaise`).
+- `GET /api/v1/opportunities/:id` — deal detail, stage history, activities, tasks, and `allowedNextStages`.
+- `POST /api/v1/opportunities/:id/stage` — move stage only if in `allowedNextKeys` (`409 INVALID_STATE` otherwise); requires `reason` (≥ 3 chars).
+- `GET /api/v1/accounts/:id/timeline` — unified timeline merging `activities` and existing `voice_calls` (phone transcript text omitted).
+- `POST /api/v1/accounts/:id/activities` — add internal note or manual timeline activity.
+- `GET /api/v1/tasks`, `POST /api/v1/tasks` — list and create Postgres-queued tasks.
+- `POST /api/v1/tasks/:id/status` — mark task `completed` or `cancelled`.
