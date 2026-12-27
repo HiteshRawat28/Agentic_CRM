@@ -32,6 +32,7 @@ export interface TokenClientLike {
 
 export async function mintGeminiLiveToken(input: {
   apiKey: string;
+  basePrompt?: string;
   accountName: string;
   industry: string;
   contactName: string;
@@ -50,9 +51,11 @@ export async function mintGeminiLiveToken(input: {
     }) as unknown as TokenClientLike);
 
   const systemInstruction = buildCallSystemInstruction({
+    basePrompt: input.basePrompt,
     accountName: input.accountName,
     industry: input.industry,
     contactName: input.contactName,
+    channel: "browser",
   });
 
   // Lock model, systemInstruction, modalities, transcription, and tools into the ephemeral token.

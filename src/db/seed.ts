@@ -1,8 +1,12 @@
 import "dotenv/config";
 import { eq } from "drizzle-orm";
 import { getDb, getPool } from "./index";
-import { ruleSets, users } from "./schema";
+import { ruleSets, users, voiceAgentSettings } from "./schema";
 import { envSchema } from "../lib/env";
+import {
+  DEFAULT_ASHA_SYSTEM_PROMPT,
+  VOICE_SETTINGS_DEFAULT_KEY,
+} from "../server/modules/calls/config";
 import { DEFAULT_RULE_SET_V0 } from "../server/modules/qualification/rules";
 
 const DEMO_PASSWORD_SENTINEL = "!env-auth";
@@ -72,6 +76,23 @@ async function seed() {
     console.log(`Seeded active rule_set ${DEFAULT_RULE_SET_V0.version}.`);
   } else {
     console.log(`rule_set ${DEFAULT_RULE_SET_V0.version} already exists.`);
+  }
+
+  // Seed default shared Asha voice agent system prompt idempotently.
+  const existingVoiceSettings = await db
+    .select({ id: voiceAgentSettings.id })
+    .from(voiceAgentSettings)
+    .where(eq(voiceAgentSettings.key, VOICE_SETTINGS_DEFAULT_KEY))
+    .limit(1);
+
+  if (existingVoiceSettings.length === 0) {
+    await db.insert(voiceAgentSettings).values({
+      key: VOICE_SETTINGS_DEFAULT_KEY,
+      systemPrompt: DEFAULT_ASHA_SYSTEM_PROMPT,
+    });
+    console.log("Seeded default voice_agent_settings ('Asha' prompt).");
+  } else {
+    console.log("voice_agent_settings default prompt already exists.");
   }
 }
 

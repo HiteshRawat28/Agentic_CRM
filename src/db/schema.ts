@@ -792,3 +792,171 @@ export const imports = pgTable(
     ),
   ],
 );
+
+export const voiceAgentSettings = pgTable(
+  "voice_agent_settings",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    key: text("key").notNull(),
+    systemPrompt: text("system_prompt").notNull(),
+    updatedBy: uuid("updated_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [uniqueIndex("voice_agent_settings_key_idx").on(table.key)],
+);
+
+export const voiceCalls = pgTable(
+  "voice_calls",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    contactName: text("contact_name").notNull(),
+    contactNameNormalized: text("contact_name_normalized").notNull(),
+    phoneE164: text("phone_e164"),
+    channel: text("channel").notNull(),
+    status: text("status").notNull().default("active"),
+    summary: text("summary"),
+    endedReason: text("ended_reason"),
+    provider: text("provider").notNull(),
+    externalCallSid: text("external_call_sid"),
+    turnCount: integer("turn_count").notNull().default(0),
+    createdBy: uuid("created_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    startedAt: timestamp("started_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    endedAt: timestamp("ended_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("voice_calls_account_idx").on(table.accountId),
+    index("voice_calls_started_at_idx").on(table.startedAt),
+    uniqueIndex("voice_calls_external_sid_idx")
+      .on(table.externalCallSid)
+      .where(sql`${table.externalCallSid} IS NOT NULL`),
+    check(
+      "voice_calls_channel_check",
+      sql`${table.channel} IN ('browser', 'phone')`,
+    ),
+    check(
+      "voice_calls_status_check",
+      sql`${table.status} IN ('active', 'completed', 'failed', 'opted_out', 'transfer_requested')`,
+    ),
+    check(
+      "voice_calls_provider_check",
+      sql`${table.provider} IN ('gemini_live', 'twilio_gather')`,
+    ),
+  ],
+);
+
+export const voiceCallTranscripts = pgTable(
+  "voice_call_transcripts",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    callId: uuid("call_id")
+      .notNull()
+      .references(() => voiceCalls.id, { onDelete: "cascade" }),
+    speaker: text("speaker").notNull(),
+    text: text("text").notNull(),
+    sequence: integer("sequence").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("voice_call_transcripts_call_seq_idx").on(
+      table.callId,
+      table.sequence,
+    ),
+    check(
+      "voice_call_transcripts_speaker_check",
+      sql`${table.speaker} IN ('user', 'assistant', 'system')`,
+    ),
+  ],
+);
+
+export const voiceCallInsights = pgTable(
+  "voice_call_insights",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    callId: uuid("call_id")
+      .notNull()
+      .references(() => voiceCalls.id, { onDelete: "cascade" }),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    category: text("category").notNull(),
+    note: text("note").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("voice_call_insights_call_idx").on(table.callId),
+    index("voice_call_insights_account_idx").on(table.accountId),
+    check(
+      "voice_call_insights_category_check",
+      sql`${table.category} IN ('machine', 'downtime', 'monitoring', 'maintenance_pain', 'next_step', 'other')`,
+    ),
+  ],
+);
+
+export const voiceOptOuts = pgTable(
+  "voice_opt_outs",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id").references(() => accounts.id, {
+      onDelete: "cascade",
+    }),
+    contactNameNormalized: text("contact_name_normalized"),
+    phoneE164: text("phone_e164"),
+    channel: text("channel").notNull().default("all"),
+    reason: text("reason").notNull(),
+    sourceCallId: uuid("source_call_id").references(() => voiceCalls.id, {
+      onDelete: "set null",
+    }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("voice_opt_outs_account_contact_idx").on(
+      table.accountId,
+      table.contactNameNormalized,
+    ),
+    index("voice_opt_outs_phone_idx").on(table.phoneE164),
+    check(
+      "voice_opt_outs_channel_check",
+      sql`${table.channel} IN ('browser', 'phone', 'all')`,
+    ),
+    check(
+      "voice_opt_outs_target_check",
+      sql`${table.phoneE164} IS NOT NULL OR (${table.accountId} IS NOT NULL AND ${table.contactNameNormalized} IS NOT NULL)`,
+    ),
+  ],
+);
+

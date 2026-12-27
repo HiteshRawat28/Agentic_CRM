@@ -4,6 +4,15 @@ import { accounts } from "@/db/schema";
 import { requireSession } from "@/lib/campaigns-api";
 import { jsonData, jsonError } from "@/lib/http";
 import { callTokenRequestSchema } from "@/lib/schemas/calls";
+import {
+  createAuditRepository,
+  createAuditService,
+} from "@/server/modules/audit/service";
+import {
+  createBrowserCallRecord,
+  findActiveOptOut,
+} from "@/server/modules/calls/service";
+import { getVoiceAgentSettings } from "@/server/modules/calls/settings";
 import { mintGeminiLiveToken } from "@/server/modules/calls/token";
 
 export const dynamic = "force-dynamic";
@@ -59,15 +68,40 @@ export async function POST(request: Request) {
       return jsonError("NOT_FOUND", "Selected account not found", 404);
     }
 
+    // Enforce opt-out blocking BEFORE minting an ephemeral token.
+    const optOut = await findActiveOptOut(db, {
+      accountId: account.id,
+      contactName: parsed.data.contactName,
+    });
+    if (optOut) {
+      return jsonError(
+        "CONFLICT",
+        `This contact has opted out and cannot be called again (${optOut.reason}).`,
+        409,
+      );
+    }
+
+    const settings = await getVoiceAgentSettings(db);
+
     const minted = await mintGeminiLiveToken({
       apiKey,
+      basePrompt: settings.systemPrompt,
       accountName: account.displayName,
       industry: account.industry,
       contactName: parsed.data.contactName,
     });
 
+    const audit = createAuditService(createAuditRepository(db));
+    const call = await createBrowserCallRecord(db, audit, {
+      accountId: account.id,
+      contactName: parsed.data.contactName,
+      createdBy: auth.session.user.id,
+    });
+
     return jsonData({
       ...minted,
+      callId: call.id,
+      startedAt: call.startedAt,
       account: {
         id: account.id,
         displayName: account.displayName,
