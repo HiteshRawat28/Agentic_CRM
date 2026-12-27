@@ -168,3 +168,8 @@ sequenceDiagram
 - **Separate PO & Sales Order:** `buyer_pos` and `sales_orders` are distinct records.
 - **Mock & partial payments:** `recordMockPayment` is idempotent and accurately sets `unpaid` / `partially_paid` / `paid`.
 - **Delivery handoff:** sets `delivery_status='handed_off'` and idempotently schedules expansion (+90 d) and renewal (+330 d) tasks.
+
+## 14. Problem 6: Pipeline & Weighted Forecast (M5)
+- **Rule-based stage advancement:** `resolveRuleTargetStage` maps explicit events (`demo_booked`, `quote_created`, `buyer_accepted`, `order_paid`) to allowed transitions only.
+- **Stalled deal flags:** open deals are flagged if missing `next_action`, overdue `next_action_due_at`, or `> 7` days since `last_activity_at`.
+- **Weighted forecast:** deterministic integer-paise calculation (`Math.round(amountPaise * probability / 100)`) grouped by stage, owner, region, and close month, always labelled `"rule-based estimate"`.

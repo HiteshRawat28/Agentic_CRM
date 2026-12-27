@@ -19,6 +19,7 @@ import {
   Receipt,
   Search,
   ShieldCheck,
+  TrendingUp,
 } from "lucide-react";
 
 const NAV_ITEMS = [
@@ -28,6 +29,7 @@ const NAV_ITEMS = [
   { href: "/leads", label: "Leads", icon: Building2 },
   { href: "/inbox", label: "Inbox", icon: MessageSquare },
   { href: "/demos", label: "Demos", icon: Calendar },
+  { href: "/pipeline", label: "Pipeline", icon: TrendingUp },
   { href: "/opportunities", label: "Deals", icon: Briefcase },
   { href: "/quotes", label: "Quotes", icon: FileText },
   { href: "/orders", label: "Orders", icon: Receipt },

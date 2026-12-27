@@ -7,6 +7,8 @@ import {
   createDashboardService,
   type LeadIntelligenceCounts,
 } from "@/server/modules/dashboard/service";
+import { getUnifiedRevenueDashboard } from "@/server/modules/pipeline/forecast";
+import { formatPaiseInr } from "@/server/modules/policy/service";
 
 export const dynamic = "force-dynamic";
 
@@ -62,9 +64,14 @@ export default async function DashboardPage() {
   if (!session) redirect("/login");
 
   let counts: LeadIntelligenceCounts | null = null;
+  let rev: Awaited<ReturnType<typeof getUnifiedRevenueDashboard>> | null = null;
   let loadError = false;
   try {
-    counts = await createDashboardService({ db: getDb() }).getCounts();
+    const db = getDb();
+    [counts, rev] = await Promise.all([
+      createDashboardService({ db }).getCounts(),
+      getUnifiedRevenueDashboard(db),
+    ]);
   } catch {
     loadError = true;
   }
@@ -116,6 +123,54 @@ export default async function DashboardPage() {
         </div>
       ) : (
         <>
+          {rev ? (
+            <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-sm font-semibold text-slate-900">
+                  Full-Funnel Overview (Problems 1–6)
+                </h2>
+                <Link href="/pipeline" className="text-xs font-medium text-blue-700 hover:underline">
+                  Open Pipeline &amp; Forecast
+                </Link>
+              </div>
+              <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-6 text-xs">
+                <Link href="/leads" className="rounded-lg border border-slate-200 p-3 hover:bg-slate-50">
+                  <div className="text-slate-500">Leads</div>
+                  <div className="mt-1 text-lg font-semibold text-slate-900">{rev.leads}</div>
+                </Link>
+                <Link href="/calls" className="rounded-lg border border-slate-200 p-3 hover:bg-slate-50">
+                  <div className="text-slate-500">Calls</div>
+                  <div className="mt-1 text-lg font-semibold text-slate-900">{rev.calls}</div>
+                </Link>
+                <Link href="/inbox" className="rounded-lg border border-slate-200 p-3 hover:bg-slate-50">
+                  <div className="text-slate-500">Customer Replies</div>
+                  <div className="mt-1 text-lg font-semibold text-slate-900">{rev.replies}</div>
+                  {rev.escalatedConversations > 0 ? (
+                    <div className="text-[10px] text-rose-700">{rev.escalatedConversations} escalated</div>
+                  ) : null}
+                </Link>
+                <Link href="/demos" className="rounded-lg border border-slate-200 p-3 hover:bg-slate-50">
+                  <div className="text-slate-500">Demos (Mock)</div>
+                  <div className="mt-1 text-lg font-semibold text-slate-900">{rev.demos.total}</div>
+                  <div className="text-[10px] text-slate-500">{rev.demos.booked} booked · {rev.demos.missed} missed</div>
+                </Link>
+                <Link href="/orders" className="rounded-lg border border-slate-200 p-3 hover:bg-slate-50">
+                  <div className="text-slate-500">Orders / POs</div>
+                  <div className="mt-1 text-lg font-semibold text-slate-900">{rev.orders.salesOrders}</div>
+                  <div className="text-[10px] text-slate-500">{rev.orders.buyerPos} buyer POs</div>
+                </Link>
+                <Link href="/pipeline" className="rounded-lg border border-blue-200 bg-blue-50 p-3 hover:bg-blue-100">
+                  <div className="text-blue-900">Collected / Forecast</div>
+                  <div className="mt-1 text-sm font-semibold text-blue-950">
+                    {formatPaiseInr(rev.revenue.collectedPaise)}
+                  </div>
+                  <div className="text-[10px] text-blue-800">
+                    Est: {formatPaiseInr(rev.forecast.totalWeightedPaise)} ({rev.forecast.label})
+                  </div>
+                </Link>
+              </div>
+            </section>
+          ) : null}
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             <StatCard
               label="Discovered Companies"

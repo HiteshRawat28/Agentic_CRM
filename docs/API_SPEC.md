@@ -141,3 +141,8 @@ Authenticated unless noted; CSRF required on authenticated writes. Zero real ema
 - `GET/POST /api/v1/orders` — list and create separate `buyer_pos` (`kind='buyer_po'`) and `sales_orders` (`kind='sales_order'`).
 - `POST /api/v1/orders/:id/payments` — idempotent mock payment updating `paid_paise` and `payment_status` (`unpaid|partially_paid|paid`).
 - `POST /api/v1/orders/:id/handoff` — hand off to delivery and idempotently create expansion (+90d) and renewal (+330d) tasks.
+
+## Problem 6: Pipeline & Forecast Endpoints (M5)
+- `GET /api/v1/pipeline` — stages, enriched deals (`weightedPaise`, `isStalled`, `stalledReasons`), and weighted forecast (`label: "rule-based estimate"`) by stage, owner, region, and month.
+- `POST /api/v1/opportunities/:id/owner` — reassign owner with required reason; writes `opportunity_owner_history` + activity in one transaction.
+- `GET /api/v1/dashboard/revenue` — unified counts across Leads, Calls, Replies, Demos, Orders, POs, Revenue (ordered/collected/outstanding paise), and weighted forecast.

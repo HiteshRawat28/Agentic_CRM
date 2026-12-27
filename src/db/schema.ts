@@ -1683,6 +1683,41 @@ export const payments = pgTable(
   ],
 );
 
+// === Problem 6: Pipeline Owner History (M5) ===
+
+export const opportunityOwnerHistory = pgTable(
+  "opportunity_owner_history",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    opportunityId: uuid("opportunity_id")
+      .notNull()
+      .references(() => opportunities.id, { onDelete: "cascade" }),
+    fromOwnerId: uuid("from_owner_id").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    toOwnerId: uuid("to_owner_id").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    reason: text("reason").notNull(),
+    changedBy: uuid("changed_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("opportunity_owner_history_opp_idx").on(
+      table.opportunityId,
+      table.createdAt,
+    ),
+  ],
+);
+
+
 
 
 

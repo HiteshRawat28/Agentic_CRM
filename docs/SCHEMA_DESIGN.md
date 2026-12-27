@@ -121,3 +121,6 @@ conversations, messages, calls, tasks, meetings, opportunities, quotes, orders, 
 - `buyer_pos`: separate record for customer purchase orders (`po_number`, `quote_id`, `quote_version_id`, `amount_paise`, `status`).
 - `sales_orders`: separate internal order record (`order_number` UNIQUE, `quote_version_id`, optional `buyer_po_id`, `total_paise`, `paid_paise`, `payment_status`, `delivery_status`, `renewal_due_at`).
 - `payments`: mock payment ledger (`idempotency_key` UNIQUE, `amount_paise`, `method`, `status`, `reference`, `is_mock`).
+
+## Problem 6: Pipeline Owner History (M5 — `0010_low_la_nuit.sql`)
+- `opportunity_owner_history`: `opportunity_id`, `from_owner_id`, `to_owner_id`, `reason`, `changed_by`, `created_at`.
