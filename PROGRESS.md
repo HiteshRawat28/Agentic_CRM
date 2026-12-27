@@ -1,39 +1,30 @@
 # Progress
 
-**Current milestone:** Problem 2 free-tier voice agent (Decision 0004) — **Part A & Part C structure complete locally (Neon migrated & verified)**; stopping for testing before Part B
-**Live link:** https://agentic-crm-nu.vercel.app/calls
+**Current milestone:** Problems 3–6 on branch `problems-3-6` (Decision 0005) — **M0: Inspect complete**; waiting for `"continue"` and DB migration decision before M1
+**Live link (main branch, untouched):** https://agentic-crm-nu.vercel.app
 
 ## Done
-- **Problem 1 Fast Build (Milestones 1–7)** (`9a14c13`..`caf999c`): complete and pushed to `origin/main`.
-- **Decision 0003 & SDK setup** (`18c6b95`): recorded replacement of decision 0002 (local LiveKit stack) for the demo, updated `AGENTS.md`, installed `@google/genai@3.12.0`.
-- **Step B — Browser-to-Google Live voice exchange (preview)** (`aacf28a`): ephemeral token route, `gemini-3.8-live` (`v1beta`), WebAudio capture/playback, `/calls` UI.
-- **Decision 0004 — Free-tier voice agent & Twilio trial docs** (`a16d77f`): verified official Twilio trial docs (`how-to-use-your-free-trial-account.md`, `try-out-voice.md` updated 2026-09-25), updated `AGENTS.md` to enforce `DEMO_CALL_ALLOWLIST`, updated `.env.example`.
-- **Part A & Part C structure — Postgres persistence, shared "Asha" prompt settings, opt-out blocking, phone transcript gating** (commit below):
-  - Migration `0005_sloppy_joseph.sql` applied to Neon: `voice_agent_settings`, `voice_calls`, `voice_call_transcripts`, `voice_call_insights`, `voice_opt_outs`.
-  - `src/db/seed.ts`: idempotently seeds the exact approved `"Asha"` system prompt in `voice_agent_settings`.
-  - `src/server/modules/calls/`: `config.ts` (exact `"Asha"` prompt, context sanitization, `PHONE_TRANSCRIPT_UPGRADE_MESSAGE`), `settings.ts`, `service.ts` (opt-out lookup, call create/complete, tool persistence with honest simulated `requestTransfer`, N+1-free call history, server-side phone transcript hiding), `token.ts`.
-  - API routes: `GET /api/v1/calls`, `GET/PUT /api/v1/calls/settings`, updated `POST /api/v1/calls/token` (blocks opted-out contacts **before** minting token, reads shared prompt from DB, creates `voice_calls` row), `GET /api/v1/calls/[id]`, `POST /api/v1/calls/[id]/tools`, `POST /api/v1/calls/[id]/complete`.
-  - UI pages: updated `/calls` (`DEMO: NO PHONE CALL PLACED`, live tool persistence, summary save, Call History & Opted-Out Contacts), new `/calls/settings` (editable single shared `"Asha"` prompt with Reset to Default & audit log), new `/calls/[id]` (browser transcript shown; phone calls show exact message `"Phone call transcripts will be available with an upgraded Twilio account."`).
-  - Verified: `pnpm typecheck`, `pnpm lint`, `pnpm test` (**11 files, 41/41**), `pnpm build`, and targeted Neon DB integration smoke test (`NEON_INTEGRATION_OK`, synthetic rows cleaned up).
-- **Part B probe — Twilio trial outbound webhook test (uses Vercel env vars)** (commit below):
-  - `src/server/modules/calls/twilio.ts`: strict E.164 `DEMO_CALL_ALLOWLIST` parser, constant-time `X-Twilio-Signature` HMAC-SHA1 validator, and `runTwilioWebhookProbe`.
-  - `POST /api/v1/calls/twilio-probe`: session + CSRF protected, checks `DEMO_CALL_ALLOWLIST` (`403`) and `voice_opt_outs` (`409`), places **one** probe call pointing to `/api/v1/calls/twilio-probe/twiml`, returns only sanitized HTTP status/code/message.
-  - `POST /api/v1/calls/twilio-probe/twiml`: validates `X-Twilio-Signature`, returns static `<Say>` + `<Hangup/>` (no `<Stream>`, `<ConversationRelay>`, or `<Gather>`).
-  - `TwilioProbeCard` on `/calls`: lets the user run the probe using Vercel server env vars with no local `.env` secrets required.
-  - Verified: `pnpm typecheck`, `pnpm lint`, `pnpm test` (**12 files, 44/44**), `pnpm build`.
+- **Problem 1 Fast Build (Milestones 1–7)** (`9a14c13`..`caf999c`): complete and deployed on `main`.
+  - Auth/users/sessions/audit (`0000`), campaigns + `discovery_jobs` (`FOR UPDATE SKIP LOCKED`) + mock Apollo + dedup (`0001`), facilities/evidence/rule_sets `v0`/leads/assessments + mock Exa & LLM (`0002`, 90/90 ground truth), contacts + mock Hunter email verification (`0003`), review queue with required reasons & overrides (`0005`/M5), RFC-4180 CSV import (`0004`, 19/19 rows), dashboard + safety checks (M7).
+- **Problem 2 voice demo (Decisions 0003 & 0004)** (`18c6b95`..`bcc7c4d`):
+  - Browser Gemini Live (`gemini-3.8-live`, `v1beta`) with locked ephemeral tokens, shared editable `"Asha"` prompt (`/calls/settings`), Postgres persistence (`0005_sloppy_joseph.sql`), opt-out blocking before minting tokens, phone transcript gating (`"Phone call transcripts will be available with an upgraded Twilio account."`), and allowlisted Twilio trial outbound webhook probe (`bcc7c4d`, not yet pushed to `origin/main`).
+- **Problems 3–6 M0 — Inspect & scope approval** (branch `problems-3-6`, commit below):
+  - Created branch `problems-3-6` from `bcc7c4d` so `main` stays stable.
+  - Committed `docs/PHASES_PROBLEMS_3_6.md` and recorded `docs/decisions/0005-problems-3-6-mock-providers.md`.
+  - Updated `AGENTS.md` to approve Problems 3–6 with mock providers only.
+  - Completed codebase gap audit for M1–M6 (zero DB migrations run in M0).
 
 ## In progress
-- **Waiting for user to push & click `Run Webhook Probe` on `/calls`**, then share the exact Twilio HTTP status/code so we can confirm whether Part B can use a custom outbound webhook `Url`.
+- Waiting for user confirmation (`"continue"`) and decision on whether to apply M1–M5 migrations to the shared Neon `DATABASE_URL` or provide a separate Neon branch URL for `problems-3-6`.
 
 ## Next step
-- **Part B decision (after probe result):**
-  - If accepted (`201`): build turn-based `<Gather speech>` (`en-IN`) → Gemini free-tier text model → `<Say>` (≤ 5 s reply, ≤ 6 exchanges, `X-Twilio-Signature`, `DEMO_CALL_ALLOWLIST`, `voice_opt_outs`, shared **Asha** prompt, phone transcripts hidden behind upgrade message).
-  - If rejected (`400`): record exact error in `docs/decisions/0004` and propose closest free alternative before coding.
+- **M1 (Shared core):** `activities`, `tasks` (`FOR UPDATE SKIP LOCKED`), `opportunities`, `pipeline_stages`, `opportunity_stage_history`, shared `policy` service (mode/opt-out/business hours/approval), and account timeline page including existing `voice_calls`.
 
 ## Known problems
-- GitHub HTTPS push prompts for credentials in this non-interactive shell; user must run `git push`.
-- `GEMINI_API_KEY`, `TWILIO_*`, and `DEMO_CALL_ALLOWLIST` are not set in local `.env` yet (must be set in Vercel for live calls).
-- Live spoken audio exchange on Vercel has not yet been tested end-to-end (waiting for `GEMINI_API_KEY` + `git push`).
+- Branch `problems-3-6` and `main` currently share one Neon `DATABASE_URL` in `.env` — **must confirm with user before applying M1 migration**.
+- `bcc7c4d` (Twilio webhook probe) is local on `main` and `problems-3-6` (not yet pushed to GitHub; user pushes manually).
+- `GEMINI_API_KEY`, `TWILIO_*`, and `DEMO_CALL_ALLOWLIST` are configured in Vercel per user, not in local `.env`.
+- Note: `tests/safety.test.ts` blocks `send|whatsapp|sms|outreach` filenames in `src/app/api`; future mock endpoints in M2 must stay visibly mock-only and keep real outbound sending impossible.
 
 ## How to run and test
 ```bash
