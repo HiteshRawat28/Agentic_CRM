@@ -1,6 +1,6 @@
 # Progress
 
-**Current milestone:** Problems 3–6 on branch `problems-3-6` (Decision 0005) — **M5: Problem 6 (Pipeline & Forecast) complete** (migrated on isolated Neon branch); waiting for `"continue"` before M6 (final Demo Pass)
+**Current milestone:** Problems 3–6 on branch `problems-3-6` (Decision 0005) — **ALL milestones M0–M6 complete locally** (migrated & demo-seeded on isolated Neon branch `problems-3-6`)
 **Live link (main branch, untouched):** https://agentic-crm-nu.vercel.app
 
 ## Done
@@ -11,19 +11,17 @@
 - **Problems 3–6 M2 — Problem 3: Conversations & Inbox** (`5dec71a`): migration `0007_whole_smiling_tiger.sql`, `/inbox`, `/inbox/[id]`, `/chat/[token]`.
 - **Problems 3–6 M3 — Problem 4: Follow-ups & Demos** (`2f213af`): migration `0008_living_strong_guy.sql`, task processor, daily cron `vercel.json`, `/demos`.
 - **Problems 3–6 M4 — Problem 5: Quotes to Renewal** (`0167f7f`): migration `0009_complex_fabian_cortez.sql`, `/quotes`, `/quotes/[id]`, `/orders`, `/q/[token]`.
-- **Problems 3–6 M5 — Problem 6: Pipeline & Forecast** (branch `problems-3-6`, commit below):
-  - Migration `0010_low_la_nuit.sql` applied on isolated Neon branch: `opportunity_owner_history`.
-  - Pure server module `src/server/modules/pipeline/forecast.ts`: rule-based stalled flags (missing/overdue next action or `>7d` inactivity), hand-verified integer-paise weighted forecast (`"rule-based estimate"`) by stage/owner/region/month, `resolveRuleTargetStage` / `advanceOpportunityByRule`, `reassignOpportunityOwner`, `getUnifiedRevenueDashboard`.
-  - APIs: `GET /api/v1/pipeline`, `POST /api/v1/opportunities/[id]/owner`, `GET /api/v1/dashboard/revenue`.
-  - UI: `/pipeline` (Columns + Table views with allowed stage selector, zero drag library, stalled badges, Owner/Region/Month forecast tables labelled `"rule-based estimate"`), updated `/dashboard` (Full-Funnel Overview across Leads, Calls, Replies, Demos, Orders, Revenue, Forecast), sidebar link.
-  - Docs extended: `docs/SCHEMA_DESIGN.md`, `docs/API_SPEC.md`, `docs/FLOWS.md`.
-  - Tests & checks: `tests/pipeline-forecast.test.ts` (hand-worked totals), read-only Neon check (`M5_NEON_READ_OK`), `typecheck`, `lint`, `test` (17 files, 61/61), `build`.
+- **Problems 3–6 M5 — Problem 6: Pipeline & Forecast** (`f13510d`): migration `0010_low_la_nuit.sql`, `/pipeline`, full-funnel `/dashboard`.
+- **Problems 3–6 M6 — Demo pass** (branch `problems-3-6`, commit below):
+  - `src/db/seed-demo-story.ts` (`pnpm db:seed:demo`): idempotent end-to-end story (Aravali Ispat lead → Asha browser call → Mock WhatsApp thread → completed mock demo → accepted quote `QT-DEMO-2026-0001` ₹5,01,500 → separate Buyer PO `PO-ARA-2026-101` → Sales Order `SO-DEMO-2026-0001` → partial mock payment ₹2,00,000 → `Negotiation / PO`, plus a stalled Vindhya Ispat deal, due follow-up, expansion +90 d & renewal +330 d tasks). Verified idempotent on 2× run (`DEMO_SEED_IDEMPOTENT_OK`).
+  - `docs/DEMO_GUIDE_P3_6.md`: complete walkthrough, mocked/sample parts table, Vercel Preview deployment steps, and open questions for OSWAR Teck.
+  - Final verification: `pnpm typecheck`, `pnpm lint`, `pnpm test` (**17 files, 61/61**), `pnpm build`.
 
 ## In progress
-- Waiting for user confirmation (`"continue"`) before starting **M6 (Demo pass: end-to-end seed story, demo guide & list of mocked parts)**.
+- **Complete on branch `problems-3-6`** — ready for your local walkthrough, optional Vercel Preview deployment, and future merge to `main` (only after applying migrations `0006`–`0010` to production DB).
 
 ## Next step
-- **M6 (Demo pass):** idempotent seed script for one complete end-to-end story (lead → call → message → demo → quote → order → partial payment → pipeline/forecast), `docs/DEMO_GUIDE_P3_6.md`, and complete list of mocked parts.
+- Follow `docs/DEMO_GUIDE_P3_6.md` to walk through the seeded end-to-end story locally or deploy a Vercel Preview for `problems-3-6`.
 
 ## Known problems
 - Local `.env` points to isolated Neon branch `problems-3-6` (Vercel Preview does not have this branch URL yet).
