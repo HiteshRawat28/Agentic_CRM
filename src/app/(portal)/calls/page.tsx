@@ -1,11 +1,13 @@
 import { isNull } from "drizzle-orm";
 import { redirect } from "next/navigation";
 import { CallsClient } from "@/components/calls-client";
+import { TwilioProbeCard } from "@/components/twilio-probe-card";
 import { getDb } from "@/db";
 import { accounts } from "@/db/schema";
 import { getCurrentSession } from "@/lib/auth-session";
 import { listCalls, listOptOuts } from "@/server/modules/calls/service";
 import { getVoiceAgentSettings } from "@/server/modules/calls/settings";
+import { parseDemoCallAllowlist } from "@/server/modules/calls/twilio";
 
 export const dynamic = "force-dynamic";
 
@@ -31,6 +33,15 @@ export default async function CallsPage() {
       getVoiceAgentSettings(db),
     ]);
 
+  const twilioConfigured = Boolean(
+    process.env.TWILIO_ACCOUNT_SID?.trim() &&
+      process.env.TWILIO_AUTH_TOKEN?.trim() &&
+      process.env.TWILIO_PHONE_NUMBER?.trim(),
+  );
+  const allowlistNumbers = Array.from(
+    parseDemoCallAllowlist(process.env.DEMO_CALL_ALLOWLIST),
+  );
+
   return (
     <div className="space-y-6">
       <header>
@@ -51,6 +62,11 @@ export default async function CallsPage() {
         csrfToken={session.csrfToken}
         geminiConfigured={Boolean(process.env.GEMINI_API_KEY?.trim())}
         isDefaultPrompt={settings.isDefault}
+      />
+      <TwilioProbeCard
+        csrfToken={session.csrfToken}
+        twilioConfigured={twilioConfigured}
+        allowlistNumbers={allowlistNumbers}
       />
     </div>
   );

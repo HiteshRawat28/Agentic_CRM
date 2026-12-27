@@ -15,12 +15,20 @@
   - API routes: `GET /api/v1/calls`, `GET/PUT /api/v1/calls/settings`, updated `POST /api/v1/calls/token` (blocks opted-out contacts **before** minting token, reads shared prompt from DB, creates `voice_calls` row), `GET /api/v1/calls/[id]`, `POST /api/v1/calls/[id]/tools`, `POST /api/v1/calls/[id]/complete`.
   - UI pages: updated `/calls` (`DEMO: NO PHONE CALL PLACED`, live tool persistence, summary save, Call History & Opted-Out Contacts), new `/calls/settings` (editable single shared `"Asha"` prompt with Reset to Default & audit log), new `/calls/[id]` (browser transcript shown; phone calls show exact message `"Phone call transcripts will be available with an upgraded Twilio account."`).
   - Verified: `pnpm typecheck`, `pnpm lint`, `pnpm test` (**11 files, 41/41**), `pnpm build`, and targeted Neon DB integration smoke test (`NEON_INTEGRATION_OK`, synthetic rows cleaned up).
+- **Part B probe — Twilio trial outbound webhook test (uses Vercel env vars)** (commit below):
+  - `src/server/modules/calls/twilio.ts`: strict E.164 `DEMO_CALL_ALLOWLIST` parser, constant-time `X-Twilio-Signature` HMAC-SHA1 validator, and `runTwilioWebhookProbe`.
+  - `POST /api/v1/calls/twilio-probe`: session + CSRF protected, checks `DEMO_CALL_ALLOWLIST` (`403`) and `voice_opt_outs` (`409`), places **one** probe call pointing to `/api/v1/calls/twilio-probe/twiml`, returns only sanitized HTTP status/code/message.
+  - `POST /api/v1/calls/twilio-probe/twiml`: validates `X-Twilio-Signature`, returns static `<Say>` + `<Hangup/>` (no `<Stream>`, `<ConversationRelay>`, or `<Gather>`).
+  - `TwilioProbeCard` on `/calls`: lets the user run the probe using Vercel server env vars with no local `.env` secrets required.
+  - Verified: `pnpm typecheck`, `pnpm lint`, `pnpm test` (**12 files, 44/44**), `pnpm build`.
 
 ## In progress
-- **Waiting for user testing of Part A** on Vercel (`https://agentic-crm-nu.vercel.app/calls` and `/calls/settings`).
+- **Waiting for user to push & click `Run Webhook Probe` on `/calls`**, then share the exact Twilio HTTP status/code so we can confirm whether Part B can use a custom outbound webhook `Url`.
 
 ## Next step
-- **Part B (gated):** once user shares Twilio trial availability / sets `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_PHONE_NUMBER`, and `DEMO_CALL_ALLOWLIST` (Verified Caller ID), run a single minimal test to check whether Twilio trial outbound `POST /Calls` accepts our own webhook `Url`, report the exact result, and stop before building the turn-based `<Gather speech>` (`en-IN`) → Gemini → `<Say>` handler.
+- **Part B decision (after probe result):**
+  - If accepted (`201`): build turn-based `<Gather speech>` (`en-IN`) → Gemini free-tier text model → `<Say>` (≤ 5 s reply, ≤ 6 exchanges, `X-Twilio-Signature`, `DEMO_CALL_ALLOWLIST`, `voice_opt_outs`, shared **Asha** prompt, phone transcripts hidden behind upgrade message).
+  - If rejected (`400`): record exact error in `docs/decisions/0004` and propose closest free alternative before coding.
 
 ## Known problems
 - GitHub HTTPS push prompts for credentials in this non-interactive shell; user must run `git push`.
