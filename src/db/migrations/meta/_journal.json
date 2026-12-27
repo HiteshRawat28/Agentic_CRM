@@ -57,6 +57,13 @@
       "when": 1798354555229,
       "tag": "0007_whole_smiling_tiger",
       "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1798354835230,
+      "tag": "0008_living_strong_guy",
+      "breakpoints": true
     }
   ]
 }

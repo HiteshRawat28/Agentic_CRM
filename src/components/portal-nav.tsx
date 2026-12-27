@@ -6,6 +6,7 @@ import { useState } from "react";
 import {
   Briefcase,
   Building2,
+  Calendar,
   CheckSquare,
   ClipboardCheck,
   Factory,
@@ -24,6 +25,7 @@ const NAV_ITEMS = [
   { href: "/plants", label: "Ranked Plants", icon: Factory },
   { href: "/leads", label: "Leads", icon: Building2 },
   { href: "/inbox", label: "Inbox", icon: MessageSquare },
+  { href: "/demos", label: "Demos", icon: Calendar },
   { href: "/opportunities", label: "Deals", icon: Briefcase },
   { href: "/tasks", label: "Tasks", icon: CheckSquare },
   { href: "/review", label: "Review Queue", icon: ClipboardCheck },

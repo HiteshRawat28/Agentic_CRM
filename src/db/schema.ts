@@ -1352,5 +1352,83 @@ export const messages = pgTable(
   ],
 );
 
+// === Problem 4: Follow-ups, Reminders & Mock Calendar Demos (M3) ===
+
+export const demoBookings = pgTable(
+  "demo_bookings",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    accountId: uuid("account_id")
+      .notNull()
+      .references(() => accounts.id, { onDelete: "cascade" }),
+    opportunityId: uuid("opportunity_id").references(() => opportunities.id, {
+      onDelete: "set null",
+    }),
+    contactId: uuid("contact_id").references(() => contacts.id, {
+      onDelete: "set null",
+    }),
+    hostKey: text("host_key").notNull(),
+    hostName: text("host_name").notNull(),
+    slotStartUtc: timestamp("slot_start_utc", { withTimezone: true }).notNull(),
+    slotEndUtc: timestamp("slot_end_utc", { withTimezone: true }).notNull(),
+    status: text("status").notNull().default("booked"),
+    meetingTitle: text("meeting_title").notNull(),
+    mockMeetingUrl: text("mock_meeting_url").notNull(),
+    rescheduledFromId: uuid("rescheduled_from_id"),
+    notes: text("notes"),
+    followUpTaskId: uuid("follow_up_task_id").references(() => tasks.id, {
+      onDelete: "set null",
+    }),
+    createdBy: uuid("created_by").references(() => users.id, {
+      onDelete: "set null",
+    }),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("demo_bookings_active_slot_idx")
+      .on(table.hostKey, table.slotStartUtc)
+      .where(sql`${table.status} = 'booked'`),
+    index("demo_bookings_account_idx").on(table.accountId),
+    index("demo_bookings_slot_idx").on(table.slotStartUtc),
+    check(
+      "demo_bookings_status_check",
+      sql`${table.status} IN ('booked', 'rescheduled', 'cancelled', 'completed', 'missed')`,
+    ),
+  ],
+);
+
+export const taskDeliveries = pgTable(
+  "task_deliveries",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    taskId: uuid("task_id")
+      .notNull()
+      .references(() => tasks.id, { onDelete: "cascade" }),
+    idempotencyKey: text("idempotency_key").notNull().unique("task_deliveries_idem_unique"),
+    channel: text("channel").notNull(),
+    status: text("status").notNull(),
+    detail: text("detail"),
+    createdAt: timestamp("created_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (table) => [
+    index("task_deliveries_task_idx").on(table.taskId),
+    check(
+      "task_deliveries_status_check",
+      sql`${table.status} IN ('mock_sent', 'cancelled_opt_out', 'blocked_policy', 'completed')`,
+    ),
+  ],
+);
+
+
 
 

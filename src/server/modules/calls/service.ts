@@ -13,6 +13,7 @@ import {
   PHONE_TRANSCRIPT_UPGRADE_MESSAGE,
   type VoiceInsightCategory,
 } from "./config";
+import { cancelPendingTasksForOptOut } from "@/server/modules/tasks/processor";
 
 export type CallsErrorCode =
   | "NOT_FOUND"
@@ -304,6 +305,12 @@ export async function executeCallTool(
         updatedAt: new Date(),
       })
       .where(eq(voiceCalls.id, call.id));
+
+    await cancelPendingTasksForOptOut(db, audit, {
+      accountId: call.accountId,
+      reason: payload.args.reason.trim(),
+      actorId: input.actorId,
+    });
 
     await audit.record({
       actorType: "agent",

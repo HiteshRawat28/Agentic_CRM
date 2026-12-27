@@ -11,6 +11,7 @@ import type { AuditService } from "@/server/modules/audit/service";
 import { normalizeContactName } from "@/server/modules/calls/config";
 import { createActivity, createTaskRecord } from "@/server/modules/core/service";
 import { checkOutboundPolicy } from "@/server/modules/policy/service";
+import { cancelPendingTasksForOptOut } from "@/server/modules/tasks/processor";
 import { sendViaMockEmail, sendViaMockWhatsapp } from "./adapters";
 import { generateConversationAiDraft } from "./ai";
 import {
@@ -319,6 +320,13 @@ export async function ingestInboundMessage(
         phoneE164: phone,
         channel: "all",
         reason: `Auto-detected opt-out in ${conv.channel}: "${optOutCheck.matched}"`,
+      });
+    }
+    if (conv.accountId) {
+      await cancelPendingTasksForOptOut(db, audit, {
+        accountId: conv.accountId,
+        reason: `Inbound ${conv.channel} opt-out: "${optOutCheck.matched}"`,
+        actorId: input.actorId,
       });
     }
     if (input.actorId) {

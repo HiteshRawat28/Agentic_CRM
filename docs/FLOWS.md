@@ -153,3 +153,10 @@ sequenceDiagram
 - **24-hour WhatsApp rule:** free-form outbound WhatsApp replies are rejected (`409`) if `now - last_customer_message_at > 24h`; approved templates bypass the free-form window.
 - **Copilot mode:** unapproved outbound replies save as `pending_approval` (`delivery_status='draft'`) without calling mock adapters. Policy and 24h window are re-checked again at approval time.
 - **Public web chat:** `/chat/[token]` uses a SHA-256 hashed, 72h expiring token with sliding-window rate limiting and exposes zero internal notes or CRM records.
+
+## 12. Problem 4: Follow-ups, Stop Conditions & Mock Calendar (M3)
+- **Scheduling (Vercel Hobby compatible):** one daily cron (`vercel.json` `0 4 * * *` = 09:30 IST), plus **"Process due tasks"** button and 15 s auto-polling on `/tasks`.
+- **At-most-once delivery:** `task_deliveries.idempotency_key` (`task_exec_<taskId>`) prevents duplicate sends even if the processor runs twice concurrently.
+- **Stop condition:** opt-out (from voice `recordOptOut`, inbox opt-out detection, or task run check) cancels all pending/queued follow-up/callback/reminder/demo-prep/renewal/expansion tasks for that account.
+- **Atomic demo booking:** partial unique index on `(host_key, slot_start_utc) WHERE status = 'booked'` prevents double-booking under race conditions.
+- **Missed demo:** marking a demo `missed` idempotently creates a `follow_up` task due +2 h.

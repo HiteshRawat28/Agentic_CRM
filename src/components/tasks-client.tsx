@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
-import { Check, Plus, X } from "lucide-react";
+import { useCallback, useEffect, useState } from "react";
+import { Check, Play, Plus, X } from "lucide-react";
 
 export interface TaskListItem {
   id: string;
@@ -37,16 +37,63 @@ export function TasksClient({
     return d.toISOString().slice(0, 16);
   });
   const [saving, setSaving] = useState(false);
+  const [processing, setProcessing] = useState(false);
+  const [autoPoll, setAutoPoll] = useState(false);
+  const [bypassHours, setBypassHours] = useState(false);
+  const [processNotice, setProcessNotice] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  async function refresh() {
+  const refresh = useCallback(async () => {
     const res = await fetch("/api/v1/tasks", { cache: "no-store" });
     if (res.ok) {
       const json = (await res.json()) as { data?: { tasks: TaskListItem[] } };
       if (json.data) setTasks(json.data.tasks);
     }
     router.refresh();
-  }
+  }, [router]);
+
+  const handleProcessDue = useCallback(async () => {
+    setProcessing(true);
+    setProcessNotice(null);
+    setError(null);
+    try {
+      const res = await fetch("/api/v1/tasks/process", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "X-CSRF-Token": csrfToken,
+        },
+        body: JSON.stringify({ bypassBusinessHours: bypassHours }),
+      });
+      const json = (await res.json().catch(() => null)) as {
+        data?: {
+          claimed: number;
+          sent: number;
+          skippedDuplicate: number;
+          cancelledOptOut: number;
+          deferredPolicy: number;
+        };
+        error?: { message?: string };
+      } | null;
+      if (!res.ok || !json?.data) {
+        setError(json?.error?.message ?? "Failed to process due tasks.");
+        return;
+      }
+      const d = json.data;
+      setProcessNotice(
+        `Processed: ${d.claimed} claimed · ${d.sent} sent (mock) · ${d.skippedDuplicate} duplicate skipped · ${d.cancelledOptOut} cancelled (opt-out) · ${d.deferredPolicy} deferred (policy)`,
+      );
+      await refresh();
+    } finally {
+      setProcessing(false);
+    }
+  }, [bypassHours, csrfToken, refresh]);
+
+  useEffect(() => {
+    if (!autoPoll) return;
+    const id = setInterval(() => void refresh(), 15_000);
+    return () => clearInterval(id);
+  }, [autoPoll, refresh]);
 
   async function handleCreate(e: React.FormEvent) {
     e.preventDefault();
@@ -179,12 +226,46 @@ export function TasksClient({
       </section>
 
       <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
-        <h2 className="mb-3 text-sm font-semibold text-slate-900">
-          Tasks Queue ({tasks.length})
-        </h2>
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+          <h2 className="text-sm font-semibold text-slate-900">
+            Tasks Queue ({tasks.length})
+          </h2>
+          <div className="flex flex-wrap items-center gap-3 text-xs">
+            <label className="flex items-center gap-1.5 text-slate-600">
+              <input
+                type="checkbox"
+                checked={autoPoll}
+                onChange={(e) => setAutoPoll(e.target.checked)}
+              />
+              Auto-poll (15s)
+            </label>
+            <label className="flex items-center gap-1.5 text-slate-600">
+              <input
+                type="checkbox"
+                checked={bypassHours}
+                onChange={(e) => setBypassHours(e.target.checked)}
+              />
+              Override IST hours
+            </label>
+            <button
+              type="button"
+              disabled={processing}
+              onClick={() => void handleProcessDue()}
+              className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3 py-1.5 font-medium text-white hover:bg-emerald-800 disabled:opacity-60"
+            >
+              <Play className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{processing ? "Processing..." : "Process due tasks"}</span>
+            </button>
+          </div>
+        </div>
+        {processNotice ? (
+          <div className="mb-3 rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs font-medium text-emerald-900">
+            {processNotice}
+          </div>
+        ) : null}
         {tasks.length === 0 ? (
           <p className="py-8 text-center text-xs text-slate-500">
-            No tasks queued yet. Automated follow-up processing arrives in M3.
+            No tasks queued yet. Create one above or book a demo to generate reminders.
           </p>
         ) : (
           <div className="overflow-x-auto">

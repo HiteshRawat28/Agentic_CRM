@@ -122,3 +122,9 @@ Authenticated unless noted; CSRF required on authenticated writes. Zero real ema
 - `POST /api/v1/conversations/:id/messages/:msgId/review` — approve (re-checks policy & 24h window) or reject pending Copilot draft.
 - `POST /api/v1/conversations/:id/chat-link` — mint expiring public web-chat token (stores SHA-256 hash only).
 - `GET /api/v1/public/chat/:token`, `POST /api/v1/public/chat/:token` — **public**, rate-limited (20 req/60 s), max 2000 chars, exposes only that chat's public messages (zero internal notes or CRM data).
+
+## Problem 4: Follow-ups & Demos Endpoints (M3)
+- `GET /api/v1/tasks/process` (Bearer `CRON_SECRET` for daily Vercel Hobby cron `0 4 * * *`, or session auth) & `POST /api/v1/tasks/process` (session + CSRF for **"Process due tasks"** button) — claims due tasks with `FOR UPDATE SKIP LOCKED`, enforces opt-out stop condition + shared policy, writes idempotent `task_deliveries`.
+- `GET /api/v1/demos` — bookings, sample hosts, and next-7-day IST sample slots.
+- `POST /api/v1/demos` — book slot (`409 CONFLICT` on concurrent double-booking), queues `demo_prep` reminder.
+- `POST /api/v1/demos/:id/action` — `reschedule` (single transaction), `cancel` (cancels reminder), `complete`, or `missed` (auto-creates follow-up task).
